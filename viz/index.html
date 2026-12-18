@@ -121,7 +121,7 @@ document.getElementById('setNote').innerHTML = {
   phrases: '120k Stanford treebank phrases (a sample of 1.95 million), placed by meaning (MiniLM → UMAP). Colour = score from the phrase’s position in the space (.63 vs people). Bubbles, clumps and layouts work as in the word map. <a href="spans.html" style="color:#9fb4ff">Compare scoring methods →</a>',
   both: 'All 52.9k words (<i>italic</i>, coloured by word score) and 112k phrases of 2+ words (coloured by position score), in one shared space (MiniLM → UMAP).',
 }[SET];
-document.getElementById('q').placeholder = `Find a ${ONE}… (press Enter)`;
+document.getElementById('q').placeholder = `Find ${ONE === "item" ? "an" : "a"} ${ONE}… (press Enter)`;
 // panel wording follows the dataset (labels are written for words)
 if (SET !== 'words') for (const el of document.querySelectorAll('#panel label span, #panel label.chk, #mRated'))
   for (const t of [...el.childNodes].filter(n => n.nodeType === 3)) t.textContent = t.textContent
