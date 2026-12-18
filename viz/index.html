@@ -2,91 +2,281 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Word space · 3D sentiment map</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spatial Sentiment</title>
+<meta name="description" content="Explore 165,000 words and movie-review phrases placed by meaning in 3D, coloured by sentiment.">
 <style>
-  html, body { margin: 0; height: 100%; background: #0b0d12; color: #e6e8ee; font: 13px/1.4 -apple-system, system-ui, sans-serif; overflow: hidden; }
-  #panel { position: absolute; top: 14px; left: 14px; width: 290px; max-height: calc(100% - 28px); overflow-y: auto; background: rgba(20,23,31,.94); border: 1px solid #262b38; border-radius: 10px; padding: 14px; z-index: 5; box-sizing: border-box; }
-  h1 { font-size: 15px; margin: 0 0 4px; }
-  .sub { color: #8b92a5; font-size: 12px; margin-bottom: 8px; }
-  input[type=text] { width: 100%; box-sizing: border-box; background: #0f1219; border: 1px solid #2d3343; color: #e6e8ee; border-radius: 6px; padding: 7px 9px; font-size: 13px; }
-  label { display: flex; justify-content: space-between; margin-top: 10px; color: #aab0c0; font-size: 12px; }
-  input[type=range] { width: 100%; }
-  .row { display: flex; gap: 6px; margin-top: 8px; }
-  button { flex: 1; background: #1b2030; color: #cfd4e2; border: 1px solid #2d3343; border-radius: 6px; padding: 6px; cursor: pointer; font-size: 12px; }
-  button.on { background: #2a3350; border-color: #4a5a8a; color: #fff; }
-  #legend { margin-top: 12px; height: 10px; border-radius: 5px; background: linear-gradient(90deg, #e0453a, #7a7f8c 50%, #2fbf71); }
-  .ticks { display: flex; justify-content: space-between; color: #8b92a5; font-size: 11px; margin-top: 3px; }
-  #info { margin-top: 12px; border-top: 1px solid #262b38; padding-top: 10px; }
-  #info b { font-size: 15px; }
-  #nlist { max-height: 220px; overflow-y: auto; }
-  #info .n { display: flex; justify-content: space-between; color: #aab0c0; cursor: pointer; padding: 1px 0; }
-  #info .n:hover { color: #fff; }
-  .clumpCard .kind { display: inline-block; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; padding: 1px 6px; border-radius: 8px; background: #262b38; color: #aab0c0; margin-bottom: 5px; }
-  .clumpCard p { margin: 7px 0; line-height: 1.45; color: #cfd4e2; }
-  .clumpCard ul { margin: 4px 0 8px; padding-left: 16px; color: #8b92a5; font-size: 11.5px; line-height: 1.5; }
-  .clumpCard .mlist { max-height: 210px; overflow-y: auto; margin-bottom: 8px; font-size: 11.5px; }
-  .clumpCard .mlist .n { align-items: center; padding: 2px 0; border-bottom: 1px solid #1b1f2a; }
-  .clumpCard .ws { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 8px; }
-  .clumpCard .ws span { font-size: 11px; padding: 1px 6px; border-radius: 8px; background: #1b1f2a; cursor: pointer; }
-  .clumpCard .ws span:hover { background: #2a3142; }
-  #tip { position: absolute; pointer-events: none; background: rgba(15,18,25,.95); border: 1px solid #2d3343; border-radius: 6px; padding: 4px 8px; display: none; z-index: 6; white-space: nowrap; }
+  :root {
+    --bg: #0b0d12; --panel: rgba(22,26,34,.86); --panel-solid: #161a22; --line: rgba(255,255,255,.08); --line2: rgba(255,255,255,.14);
+    --t1: #e6e8ec; --t2: #9aa0ab; --t3: #6b7280; --accent: #7c8cff; --accent-bg: rgba(124,140,255,.16);
+    --neg: #e5484d; --mid: #8a909c; --pos: #2bb0a5; --r: 8px; --r-sm: 6px;
+    --font: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--t1); font: 13px/1.45 var(--font); overflow: hidden; -webkit-font-smoothing: antialiased; }
+  button, input { font: inherit; color: inherit; }
+  .glass { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); backdrop-filter: blur(16px) saturate(140%); -webkit-backdrop-filter: blur(16px) saturate(140%); box-shadow: 0 8px 28px rgba(0,0,0,.35); }
+  .num { font-variant-numeric: tabular-nums; }
+  svg.i { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .ib { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: var(--r-sm); border: 0; background: transparent; color: var(--t2); cursor: pointer; transition: background .15s, color .15s; }
+  .ib:hover { background: rgba(255,255,255,.07); color: var(--t1); }
+  .ib.on { background: var(--accent-bg); color: #fff; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  /* ---- top bar ---- */
+  #top { position: absolute; top: 12px; left: 12px; right: 12px; height: 48px; display: flex; align-items: center; gap: 12px; padding: 0 8px 0 14px; z-index: 10; }
+  .brand { display: flex; align-items: center; gap: 9px; white-space: nowrap; }
+  .logo { width: 18px; height: 18px; border-radius: 50%; background: conic-gradient(from 200deg, var(--neg), var(--mid), var(--pos), var(--neg)); box-shadow: 0 0 12px rgba(43,176,165,.35); }
+  .brand b { font-size: 14px; font-weight: 650; letter-spacing: -.01em; }
+  .brand span { color: var(--t3); font-size: 12px; }
+  .seg { display: inline-flex; padding: 2px; border-radius: var(--r-sm); background: rgba(0,0,0,.25); border: 1px solid var(--line); }
+  .seg button { border: 0; background: transparent; color: var(--t2); padding: 4px 10px; border-radius: 4px; cursor: pointer; font-size: 12px; white-space: nowrap; }
+  .seg button:hover { color: var(--t1); }
+  .seg button.on { background: rgba(255,255,255,.1); color: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.3); }
+  .search { position: relative; flex: 1; max-width: 520px; margin: 0 auto; }
+  .search > svg { position: absolute; left: 10px; top: 9px; color: var(--t3); }
+  #q { width: 100%; height: 34px; padding: 0 40px 0 34px; border-radius: var(--r-sm); background: rgba(0,0,0,.28); border: 1px solid var(--line); outline: none; transition: border-color .15s, background .15s; }
+  #q:focus { border-color: var(--accent); background: rgba(0,0,0,.4); }
+  #q::placeholder { color: var(--t3); }
+  kbd { font: 11px/1 var(--font); padding: 3px 6px; border-radius: 4px; border: 1px solid var(--line2); color: var(--t2); background: rgba(255,255,255,.04); }
+  .search kbd { position: absolute; right: 9px; top: 9px; pointer-events: none; }
+  #qres { position: absolute; top: 40px; left: 0; right: 0; padding: 4px; display: none; max-height: 60vh; overflow-y: auto; z-index: 20; background: var(--panel-solid); }
+  #qres.open { display: block; }
+  #qres .h { padding: 6px 8px 3px; font-size: 10.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--t3); }
+  #qres .r { display: flex; align-items: center; gap: 9px; padding: 6px 8px; border-radius: 5px; cursor: pointer; }
+  #qres .r.act, #qres .r:hover { background: rgba(255,255,255,.07); }
+  #qres .r .tx { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #qres .r .tx mark { background: none; color: #fff; font-weight: 650; }
+  #qres .r .sc { color: var(--t2); font-size: 12px; }
+  #qres .empty { padding: 10px 8px; color: var(--t2); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+  .tr { display: flex; align-items: center; gap: 2px; }
+  .tr a { color: var(--t2); text-decoration: none; font-size: 12px; padding: 6px 8px; border-radius: var(--r-sm); }
+  .tr a:hover { color: var(--t1); background: rgba(255,255,255,.07); }
+
+  /* ---- left rail + panel ---- */
+  #rail { position: absolute; top: 72px; left: 12px; width: 44px; padding: 6px; display: flex; flex-direction: column; gap: 4px; z-index: 9; }
+  #panel { position: absolute; top: 72px; left: 64px; width: 300px; max-height: calc(100% - 84px - 108px); overflow-y: auto; padding: 14px 14px 16px; z-index: 9; transition: opacity .18s, transform .18s; }
+  #panel.closed { opacity: 0; transform: translateX(-8px); pointer-events: none; }
+  #panel h3 { margin: 0 0 2px; font-size: 14px; font-weight: 650; display: flex; justify-content: space-between; align-items: center; }
+  .sec { display: none; } .sec.on { display: block; }
+  .sh { margin: 14px 0 6px; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--t3); font-weight: 600; }
+  .sub { color: var(--t2); font-size: 12px; line-height: 1.5; }
+  .sub a { color: #a9b4ff; text-decoration: none; } .sub a:hover { text-decoration: underline; }
+  label { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; color: var(--t2); font-size: 12px; }
+  label b { color: var(--t1); font-weight: 600; font-variant-numeric: tabular-nums; }
+  input[type=range] { width: 100%; margin: 6px 0 0; accent-color: var(--accent); height: 18px; }
+  .chk { display: flex; justify-content: flex-start; align-items: flex-start; gap: 9px; margin-top: 10px; color: var(--t1); font-size: 12.5px; cursor: pointer; line-height: 1.4; }
+  .chk small { display: block; color: var(--t3); font-size: 11.5px; }
+  .chk input { accent-color: var(--accent); width: 15px; height: 15px; margin: 1px 0 0; flex: none; }
+  .tog { display: flex; width: 100%; align-items: center; justify-content: center; gap: 6px; margin-top: 10px; padding: 7px; border-radius: var(--r-sm); border: 1px solid var(--line); background: rgba(255,255,255,.03); color: var(--t1); cursor: pointer; font-size: 12px; }
+  .tog:hover { background: rgba(255,255,255,.07); } .tog.on { background: var(--accent-bg); border-color: rgba(124,140,255,.45); }
+  #modes { display: flex; flex-direction: column; gap: 2px; margin-top: 6px; }
+  #modes button { display: flex; align-items: center; gap: 10px; text-align: left; border: 1px solid transparent; background: transparent; padding: 7px 8px; border-radius: var(--r-sm); cursor: pointer; color: var(--t1); }
+  #modes button:hover { background: rgba(255,255,255,.05); }
+  #modes button.on { background: var(--accent-bg); border-color: rgba(124,140,255,.4); }
+  #modes button kbd { margin-left: auto; }
+  #modes button small { display: block; color: var(--t3); font-size: 11px; }
+  #modeNote { margin-top: 10px; padding: 9px 10px; border-radius: var(--r-sm); background: rgba(255,255,255,.035); border: 1px solid var(--line); }
+  #rq { width: 100%; height: 30px; padding: 0 10px; border-radius: var(--r-sm); background: rgba(0,0,0,.25); border: 1px solid var(--line); outline: none; margin-top: 6px; }
+  #rq:focus { border-color: var(--accent); }
+  #regions .rg { display: flex; align-items: center; gap: 9px; padding: 7px 6px; border-radius: var(--r-sm); cursor: pointer; }
+  #regions .rg:hover, #regions .rg.on { background: rgba(255,255,255,.06); }
+  #regions .rg .tx { flex: 1; min-width: 0; } #regions .rg .tx div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #regions .rg .tx small { color: var(--t3); font-size: 11px; }
+
+  /* ---- inspector ---- */
+  #insp { position: absolute; top: 72px; right: 12px; width: 360px; max-height: calc(100% - 84px - 64px); overflow-y: auto; padding: 16px; z-index: 9; transition: opacity .18s, transform .18s; }
+  #insp.closed { opacity: 0; transform: translateX(10px); pointer-events: none; }
+  #inspX { position: absolute; top: 10px; right: 10px; }
+  .kind { display: inline-block; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,.07); color: var(--t2); font-weight: 600; }
+  .ititle { font-size: 17px; font-weight: 650; margin: 8px 28px 2px 0; line-height: 1.3; letter-spacing: -.01em; word-break: break-word; }
+  .meter { position: relative; height: 6px; border-radius: 3px; margin: 12px 0 4px; background: linear-gradient(90deg, var(--neg), var(--mid) 50%, var(--pos)); opacity: .9; }
+  .meter i { position: absolute; top: -4px; width: 4px; height: 14px; margin-left: -2px; border-radius: 2px; background: #fff; box-shadow: 0 0 0 2px var(--bg); }
+  .meter i.h { background: transparent; border: 2px solid #fff; width: 10px; height: 10px; top: -2px; margin-left: -5px; border-radius: 50%; }
+  .mlab { display: flex; justify-content: space-between; color: var(--t3); font-size: 11px; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 12px 0 4px; }
+  .stat { padding: 8px 10px; border-radius: var(--r-sm); background: rgba(255,255,255,.035); border: 1px solid var(--line); }
+  .stat small { display: block; color: var(--t3); font-size: 11px; } .stat b { font-size: 15px; font-variant-numeric: tabular-nums; }
+  #info .n, .mlist .n { display: flex; justify-content: space-between; gap: 10px; align-items: center; color: var(--t1); cursor: pointer; padding: 5px 6px; border-radius: 5px; }
+  #info .n:hover, .mlist .n:hover { background: rgba(255,255,255,.06); }
+  #info .n span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #nlist { max-height: 300px; overflow-y: auto; margin: 0 -6px; }
+  .clumpCard p { margin: 10px 0; line-height: 1.55; color: #d4d7de; }
+  .clumpCard p b { display: block; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--t3); margin-bottom: 2px; }
+  .clumpCard ul { margin: 6px 0 10px; padding-left: 16px; color: var(--t2); font-size: 12px; line-height: 1.6; }
+  .clumpCard .mlist { max-height: 240px; overflow-y: auto; margin: 0 -6px 10px; font-size: 12px; }
+  .clumpCard .ws { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0 12px; }
+  .clumpCard .ws span { font-size: 12px; padding: 2px 9px; border-radius: 999px; background: rgba(255,255,255,.06); border: 1px solid var(--line); cursor: pointer; }
+  .clumpCard .ws span:hover { background: rgba(255,255,255,.12); }
+  .primary { display: inline-flex; align-items: center; gap: 7px; width: 100%; justify-content: center; padding: 8px; border-radius: var(--r-sm); border: 0; background: var(--accent); color: #0b0d12; font-weight: 600; cursor: pointer; }
+  .primary:hover { filter: brightness(1.1); }
+  #wordTools { margin-top: 12px; padding-top: 4px; border-top: 1px solid var(--line); }
+
+  /* ---- bottom: legend, status, nav ---- */
+  #legendBox { position: absolute; left: 12px; bottom: 12px; width: 240px; padding: 10px 12px; z-index: 8; }
+  #legendBox .lt { display: flex; justify-content: space-between; font-size: 11px; color: var(--t2); margin-bottom: 4px; }
+  #hist { width: 100%; height: 34px; display: block; }
+  #legend { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--neg), var(--mid) 50%, var(--pos)); margin-top: 3px; }
+  .ticks { display: flex; justify-content: space-between; color: var(--t3); font-size: 11px; margin-top: 4px; }
+  #status { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); padding: 6px 12px; font-size: 12px; color: var(--t2); z-index: 8; white-space: nowrap; }
+  #status b { color: var(--t1); font-weight: 600; }
+  #status .clr { margin-left: 8px; color: #a9b4ff; cursor: pointer; }
+  #nav { position: absolute; right: 12px; bottom: 12px; padding: 4px; display: flex; gap: 2px; z-index: 8; }
+
+  /* ---- canvas overlays (labels, tooltip) ---- */
+  #tip { position: absolute; pointer-events: none; background: rgba(16,19,26,.96); border: 1px solid var(--line2); border-radius: var(--r-sm); padding: 7px 10px; display: none; z-index: 12; max-width: 360px; font-size: 12.5px; box-shadow: 0 6px 20px rgba(0,0,0,.4); }
+  #tip .m { color: var(--t2); font-size: 11.5px; margin-top: 2px; }
   #labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; }
-  .w { position: absolute; transform: translate(-50%, -50%); font: 600 12px -apple-system, system-ui, sans-serif; white-space: nowrap; text-shadow: 0 0 3px #0b0d12, 0 0 6px #0b0d12; }
-  .w.sel { font-size: 17px; font-weight: 800; padding: 1px 6px; border-radius: 5px; background: rgba(11,13,18,.9); border: 1px solid #5a6aa0; z-index: 3; }
-  .w.nb { font-size: 13px; padding: 0 4px; border-radius: 4px; background: rgba(11,13,18,.75); z-index: 2; }
-  .cl { position: absolute; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; text-shadow: 0 0 4px #0b0d12, 0 0 8px #0b0d12; }
-  .cl .t { font: 700 13px -apple-system, system-ui, sans-serif; }
-  .cl .m { font-size: 10px; color: #8b92a5; }
-  .chk { display: flex; justify-content: flex-start; align-items: center; gap: 8px; margin-top: 9px; color: #cfd4e2; font-size: 12px; cursor: pointer; }
-  .chk input { accent-color: #6d82d8; width: 15px; height: 15px; margin: 0; }
-  .ck { position: absolute; transform: translate(-50%, -50%); font: italic 600 11px -apple-system, system-ui, sans-serif; white-space: nowrap; padding: 0 5px; border-radius: 8px; background: rgba(11,13,18,.6); border: 1px dashed rgba(200,210,235,.28); text-shadow: 0 0 3px #0b0d12; }
-  .ck i { font-style: normal; font-weight: 500; color: #8b92a5; margin-left: 4px; }
-  .sim { position: absolute; transform: translate(-50%, -50%); font: 700 10px Menlo, monospace; padding: 0 3px; border-radius: 3px; background: rgba(11,13,18,.85); color: #c9d4ff; border: 1px solid rgba(159,180,255,.35); z-index: 2; }
-  .axis { position: absolute; transform: translate(-50%, -50%); font: 700 12px -apple-system, system-ui, sans-serif; color: #aab0c0; white-space: nowrap; text-shadow: 0 0 4px #0b0d12; z-index: 1; }
-  #loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #8b92a5; font-size: 14px; }
+  .w { position: absolute; transform: translate(-50%, -50%); font: 600 12px var(--font); white-space: nowrap; text-shadow: 0 0 3px var(--bg), 0 0 6px var(--bg), 0 0 10px var(--bg); }
+  .w.sel { font-size: 16px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: rgba(11,13,18,.92); border: 1px solid var(--accent); z-index: 3; box-shadow: 0 0 18px rgba(124,140,255,.35); }
+  .w.nb { font-size: 13px; padding: 0 5px; border-radius: 4px; background: rgba(11,13,18,.78); z-index: 2; }
+  .cl { position: absolute; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; text-shadow: 0 0 4px var(--bg), 0 0 10px var(--bg); }
+  .cl .t { font: 650 13px var(--font); letter-spacing: -.01em; }
+  .cl .m { font-size: 10.5px; color: var(--t2); }
+  .sim { position: absolute; transform: translate(-50%, -50%); font: 600 10.5px ui-monospace, Menlo, monospace; padding: 1px 5px; border-radius: 4px; background: rgba(11,13,18,.85); color: #c9d4ff; border: 1px solid rgba(159,180,255,.35); z-index: 2; }
+  #loading { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 14px; align-items: center; justify-content: center; color: var(--t2); font-size: 13px; z-index: 30; background: var(--bg); }
+  #loading::before { content: ''; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--line2); border-top-color: var(--accent); animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ---- help overlay, toast ---- */
+  #help { position: absolute; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: center; background: rgba(5,6,9,.55); backdrop-filter: blur(3px); }
+  #help[hidden] { display: none; }
+  #help .card { width: min(560px, calc(100% - 32px)); padding: 20px 22px; background: var(--panel-solid); }
+  #help h2 { margin: 0 0 12px; font-size: 16px; }
+  #help .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
+  #help .k { display: flex; justify-content: space-between; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); color: var(--t2); font-size: 12.5px; }
+  #help .k span:last-child { display: flex; gap: 3px; }
+  #toast { position: absolute; left: 50%; bottom: 58px; transform: translate(-50%, 10px); padding: 9px 14px; z-index: 30; font-size: 12.5px; opacity: 0; transition: opacity .25s, transform .25s; pointer-events: none; white-space: nowrap; }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+  /* ---- small screens: panels become sheets ---- */
+  @media (max-width: 760px) {
+    #top { flex-wrap: wrap; height: auto; padding: 8px; gap: 8px; }
+    .brand span, .tr a { display: none; }
+    .search { order: 3; flex-basis: 100%; max-width: none; }
+    #rail { top: auto; bottom: 64px; left: 12px; flex-direction: row; width: auto; }
+    #panel { top: auto; bottom: 112px; left: 12px; right: 12px; width: auto; max-height: 52vh; }
+    #insp { top: auto; bottom: 12px; left: 12px; right: 12px; width: auto; max-height: 55vh; z-index: 11; }
+    #legendBox { display: none; } #status { display: none; }
+  }
 </style>
 </head>
 <body>
 <div id="loading">Loading…</div>
 <div id="labels"></div>
-<div id="panel">
-  <h1 id="title">Word space in 3D</h1>
-  <div class="row" id="sets" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:6px 0 8px">
-    <button data-set="words">Words</button><button data-set="phrases">Phrases</button><button data-set="both">Words + phrases</button>
+
+<header id="top" class="glass">
+  <div class="brand"><div class="logo"></div><b>Spatial Sentiment</b><span id="title"></span></div>
+  <div class="seg" id="sets" role="tablist" aria-label="Dataset">
+    <button data-set="words">Words</button><button data-set="phrases">Phrases</button><button data-set="both">Both</button>
   </div>
-  <div class="sub" id="setNote"></div>
-  <input id="q" type="text" placeholder="Find a word… (press Enter)" autocomplete="off">
-  <label><span>Neighbour bubble: nearest words</span><b id="kv">10</b></label>
-  <input id="k" type="range" min="1" max="50" step="1" value="10">
-  <label><span>Word labels at once</span><b id="lv">150</b></label>
-  <input id="maxL" type="range" min="20" max="400" step="10" value="150">
-  <label><span>Bubble size</span><b id="bv">0.60</b></label>
-  <input id="bsize" type="range" min="0.1" max="1.5" step="0.05" value="0.6">
-  <label><span>Hide words weaker than |score|</span><b id="mv">0.00</b></label>
-  <input id="minAbs" type="range" min="0" max="0.8" step="0.05" value="0">
-  <label class="chk"><input type="checkbox" id="cFocus"> Focus: show only the selected word and its connections</label>
-  <label class="chk"><input type="checkbox" id="cSim"> Show connection strengths (similarity 0–1)</label>
-  <label class="chk"><input type="checkbox" id="cClumps" checked> Show micro clumps (small glowing pockets of words)</label>
-  <label class="chk"><input type="checkbox" id="cMacros" checked> Show macro clumps (big regions made of micro clumps)</label>
-  <label class="chk"><input type="checkbox" id="cBubbles" checked> Show big bubbles (the 60 large word groups)</label>
-  <label><span>Layout</span></label>
-  <div class="row" id="modes" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr))"></div>
-  <div class="sub" id="modeNote" style="margin-top:6px"></div>
-  <div id="webCtl" style="display:none">
-    <label><span>Web lines per word (0 = none, 10 = all)</span><b id="wv">3</b></label>
-    <input id="webK" type="range" min="0" max="10" step="1" value="3">
+  <div class="search">
+    <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="text" placeholder="Search…" autocomplete="off" spellcheck="false" aria-label="Search">
+    <kbd>/</kbd>
+    <div id="qres" class="glass" role="listbox"></div>
   </div>
-  <div class="row">
-    <button id="mRated">Prefer common words</button>
-    <button id="mSpin">Spin</button>
-    <button id="mHome">Zoom out</button>
+  <div class="tr">
+    <button class="ib" id="bShare" title="Copy a link to this view"><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></button>
+    <button class="ib" id="bHelp" title="Keyboard shortcuts (?)"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/></svg></button>
+    <a href="https://github.com/maxwelldalrymple/spatial-sentiment" target="_blank" rel="noopener">GitHub</a>
   </div>
+</header>
+
+<nav id="rail" class="glass" aria-label="Panels">
+  <button class="ib on" data-tab="layout" title="Layout ([ to hide)"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></button>
+  <button class="ib" data-tab="layers" title="Layers"><svg class="i" viewBox="0 0 24 24"><circle cx="8" cy="9" r="4"/><circle cx="16" cy="15" r="5"/></svg></button>
+  <button class="ib" data-tab="display" title="Display"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></button>
+  <button class="ib" data-tab="regions" title="Regions"><svg class="i" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r=".6"/><circle cx="4" cy="12" r=".6"/><circle cx="4" cy="18" r=".6"/></svg></button>
+</nav>
+
+<aside id="panel" class="glass">
+  <section class="sec on" data-tab="layout">
+    <h3>Layout</h3>
+    <div class="sub" id="setNote"></div>
+    <div class="sh">Arrange by</div>
+    <div id="modes"></div>
+    <div class="sub" id="modeNote"></div>
+    <div id="webCtl" style="display:none">
+      <label><span>Web lines per word</span><b id="wv">3</b></label>
+      <input id="webK" type="range" min="0" max="10" step="1" value="3">
+    </div>
+  </section>
+  <section class="sec" data-tab="layers">
+    <h3>Layers</h3>
+    <div class="sub">What is drawn on top of the points.</div>
+    <label class="chk"><input type="checkbox" id="cMacros" checked><span>Regions (macro clumps)<small>Big neighbourhoods made of micro clumps. Click one to read its story.</small></span></label>
+    <label class="chk"><input type="checkbox" id="cClumps" checked><span>Micro clumps<small>Small glowing pockets of words. Click one to see why it groups.</small></span></label>
+    <label class="chk"><input type="checkbox" id="cBubbles" checked><span>Overview bubbles<small>The 60 large word groups, seen from far away.</small></span></label>
+    <label><span>Bubble size</span><b id="bv">0.60</b></label>
+    <input id="bsize" type="range" min="0.1" max="1.5" step="0.05" value="0.6">
+  </section>
+  <section class="sec" data-tab="display">
+    <h3>Display</h3>
+    <label><span>Word labels at once</span><b id="lv">150</b></label>
+    <input id="maxL" type="range" min="20" max="400" step="10" value="150">
+    <label><span>Hide words weaker than |score|</span><b id="mv">0.00</b></label>
+    <input id="minAbs" type="range" min="0" max="0.8" step="0.05" value="0">
+    <button class="tog" id="mRated">Prefer common words in labels</button>
+    <div class="sh">Fly with the keyboard</div>
+    <div class="sub">WASD move · Space / C up and down · Shift faster · J / L turn · I / K look up and down. Press <kbd>?</kbd> for all shortcuts.</div>
+  </section>
+  <section class="sec" data-tab="regions">
+    <h3>Regions</h3>
+    <div class="sub">The 30 regions of this layout. Click one to read why its clumps belong together.</div>
+    <input id="rq" type="text" placeholder="Filter regions…" autocomplete="off">
+    <div id="regions" style="margin:6px -6px 0"></div>
+  </section>
+</aside>
+
+<aside id="insp" class="glass closed" aria-live="polite">
+  <button class="ib" id="inspX" title="Close (Esc)"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div id="info"></div>
+  <div id="wordTools" style="display:none">
+    <label><span>Nearest neighbours shown</span><b id="kv">10</b></label>
+    <input id="k" type="range" min="1" max="50" step="1" value="10">
+    <label class="chk"><input type="checkbox" id="cFocus"><span>Focus mode<small>Hide everything except the selected word and its connections.</small></span></label>
+    <label class="chk"><input type="checkbox" id="cSim"><span>Show connection strengths<small>Similarity 0–1 on each line.</small></span></label>
+  </div>
+</aside>
+
+<div id="legendBox" class="glass">
+  <div class="lt"><span>Sentiment</span><span id="legendN" class="num"></span></div>
+  <canvas id="hist"></canvas>
   <div id="legend"></div>
   <div class="ticks"><span>−1 negative</span><span>0</span><span>+1 positive</span></div>
-  <div class="sub" style="margin-top:10px">Keys: WASD move · Space/C up/down · Shift faster · J/L turn · I/K look up/down</div>
-  <div id="info">Search a word, or click one, to see its neighbour bubble. Esc clears it.</div>
+</div>
+<div id="status" class="glass"></div>
+<div id="nav" class="glass">
+  <button class="ib" id="zIn" title="Zoom in (+)"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button class="ib" id="zOut" title="Zoom out (−)"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button class="ib" id="mHome" title="Reset view (H)"><svg class="i" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></button>
+  <button class="ib" id="mSpin" title="Auto-rotate"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg></button>
 </div>
 <div id="tip"></div>
+<div id="toast" class="glass"></div>
+<div id="help" hidden>
+  <div class="card glass">
+    <h2>Keyboard shortcuts</h2>
+    <div class="cols">
+      <div class="k"><span>Search</span><span><kbd>/</kbd></span></div>
+      <div class="k"><span>Clear selection</span><span><kbd>Esc</kbd></span></div>
+      <div class="k"><span>Reset view</span><span><kbd>H</kbd></span></div>
+      <div class="k"><span>Toggle side panel</span><span><kbd>[</kbd></span></div>
+      <div class="k"><span>Switch layout</span><span><kbd>1</kbd>–<kbd>8</kbd></span></div>
+      <div class="k"><span>Zoom</span><span><kbd>+</kbd><kbd>−</kbd></span></div>
+      <div class="k"><span>Move</span><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span></div>
+      <div class="k"><span>Up / down</span><span><kbd>Space</kbd><kbd>C</kbd></span></div>
+      <div class="k"><span>Turn</span><span><kbd>J</kbd><kbd>L</kbd></span></div>
+      <div class="k"><span>Look up / down</span><span><kbd>I</kbd><kbd>K</kbd></span></div>
+      <div class="k"><span>Faster</span><span><kbd>Shift</kbd></span></div>
+      <div class="k"><span>This help</span><span><kbd>?</kbd></span></div>
+    </div>
+    <div class="sub" style="margin-top:14px">Mouse: drag to orbit · right-drag to pan · scroll to zoom · click a word, clump or region to inspect it.</div>
+  </div>
+</div>
 
 <script type="importmap">
 { "imports": {
@@ -114,21 +304,24 @@ const [D, nbrBuf, simBuf, CL0, clBuf, LAY] = await Promise.all([
   fetch(DIR + 'layouts.json').then(r => r.json()),
 ]);
 const BASE = D.base || 'tsne';
-document.getElementById('title').textContent = { words: 'Word space in 3D', phrases: 'Phrase space in 3D', both: 'Words + phrases in 3D' }[SET];
-document.title = document.getElementById('title').textContent;
+document.getElementById('title').textContent = { words: '52.9k words', phrases: '120k phrases', both: '165k words + phrases' }[SET];
+document.title = 'Spatial Sentiment · ' + { words: 'Words', phrases: 'Phrases', both: 'Words + phrases' }[SET];
 document.getElementById('setNote').innerHTML = {
-  words: '52.9k words, placed by meaning (all-MiniLM-L6-v2 → t-SNE). From far away, each bubble is a group of similar words, coloured by their average sentiment. Fly into a bubble, or click it, to open it up.',
+  words: '52.9k English words placed by meaning (MiniLM embeddings), coloured by sentiment. Fly into a bubble, or click it, to open it up.',
   phrases: '120k Stanford treebank phrases (a sample of 1.95 million), placed by meaning (MiniLM → UMAP). Colour = score from the phrase’s position in the space (.63 vs people). Bubbles, clumps and layouts work as in the word map. <a href="spans.html" style="color:#9fb4ff">Compare scoring methods →</a>',
   both: 'All 52.9k words (<i>italic</i>, coloured by word score) and 112k phrases of 2+ words (coloured by position score), in one shared space (MiniLM → UMAP).',
 }[SET];
-document.getElementById('q').placeholder = `Find ${ONE === "item" ? "an" : "a"} ${ONE}… (press Enter)`;
+document.getElementById('q').placeholder = `Search ${NOUN} and regions…`;
 // panel wording follows the dataset (labels are written for words)
-if (SET !== 'words') for (const el of document.querySelectorAll('#panel label span, #panel label.chk, #mRated'))
+if (SET !== 'words') for (const el of document.querySelectorAll('#panel label span, #panel label.chk span, #panel small, #insp label span, #insp small, #mRated'))
   for (const t of [...el.childNodes].filter(n => n.nodeType === 3)) t.textContent = t.textContent
     .replace('nearest words', `nearest ${NOUN}`).replace('Word labels', 'Labels').replace('Hide words', `Hide ${NOUN}`)
     .replace('selected word', `selected ${ONE}`).replace('pockets of words', `pockets of ${NOUN}`).replace('large word groups', 'large groups')
-    .replace('Prefer common words', 'Prefer rated ones');
+    .replace('Prefer common words', 'Prefer rated ones').replace('pockets of words', `pockets of ${NOUN}`).replace('large word groups', 'large groups')
+    .replace('selected word', `selected ${ONE}`).replace('Word labels', 'Labels');
 document.getElementById('loading').remove();
+// ---- panels: how much of the screen they cover shifts the 3D view's centre so it sits in the free space
+let leftOpen = innerWidth > 760, inspOpen = false;
 const SIM = new Uint8Array(simBuf), sim = (i, n) => SIM[i * D.k + n] / 255;
 const NBR = D.nbr === 'u32' ? new Uint32Array(nbrBuf) : new Uint16Array(nbrBuf), KMAX = D.k;
 let CL = CL0, CLUSTER = new Uint8Array(clBuf);  // bubbles + membership: swapped when the layout mode changes
@@ -145,7 +338,11 @@ document.body.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 2000);
 // centre the 3D view in the space right of the side panel
-const fitView = () => { camera.aspect = innerWidth / innerHeight; camera.setViewOffset(innerWidth, innerHeight, -Math.min(152, innerWidth * 0.18), 0, innerWidth, innerHeight); camera.updateProjectionMatrix(); };
+const fitView = () => {
+  camera.aspect = innerWidth / innerHeight;
+  const L = innerWidth > 760 ? (leftOpen ? 364 : 56) : 0, R = innerWidth > 760 && inspOpen ? 372 : 0;
+  camera.setViewOffset(innerWidth, innerHeight, -(L - R) / 2, 0, innerWidth, innerHeight); camera.updateProjectionMatrix();
+};
 fitView();
 // start view: fits the word map's t-SNE (bulk of bubbles ~42 units out); bigger layouts get pulled back to match
 const HOME = new THREE.Vector3(0, 0, 110 * Math.max(1, (e => e[Math.floor(e.length * 0.9)])(CL0.map(b => Math.hypot(...b.c) * 50 + b.r * 25).sort((x, y) => x - y)) / 42.3));
@@ -155,7 +352,8 @@ controls.enableDamping = true;
 scene.add(new THREE.AmbientLight(0xffffff, 0.55));
 const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(1, 1.2, 1.5); scene.add(sun);
 
-const neg = new THREE.Color('#e0453a'), mid = new THREE.Color('#7a7f8c'), pos = new THREE.Color('#2fbf71');
+// diverging, colour-blind-safe scale: red → grey → teal
+const neg = new THREE.Color('#e5484d'), mid = new THREE.Color('#7d8390'), pos = new THREE.Color('#2bb0a5');
 function colorFor(s, gain = 0.8) {
   const c = new THREE.Color();
   return s < 0 ? c.lerpColors(mid, neg, Math.min(1, -s / gain)) : c.lerpColors(mid, pos, Math.min(1, s / gain));
@@ -321,8 +519,10 @@ const hits = [];
 function layoutLabels() {
   const boxes = [];
   hits.length = 0;  // clickable label areas: [x, y, w, h, kind, id], drawn order (later = on top)
+  const ui = uiRects();
   const fits = (x, y, w, h) => {
     if (x - w / 2 < 0 || x + w / 2 > innerWidth || y - h / 2 < 0 || y + h / 2 > innerHeight) return false;
+    for (const u of ui) if (x + w / 2 > u.left && x - w / 2 < u.right && y + h / 2 > u.top && y - h / 2 < u.bottom) return false;
     for (const b of boxes) if (Math.abs(b[0] - x) * 2 < b[2] + w && Math.abs(b[1] - y) * 2 < b[3] + h) return false;
     boxes.push([x, y, w, h]); return true;
   };
@@ -424,12 +624,21 @@ function drawBubble() {
   if (selected < 0) { nbBubble.visible = false; rebuildLines(); return 0; }
   const r = rebuildLines(), c = P(selected), nb = NBR.subarray(selected * KMAX, selected * KMAX + K);
   nbBubble.position.copy(c); nbBubble.scale.setScalar(r); nbBubble.visible = !focus;
-  const avg = nb.reduce((a, j) => a + D.score[j], 0) / nb.length;
+  const avg = nb.reduce((a, j) => a + D.score[j], 0) / nb.length, s = D.score[selected], hu = D.human[selected];
+  const pct = x => (Math.max(-1, Math.min(1, x)) + 1) * 50;
+  const ck = CLUMPOF[selected], ckName = ck >= 0 ? LAY.clumps[mode][ck][7].title : null;
   document.getElementById('info').innerHTML =
-    `<b>${D.words[selected]}</b> &nbsp;score <b style="color:${hex(D.score[selected])}">${fmt(D.score[selected])}</b>` +
-    `<div class="sub">${D.human[selected] === null ? 'no human rating (predicted)' : 'people rated it ' + fmt(D.human[selected])} · in bubble “${CL[CLUSTER[selected]].label.join(' · ')}”</div>` +
-    `<div class="sub" style="margin:6px 0 2px">${K} nearest ${NOUN} (full 384-D space)${showSim ? ' · <span style="color:#c9d4ff">strength</span> then score' : ''} · their average <b style="color:${hex(avg)}">${fmt(avg)}</b></div>` +
-    `<div id="nlist">` + Array.from(nb).map((j, n) => `<div class="n" data-j="${j}"><span>${n + 1}. ${D.words[j]}</span><span>${showSim ? `<span style="color:#c9d4ff">${sim(selected, n).toFixed(2)}</span> &nbsp;` : ''}<span style="color:${hex(D.score[j])}">${fmt(D.score[j])}</span></span></div>`).join('') + `</div>`;
+    `<span class="kind">${SET === 'both' ? (D.words[selected].includes(' ') ? 'Phrase' : 'Word') : ONE[0].toUpperCase() + ONE.slice(1)}</span>
+    <div class="ititle">${esc(D.words[selected])}</div>
+    <div class="meter">${hu === null ? '' : `<i class="h" style="left:${pct(hu)}%" title="people"></i>`}<i style="left:${pct(s)}%" title="model"></i></div>
+    <div class="mlab"><span>negative</span><span>${hu === null ? '▮ model score' : '▮ model &nbsp; ○ people'}</span><span>positive</span></div>
+    <div class="stats"><div class="stat"><small>Model score</small><b style="color:${hex(s)}">${fmt(s)}</b></div>
+      <div class="stat"><small>People rated</small><b style="color:${hu === null ? 'var(--t3)' : hex(hu)}">${hu === null ? '—' : fmt(hu)}</b></div></div>
+    <div class="sub">In bubble “${esc(CL[CLUSTER[selected]].label.join(' · '))}”${ckName ? ` · clump <a href="#" id="toClump">${esc(ckName)}</a>` : ''}</div>
+    <div class="sh">${K} nearest ${NOUN} · avg <span style="color:${hex(avg)}">${fmt(avg)}</span></div>
+    <div id="nlist">` + Array.from(nb).map((j, n) => `<div class="n" data-j="${j}"><span><span class="num" style="color:var(--t3)">${n + 1}</span>&nbsp; ${esc(D.words[j])}</span><span class="num">${showSim ? `<span style="color:#c9d4ff">${sim(selected, n).toFixed(2)}</span> &nbsp;` : ''}<span style="color:${hex(D.score[j])}">${fmt(D.score[j])}</span></span></div>`).join('') + `</div>`;
+  if (ckName) document.getElementById('toClump').onclick = e => { e.preventDefault(); const k = ck; select(-1); showClump(k); };
+  openInsp(true);
   document.querySelectorAll('#info .n').forEach(e => e.onclick = () => select(+e.dataset.j, true));
   return r;
 }
@@ -443,26 +652,27 @@ function select(i, fly) {
   selected = i;
   const r = drawBubble();
   if (i >= 0 && fly) flyToPoint(P(i), Math.max(9, r * 1.6));
-  if (i < 0) document.getElementById('info').textContent = 'Search a word, or click one, to see its neighbour bubble. Esc clears it.';
-  dirty = true;
+  if (i < 0 && pickedClump < 0 && pickedMacro < 0) closeInsp();
+  syncState(); dirty = true;
 }
 
 // ---------- layout modes: same words, bubbles and neighbours; only positions change ----------
 const MODES = {
-  tsne: ['t-SNE', 'Keeps each word next to its closest neighbours, but evens everything out into a ball.'],
-  umap: ['UMAP', 'Keeps neighbours and more of the big picture: clumps, arms and gaps.'],
-  pca:  ['PCA', 'The 3 strongest straight directions, unwarped. True shape, but they hold only ~7% of the variation.'],
-  axes: ['Meaning axes', 'Left to right = sentiment score (−1 to +1). Up and depth = the 2 strongest meaning directions.'],
-  landscape: ['Landscape', 'A flat meaning map (UMAP) where height = sentiment: positive words form hills, negative words valleys. The grid is 0.'],
-  pos: ['Part of speech', 'One floor per word type (most likely tag from the en-lexicon list), spread by meaning. Labels show each floor’s average sentiment and strength.'],
-  web: ['Connection web', 'Springs pull every word toward its 10 nearest words; lines show each word’s 3 strongest connections.'],
-  pacmap: ['PaCMAP', 'A newer cousin of UMAP that keeps both close neighbours and the big picture.'],
+  tsne: ['t-SNE', 'Keeps each word next to its closest neighbours, but evens everything out into a ball.', 'Close neighbours, evened into a ball'],
+  umap: ['UMAP', 'Keeps neighbours and more of the big picture: clumps, arms and gaps.', 'Neighbours plus the big picture'],
+  pca:  ['PCA', 'The 3 strongest straight directions, unwarped. True shape, but they hold only ~7% of the variation.', 'The 3 strongest straight directions'],
+  axes: ['Meaning axes', 'Left to right = sentiment score (−1 to +1). Up and depth = the 2 strongest meaning directions.', 'Left–right = sentiment'],
+  landscape: ['Landscape', 'A flat meaning map (UMAP) where height = sentiment: positive words form hills, negative words valleys. The grid is 0.', 'Hills = positive, valleys = negative'],
+  pos: ['Part of speech', 'One floor per word type (most likely tag from the en-lexicon list), spread by meaning. Labels show each floor’s average sentiment and strength.', 'One floor per part of speech'],
+  web: ['Connection web', 'Springs pull every word toward its 10 nearest words; lines show each word’s 3 strongest connections.', 'Springs between nearest neighbours'],
+  pacmap: ['PaCMAP', 'A newer cousin of UMAP that keeps both close neighbours and the big picture.', 'Local and global structure'],
 };
 let mode = BASE, morph = null;
 const modeBtns = {};
 for (const m of Object.keys(MODES)) {
   if (!LAY.modes.includes(m)) continue;
-  const b = document.createElement('button'); b.textContent = MODES[m][0]; b.onclick = () => setMode(m);
+  const b = document.createElement('button'); const kn = Object.keys(modeBtns).length + 1;
+  b.innerHTML = `<span>${MODES[m][0]}<small>${MODES[m][2]}</small></span><kbd>${kn}</kbd>`; b.onclick = () => setMode(m); b.title = MODES[m][1];
   document.getElementById('modes').appendChild(b); modeBtns[m] = b;
 }
 function setMode(m) {
@@ -471,6 +681,7 @@ function setMode(m) {
   mode = m;
   for (const [k, b] of Object.entries(modeBtns)) b.classList.toggle('on', k === m);
   document.getElementById('modeNote').textContent = MODES[m][1];
+  renderRegions(); syncState();
   const to = Float32Array.from(LAY.xyz[m], v => v * SCALE);
   CL = LAY.clusters[m].list; CLUSTER = Uint8Array.from(LAY.clusters[m].of); setMembers();
   CLUMPOF = Int32Array.from(LAY.clumpOf[m]);
@@ -531,45 +742,144 @@ modeBtns[BASE].classList.add('on'); document.getElementById('modeNote').textCont
 // ---------- controls ----------
 const $ = id => document.getElementById(id);
 let dirty = true;
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// ---- search with autocomplete: items (exact, then starts-with, then contains) and regions of this layout
+const LOW = D.words.map(x => x.toLowerCase());
+let qHits = [], qAct = 0;
+function runSearch() {
+  const w = $('q').value.trim().toLowerCase(), box = $('qres');
+  if (!w) { box.classList.remove('open'); qHits = []; return; }
+  const ex = [], st = [], co = [];
+  for (let i = 0; i < N && co.length < 40; i++) { const t = LOW[i]; if (t === w) ex.push(i); else if (t.startsWith(w)) { if (st.length < 40) st.push(i); } else if (t.includes(w)) co.push(i); }
+  st.sort((a, b) => LOW[a].length - LOW[b].length);
+  const items = [...ex, ...st, ...co].slice(0, 8);
+  const regs = LAY.macros[mode].map((q, g) => [q, g]).filter(([q]) => (q[7].note ? q[7].note.name + ' ' + q[7].note.theme : q[5]).toLowerCase().includes(w)).slice(0, 3);
+  qHits = [...items.map(i => ({ i })), ...regs.map(([, g]) => ({ g }))]; qAct = 0;
+  const mk = t => esc(t).replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), m => `<mark>${m}</mark>`);
+  let h = '', k = 0;
+  if (items.length) h += `<div class="h">${NOUN}</div>` + items.map(i => `<div class="r" data-k="${k++}"><span class="dot" style="background:${hex(D.score[i])}"></span><span class="tx">${mk(D.words[i])}</span><span class="sc num">${fmt(D.score[i])}</span></div>`).join('');
+  if (regs.length) h += `<div class="h">Regions · ${MODES[mode][0]}</div>` + regs.map(([q]) => `<div class="r" data-k="${k++}"><span class="dot" style="background:${hex(q[4], 0.2)};border-radius:2px"></span><span class="tx">${mk(q[7].note ? q[7].note.name : q[5])}</span><span class="sc num">${q[3].toLocaleString()}</span></div>`).join('');
+  if (!h) h = `<div class="empty">No match for “${esc(w)}”${SET === 'words' ? '' : '. Only a sample of the 1.95 million phrases is on the map.'}</div>`;
+  box.innerHTML = h; box.classList.add('open'); paintAct();
+  box.querySelectorAll('.r').forEach(e => e.onmousedown = ev => { ev.preventDefault(); qAct = +e.dataset.k; goSearch(); });
+}
+function paintAct() { $('qres').querySelectorAll('.r').forEach(e => e.classList.toggle('act', +e.dataset.k === qAct)); }
+function goSearch() {
+  const h = qHits[qAct]; if (!h) return;
+  $('qres').classList.remove('open'); $('q').blur();
+  if (h.i !== undefined) { pickedClump = pickedMacro = -1; macroMembers = new Set(); select(h.i, true); }
+  else { select(-1); showMacro(h.g); flyToPoint(macroPos[h.g], macroR[h.g] * 1.6); }
+}
+$('q').addEventListener('input', runSearch);
+$('q').addEventListener('focus', runSearch);
+$('q').addEventListener('blur', () => setTimeout(() => $('qres').classList.remove('open'), 120));
 $('q').addEventListener('keydown', e => {
-  if (e.key !== 'Enter') return;
-  const w = e.target.value.trim().toLowerCase();
-  let hit = index.has(w) ? index.get(w) : -1;
-  if (hit < 0 && SET !== 'words') { const lw = D.words.map(x => x.toLowerCase()); hit = lw.indexOf(w); if (hit < 0) hit = lw.findIndex(x => x.includes(w)); }
-  if (hit >= 0) select(hit, true); else $('info').textContent = `"${w}" isn't in the map` + (SET === 'words' ? '.' : ' (only a sample of the 1.95 million phrases is shown).');
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (qHits.length) { qAct = (qAct + (e.key === 'ArrowDown' ? 1 : qHits.length - 1)) % qHits.length; paintAct(); } }
+  else if (e.key === 'Enter') goSearch();
+  else if (e.key === 'Escape') { $('q').value = ''; runSearch(); $('q').blur(); }
 });
-addEventListener('keydown', e => { if (e.key === 'Escape') { select(-1); pickedClump = pickedMacro = -1; macroMembers = new Set(); dirty = true; } });
+function clearAll() { pickedClump = pickedMacro = -1; macroMembers = new Set(); select(-1); closeInsp(); renderRegions(); dirty = true; }
+// ---- inspector open / close (the 3D view re-centres in the free space)
+function openInsp(word) {
+  $('insp').classList.remove('closed'); $('wordTools').style.display = word ? '' : 'none'; $('insp').scrollTop = 0;
+  if (leftOpen && innerWidth < 1400 && tab !== 'regions') setTab(tab);   // narrow screens: tuck the left panel away so the map keeps room
+  if (!inspOpen) { inspOpen = true; fitView(); }
+}
+function closeInsp() { $('insp').classList.add('closed'); if (inspOpen) { inspOpen = false; fitView(); } }
+$('inspX').onclick = clearAll;
+// ---- left rail + panel tabs
+let tab = 'layout';
+function setTab(t) {
+  if (t === tab && leftOpen) { leftOpen = false; } else { tab = t; leftOpen = true; }
+  document.querySelectorAll('#rail .ib').forEach(b => b.classList.toggle('on', leftOpen && b.dataset.tab === tab));
+  document.querySelectorAll('#panel .sec').forEach(x => x.classList.toggle('on', x.dataset.tab === tab));
+  $('panel').classList.toggle('closed', !leftOpen); fitView(); dirty = true;
+}
+document.querySelectorAll('#rail .ib').forEach(b => b.onclick = () => setTab(b.dataset.tab));
+if (!leftOpen) { $('panel').classList.add('closed'); document.querySelectorAll('#rail .ib').forEach(b => b.classList.remove('on')); }
+// ---- regions list (macro clumps of the current layout), filterable
+function renderRegions() {
+  const f = ($('rq').value || '').trim().toLowerCase();
+  const rows = LAY.macros[mode].map((q, g) => [q, g]).filter(([q]) => !f || ((q[7].note ? q[7].note.name + ' ' + q[7].note.theme : '') + ' ' + q[5]).toLowerCase().includes(f))
+    .sort((a, b) => b[0][3] - a[0][3]);
+  $('regions').innerHTML = rows.map(([q, g]) => `<div class="rg${g === pickedMacro ? ' on' : ''}" data-g="${g}"><span class="dot" style="background:${hex(q[4], 0.2)};border-radius:3px"></span><span class="tx"><div>${esc(q[7].note ? q[7].note.name : q[5])}</div><small class="num">${q[3].toLocaleString()} ${NOUN} · ${q[7].members.length} clumps · avg ${fmt(q[4])}</small></span></div>`).join('') || '<div class="sub" style="padding:6px">No region matches.</div>';
+  $('regions').querySelectorAll('.rg').forEach(e => e.onclick = () => { const g = +e.dataset.g; select(-1); showMacro(g); flyToPoint(macroPos[g], macroR[g] * 1.6); });
+}
+$('rq').addEventListener('input', renderRegions);
+// ---- legend histogram: how many items at each sentiment, coloured by the scale
+(() => {
+  const c = $('hist'), dpr = devicePixelRatio || 1, W = c.clientWidth || 216, H = 34; c.width = W * dpr; c.height = H * dpr;
+  const g = c.getContext('2d'); g.scale(dpr, dpr); const B = 48, bins = new Array(B).fill(0);
+  for (const s of D.score) bins[Math.min(B - 1, Math.max(0, Math.floor((s + 1) / 2 * B)))]++;
+  const mx = Math.max(...bins), bw = W / B;
+  bins.forEach((n, k) => { const h = Math.max(1, Math.sqrt(n / mx) * (H - 2)); g.fillStyle = hex(-1 + (k + 0.5) / B * 2, 0.8); g.globalAlpha = 0.85; g.fillRect(k * bw + 0.5, H - h, bw - 1, h); });
+  $('legendN').textContent = `${N.toLocaleString()} ${NOUN}`;
+})();
+// ---- status line, shareable link (#layout=…&item=…), toast
+function status() {
+  const sel = selected >= 0 ? `<b>${esc(D.words[selected].length > 40 ? D.words[selected].slice(0, 40) + '…' : D.words[selected])}</b> selected` :
+    pickedMacro >= 0 ? `region <b>${esc((q => q[7].note ? q[7].note.name : q[5])(LAY.macros[mode][pickedMacro]))}</b>` :
+    pickedClump >= 0 ? `clump <b>${esc(LAY.clumps[mode][pickedClump][7].title)}</b>` : '';
+  $('status').innerHTML = `<span class="num">${N.toLocaleString()}</span> ${NOUN} · ${MODES[mode][0]}` + (sel ? ` · ${sel}<span class="clr" id="stClr">Clear</span>` : '');
+  const c = $('stClr'); if (c) c.onclick = clearAll;
+}
+function syncState() {
+  status();
+  const h = new URLSearchParams(); h.set('layout', mode); if (selected >= 0) h.set('item', D.words[selected]);
+  history.replaceState(null, '', location.pathname + location.search + '#' + h.toString());
+}
+let toastT;
+function toast(t, ms = 2600) { const e = $('toast'); e.innerHTML = t; e.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('show'), ms); }
+$('bShare').onclick = async () => { try { await navigator.clipboard.writeText(location.href); toast('Link to this view copied'); } catch { toast('Copy this page’s address to share the view'); } };
+$('bHelp').onclick = () => { $('help').hidden = false; };
+$('help').onclick = e => { if (e.target.id === 'help' || e.target.closest('.card') === null) $('help').hidden = true; };
+const zoomBy = f => { const off = camera.position.clone().sub(controls.target); flyTo = { from: controls.target.clone(), to: controls.target.clone(), camFrom: camera.position.clone(), camTo: controls.target.clone().add(off.multiplyScalar(f)), t: 0 }; };
+$('zIn').onclick = () => zoomBy(0.7); $('zOut').onclick = () => zoomBy(1.43);
+function uiRects() { return ['top', 'rail', 'panel', 'insp', 'legendBox', 'nav', 'status'].map(id => $(id)).filter(e => e && !e.classList.contains('closed') && e.offsetParent !== null).map(e => e.getBoundingClientRect()); }
+// ---- app shortcuts (flying keys are handled further down)
+addEventListener('keydown', e => {
+  const typing = e.target instanceof HTMLInputElement && e.target.type === 'text';
+  if (e.key === 'Escape') { if (!$('help').hidden) { $('help').hidden = true; return; } if (!typing) clearAll(); return; }
+  if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === '/') { e.preventDefault(); $('q').focus(); $('q').select(); }
+  else if (e.key === '?') { $('help').hidden = !$('help').hidden; }
+  else if (e.key === 'h' || e.key === 'H') $('mHome').click();
+  else if (e.key === '[') setTab(tab);
+  else if (e.key === '+' || e.key === '=') zoomBy(0.7);
+  else if (e.key === '-' || e.key === '_') zoomBy(1.43);
+  else if (/^[1-8]$/.test(e.key)) { const m = Object.keys(modeBtns)[+e.key - 1]; if (m) setMode(m); }
+});
 // clicking a clump: describe what it is and why it forms (text made in build_layouts.py describe())
 let pickedClump = -1;
 const KIND = { spelling: 'Spelling family', ending: 'Shared ending', feeling: 'Feeling group', meaning: 'Meaning group' };
 function showClump(k) {
   const q = LAY.clumps[mode][k], d = q[7]; pickedClump = k; pickedMacro = -1; macroMembers = new Set(); dirty = true;
   const info = document.getElementById('info');
-  info.innerHTML = `<div class="clumpCard"><span class="kind">${KIND[d.kind]}</span><br><b style="color:${hex(q[4], 0.25)}">${d.title}</b>
-    <p><b style="font-size:12px">Why it groups:</b> ${d.why}</p><ul>${d.facts.map(f => `<li>${f}</li>`).join('')}</ul>
-    <div class="ws">${d.words.map(w => `<span style="color:${hex(D.score[index.get(w)], 0.25)}">${w}</span>`).join('')}</div>
-    <button id="ckFly">Fly into this clump</button></div>`;
+  info.innerHTML = `<div class="clumpCard"><span class="kind">Clump · ${KIND[d.kind]}</span><div class="ititle" style="color:${hex(q[4], 0.25)}">${esc(d.title)}</div>
+    <div class="stats"><div class="stat"><small>${NOUN[0].toUpperCase() + NOUN.slice(1)}</small><b>${q[3].toLocaleString()}</b></div><div class="stat"><small>Avg sentiment</small><b style="color:${hex(q[4])}">${fmt(q[4])}</b></div></div>
+    <p><b>Why it groups</b>${d.why}</p><ul>${d.facts.map(f => `<li>${f}</li>`).join('')}</ul>
+    <div class="sh">Members</div><div class="ws">${d.words.map(w => `<span style="color:${hex(D.score[index.get(w)], 0.25)}">${esc(w)}</span>`).join('')}</div>
+    <button class="primary" id="ckFly">Fly into this clump</button></div>`;
+  openInsp(false); status();
   info.querySelectorAll('.ws span').forEach(e => e.onclick = () => select(index.get(e.textContent), true));
   document.getElementById('ckFly').onclick = () => flyToPoint(new THREE.Vector3(q[0] * SCALE, q[1] * SCALE, q[2] * SCALE), 9);
-  info.scrollIntoView({ block: 'start' });
 }
 function showMacro(g) {
   const q = LAY.macros[mode][g], d = q[7], CK = LAY.clumps[mode];
   pickedMacro = g; pickedClump = -1; macroMembers = new Set(d.members); dirty = true;
   const info = document.getElementById('info');
   const nt = d.note;
-  info.innerHTML = `<div class="clumpCard"><span class="kind">Macro clump</span><br><b style="color:${hex(q[4], 0.2)}">${nt ? nt.name : d.title}</b>
-    ${nt ? `<div style="font-size:11px;color:#8b92a5;margin-top:2px">${d.title}</div>
-    <p><b style="font-size:12px">Theme:</b> ${nt.theme}</p>
-    <p><b style="font-size:12px">Why these clumps are related:</b> ${nt.why_related}</p>
-    <p><b style="font-size:12px">Message:</b> ${nt.message}</p>` : `<p><b style="font-size:12px">Why it groups:</b> ${d.why}</p>`}
+  info.innerHTML = `<div class="clumpCard"><span class="kind">Region</span><div class="ititle" style="color:${hex(q[4], 0.2)}">${esc(nt ? nt.name : d.title)}</div>
+    ${nt ? `<div class="sub">${esc(d.title)}</div>` : ''}
+    <div class="stats"><div class="stat"><small>${NOUN[0].toUpperCase() + NOUN.slice(1)}</small><b>${q[3].toLocaleString()}</b></div><div class="stat"><small>Avg sentiment</small><b style="color:${hex(q[4])}">${fmt(q[4])}</b></div></div>
+    ${nt ? `<p><b>Theme</b>${nt.theme}</p><p><b>Why these clumps are related</b>${nt.why_related}</p><p><b>Message</b>${nt.message}</p>` : `<p><b>Why it groups</b>${d.why}</p>`}
     <ul>${d.facts.map(f => `<li>${f}</li>`).join('')}</ul>
-    <div style="font-size:11px;color:#8b92a5;margin-bottom:3px">Clumps inside (biggest first, click one):</div>
-    <div class="mlist">${d.members.map(k => `<div class="n" data-k="${k}"><span style="color:${hex(CK[k][4], 0.25)}">${CK[k][7].title}</span><span class="kind" style="margin:0 0 0 6px">${KIND[CK[k][7].kind]}</span></div>`).join('')}</div>
-    <button id="ckFly">Fly into this region</button></div>`;
+    <div class="sh">Clumps inside · biggest first</div>
+    <div class="mlist">${d.members.map(k => `<div class="n" data-k="${k}"><span style="color:${hex(CK[k][4], 0.25)};overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(CK[k][7].title)}</span><span class="kind" style="flex:none">${KIND[CK[k][7].kind]}</span></div>`).join('')}</div>
+    <button class="primary" id="ckFly">Fly into this region</button></div>`;
+  openInsp(false); status(); renderRegions();
   info.querySelectorAll('.mlist .n').forEach(e => e.onclick = () => showClump(+e.dataset.k));
   document.getElementById('ckFly').onclick = () => flyToPoint(macroPos[g], macroR[g] * 1.6);
-  info.scrollIntoView({ block: 'start' });
 }
 $('k').oninput = e => { K = +e.target.value; $('kv').textContent = K; if (selected >= 0) drawBubble(); dirty = true; };
 $('bsize').oninput = e => {
@@ -585,8 +895,8 @@ $('webK').oninput = e => { WEB_K = +e.target.value; $('wv').textContent = WEB_K;
 $('cFocus').onchange = e => { focus = e.target.checked; if (selected >= 0) drawBubble(); dirty = true; };
 $('cSim').onchange = e => { showSim = e.target.checked; if (selected >= 0) drawBubble(); dirty = true; };
 $('mRated').onclick = e => { preferRated = !preferRated; e.target.classList.toggle('on', preferRated); dirty = true; };
-$('mSpin').onclick = e => { controls.autoRotate = !controls.autoRotate; e.target.classList.toggle('on', controls.autoRotate); };
-$('mHome').onclick = () => { select(-1); flyTo = { from: controls.target.clone(), to: new THREE.Vector3(), camFrom: camera.position.clone(), camTo: HOME.clone(), t: 0 }; };
+$('mSpin').onclick = () => { controls.autoRotate = !controls.autoRotate; $('mSpin').classList.toggle('on', controls.autoRotate); };
+$('mHome').onclick = () => { clearAll(); flyTo = { from: controls.target.clone(), to: new THREE.Vector3(), camFrom: camera.position.clone(), camTo: HOME.clone(), t: 0 }; };
 controls.addEventListener('change', () => dirty = true);
 
 // hover + click: words when a bubble is open, otherwise the bubble itself
@@ -630,15 +940,16 @@ renderer.domElement.addEventListener('pointermove', ev => {
   const h = pick(ev);
   renderer.domElement.style.cursor = h.word !== undefined || h.cluster !== undefined || h.clump !== undefined || h.macro !== undefined ? 'pointer' : '';
   if (h.word === undefined && h.cluster === undefined && h.clump === undefined && h.macro === undefined) { tip.style.display = 'none'; return; }
-  tip.style.display = 'block'; tip.style.left = ev.clientX + 12 + 'px'; tip.style.top = ev.clientY + 12 + 'px';
+  tip.style.display = 'block'; tip.style.left = Math.min(ev.clientX + 14, innerWidth - 370) + 'px'; tip.style.top = ev.clientY + 14 + 'px';
   tip.innerHTML = h.word !== undefined
-    ? `<b>${D.words[h.word]}</b> <span style="color:${hex(D.score[h.word])}">${fmt(D.score[h.word])}</span>`
-    : h.macro !== undefined ? (q => `<b>${q[7].note ? q[7].note.name : q[5]}</b><br><span style="color:#8b92a5">macro clump · ${q[7].members.length} micro clumps, ${q[3].toLocaleString()} ${NOUN} · click for details</span>`)(LAY.macros[mode][h.macro])
-    : h.clump !== undefined ? (q => `<b>${q[5]}</b><br><span style="color:#8b92a5">clump of ${q[3]} ${NOUN} · avg ${fmt(q[4])} · click to see why it groups</span>`)(LAY.clumps[mode][h.clump])
-    : `<b>${CL[h.cluster].label.join(' · ')}</b><br><span style="color:#8b92a5">${CL[h.cluster].n} ${NOUN} · avg ${fmt(CL[h.cluster].s)} · click to open</span>`;
+    ? `<b>${esc(D.words[h.word])}</b> &nbsp;<span class="num" style="color:${hex(D.score[h.word])}">${fmt(D.score[h.word])}</span>${D.human[h.word] === null ? '' : `<div class="m">people rated ${fmt(D.human[h.word])}</div>`}`
+    : h.macro !== undefined ? (q => `<b>${esc(q[7].note ? q[7].note.name : q[5])}</b><div class="m">Region · ${q[7].members.length} clumps · ${q[3].toLocaleString()} ${NOUN} · click to read</div>`)(LAY.macros[mode][h.macro])
+    : h.clump !== undefined ? (q => `<b>${esc(q[5])}</b><div class="m">Clump · ${q[3]} ${NOUN} · avg ${fmt(q[4])} · click to see why it groups</div>`)(LAY.clumps[mode][h.clump])
+    : `<b>${esc(CL[h.cluster].label.join(' · '))}</b><div class="m">${CL[h.cluster].n.toLocaleString()} ${NOUN} · avg ${fmt(CL[h.cluster].s)} · click to fly in</div>`;
 });
 let downAt = null;
 renderer.domElement.addEventListener('pointerdown', ev => downAt = [ev.clientX, ev.clientY]);
+renderer.domElement.addEventListener('pointerleave', () => { tip.style.display = 'none'; });
 renderer.domElement.addEventListener('pointerup', ev => {
   if (!downAt || Math.hypot(ev.clientX - downAt[0], ev.clientY - downAt[1]) > 4) return;
   const h = pick(ev);
@@ -646,6 +957,7 @@ renderer.domElement.addEventListener('pointerup', ev => {
   else if (h.cluster !== undefined) flyToPoint(spheres[h.cluster].position, bR[h.cluster] * 1.3);
   else if (h.clump !== undefined) { if (selected >= 0) select(-1); showClump(h.clump); }
   else if (h.macro !== undefined) { if (selected >= 0) select(-1); showMacro(h.macro); }
+  else if (selected >= 0 || pickedClump >= 0 || pickedMacro >= 0) clearAll();   // click on empty space clears
 });
 addEventListener('resize', () => { fitView(); renderer.setSize(innerWidth, innerHeight); dirty = true; });
 
@@ -654,7 +966,7 @@ addEventListener('resize', () => { fitView(); renderer.setSize(innerWidth, inner
 const keys = new Set(), FLY_KEYS = new Set('KeyW KeyA KeyS KeyD KeyR KeyF KeyC KeyI KeyJ KeyK KeyL Space ArrowLeft ArrowRight ArrowUp ArrowDown ShiftLeft ShiftRight'.split(' '));
 addEventListener('keydown', e => {
   if (e.target instanceof HTMLInputElement && e.target.type === 'text') return;   // typing in the search box
-  if (!FLY_KEYS.has(e.code)) return;
+  if (!FLY_KEYS.has(e.code) || e.metaKey || e.ctrlKey || !$('help').hidden) return;
   keys.add(e.code); e.preventDefault(); flyTo = null;
 });
 addEventListener('keyup', e => keys.delete(e.code));
@@ -697,7 +1009,13 @@ renderer.setAnimationLoop(() => {
   }
   renderer.render(scene, camera);
 });
-window.__map = { select, index, flyToPoint, spheres, get CL() { return CL; }, get CLUSTER() { return CLUSTER; }, camera, controls, open, posArr, setMode, showMacro };
+// ---- restore a shared view (#layout=…&item=…), then first-visit hint
+renderRegions(); status();
+{ const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('layout') && LAY.modes.includes(h.get('layout')) && h.get('layout') !== mode) setMode(h.get('layout'));
+  const it = h.get('item'); if (it && index.has(it)) setTimeout(() => select(index.get(it), true), h.get('layout') && h.get('layout') !== BASE ? 1300 : 50); }
+if (!localStorage.getItem('ss-hint')) { setTimeout(() => toast('Drag to orbit · scroll to zoom · click anything to inspect · press <kbd>?</kbd> for shortcuts', 7000), 800); localStorage.setItem('ss-hint', '1'); }
+window.__map = { select, index, flyToPoint, spheres, get CL() { return CL; }, get CLUSTER() { return CLUSTER; }, camera, controls, open, posArr, setMode, showMacro, showClump, setTab };
 </script>
 </body>
 </html>

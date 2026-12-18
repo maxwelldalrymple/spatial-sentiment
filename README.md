@@ -340,3 +340,26 @@ The main viewer (`viz/index.html`) has a **Words / Phrases / Words + phrases** s
 | RoBERTa-large (published) | ~96% | ~59% |
 
 Weights are in `data/models/minilm-sst/`; results are in `results_finetune_minilm-sst.json`. Validation scores by epoch (SST-2 / SST-5): 90.5/51.0, 90.6/51.0, 90.7/52.0.
+
+### Viewer redesign (2026-12-18)
+
+The redesign is modelled on the common pattern in Nomic Atlas, Apple Embedding Atlas, TF Embedding Projector, WizMap and kepler.gl. The 3D engine and all its features are unchanged; the backup is `viz/old/index-before-redesign.html` (not in git).
+
+- **Canvas and top bar:** the 3D canvas fills the whole screen. The floating top bar has the dataset switch and search with autocomplete. Search covers items and this layout's regions, and supports arrow keys and Enter.
+- **Left rail:** four tabs:
+  - Layout: numbered layouts with short descriptions.
+  - Layers: regions, micro clumps and bubbles.
+  - Display: labels, filters and flying keys.
+  - Regions: a filterable list of the 30 regions.
+- **Right inspector:** opens only on selection, with cards for a word or phrase, a clump, or a region.
+  - The word card shows a sentiment meter (model ▮ vs people ○), score tiles, a link to the word's clump, the neighbour list, and neighbour, focus and strength controls.
+- **Bottom of the screen:**
+  - Legend with a sentiment histogram.
+  - Status line with a Clear link.
+  - Zoom in/out, reset and spin buttons.
+- **Colours and help:**
+  - Colour-blind-safe diverging scale: red, grey, teal.
+  - A `?` shortcuts overlay, and a first-visit hint.
+- **Shortcuts:** `/` search, `Esc` clear, `H` reset, `[` panel, `1`–`8` layouts, `+`/`-` zoom.
+- **Sharing:** links remember the view as `#layout=…&item=…`.
+- **Behaviour:** labels avoid the floating panels. On phones the panels become bottom sheets.
