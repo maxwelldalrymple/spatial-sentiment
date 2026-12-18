@@ -1,0 +1,13 @@
+{
+  "words only (no tags)": 0.8165137614678899,
+  "en-lexicon: tags only": 0.6192660550458715,
+  "en-lexicon: word_TAG": 0.8119266055045872,
+  "en-lexicon: words + tags": 0.8119266055045872,
+  "en-lexicon: adj/adv/verb/noun only": 0.8153669724770642,
+  "en-lexicon: adj/adv only": 0.7488532110091743,
+  "brill: tags only": 0.625,
+  "brill: word_TAG": 0.8142201834862385,
+  "brill: words + tags": 0.8142201834862385,
+  "brill: adj/adv/verb/noun only": 0.8119266055045872,
+  "brill: adj/adv only": 0.7488532110091743
+}

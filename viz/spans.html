@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phrase space · 3D sentiment map</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0d12; color: #e6e8ee; font: 13px/1.4 -apple-system, system-ui, sans-serif; overflow: hidden; }
+  #panel { position: absolute; top: 14px; left: 14px; width: 300px; max-height: calc(100% - 28px); overflow-y: auto; background: rgba(20,23,31,.94); border: 1px solid #262b38; border-radius: 10px; padding: 14px; z-index: 5; box-sizing: border-box; }
+  h1 { font-size: 15px; margin: 0 0 4px; }
+  .sub { color: #8b92a5; font-size: 11.5px; }
+  label { display: flex; justify-content: space-between; margin-top: 10px; color: #aab0c0; font-size: 12px; }
+  .chk { justify-content: flex-start; gap: 8px; align-items: center; color: #cfd4e2; cursor: pointer; }
+  select, input[type=text] { width: 100%; box-sizing: border-box; margin-top: 4px; background: #11141b; color: #e6e8ee; border: 1px solid #2a3040; border-radius: 6px; padding: 6px 8px; font-size: 12.5px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+  button { background: #1b1f2a; color: #cfd4e2; border: 1px solid #2a3040; border-radius: 6px; padding: 7px; font-size: 12px; cursor: pointer; }
+  button.on { background: #2a3350; border-color: #6d82d8; color: #fff; }
+  #legend { height: 8px; border-radius: 4px; margin-top: 10px; background: linear-gradient(90deg, #e0453a, #8b92a5, #2fbf71); }
+  .ticks { display: flex; justify-content: space-between; color: #8b92a5; font-size: 11px; margin-top: 3px; }
+  #info { margin-top: 12px; border-top: 1px solid #262b38; padding-top: 10px; }
+  #info table { width: 100%; border-collapse: collapse; font-size: 11.5px; margin-top: 6px; }
+  #info td { padding: 1px 0; color: #aab0c0; } #info td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+  #info tr.hl td { color: #fff; font-weight: 600; }
+  #labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; }
+  .lb { position: absolute; transform: translate(-50%, -50%); font: 600 11.5px -apple-system, system-ui, sans-serif; white-space: nowrap; text-shadow: 0 0 3px #0b0d12, 0 0 6px #0b0d12; }
+  .lb.w { font-style: italic; opacity: .85; }
+  #tip { position: absolute; z-index: 6; pointer-events: none; background: rgba(11,13,18,.92); border: 1px solid #2a3040; border-radius: 6px; padding: 5px 8px; font-size: 12px; max-width: 420px; display: none; }
+</style>
+</head>
+<body>
+<div id="panel">
+  <h1>Phrase space in 3D</h1>
+  <div class="sub"><a href="index.html" style="color:#9fb4ff">← word map</a></div>
+  <div class="sub" id="count"></div>
+  <input type="text" id="q" placeholder="Find a phrase… (press Enter)">
+  <label><span>Colour by</span></label>
+  <select id="colour"></select>
+  <div class="sub" id="colourNote" style="margin-top:4px"></div>
+  <div id="legend"></div><div class="ticks"><span id="t0">−1 negative</span><span>0</span><span id="t1">+1 positive</span></div>
+  <label class="chk"><input type="checkbox" id="cDiff"> Show disagreement with people (red = method too negative, green = too positive)</label>
+  <label><span>Layout</span></label>
+  <div class="row"><button id="lSpans" class="on">Phrases only</button><button id="lComb">Phrases + words</button></div>
+  <label class="chk"><input type="checkbox" id="cWords" checked> Show single words (in Phrases + words)</label>
+  <label class="chk"><input type="checkbox" id="cRated"> Only phrases people rated</label>
+  <label><span>Phrase length (words)</span><b id="lenv">1–99</b></label>
+  <div class="row"><input id="lenMin" type="range" min="1" max="40" value="1"><input id="lenMax" type="range" min="1" max="40" value="40"></div>
+  <label><span>Labels at once</span><b id="labv">35</b></label>
+  <input id="maxL" type="range" min="0" max="250" value="35" style="width:100%">
+  <div class="row"><button id="home">Zoom out</button><button id="spin">Spin</button></div>
+  <div class="sub" style="margin-top:10px">Keys: WASD move · Space/C up/down · Shift faster · J/L turn · I/K look up/down</div>
+  <div id="info">Hover a point to read it; click for all its scores. 120,000 of 1.95 million phrases are shown.</div>
+</div>
+<div id="labels"></div><div id="tip"></div>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+const $ = id => document.getElementById(id);
+const D = await (await fetch('spans/data.json')).json();
+const NS = D.text.length, NW = D.words.text.length, SCALE = 50;
+const NOTES = { human: 'What people said (Stanford, −1..+1). Grey = not rated.',
+  position: 'Score from the phrase’s place in the space (small neural net). Best method: .63 vs people.',
+  wmean_strength: 'Average of word scores, strong words count more. Best word method (.49).',
+  mean: 'Plain average of word scores (.47).', sum: 'Total of word scores (.41).', midrange: '(max + min) / 2 (.47).' };
+$('count').textContent = `${NS.toLocaleString()} phrases from the Stanford Sentiment Treebank, placed by meaning (MiniLM → UMAP). Colours are percentiles, so every method uses the same scale.`;
+for (const m of D.methods) $('colour').insertAdjacentHTML('beforeend', `<option value="${m}"${m === "position" ? " selected" : ""}>${m === 'position' ? 'position in space (best)' : m}</option>`);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true }); renderer.setPixelRatio(devicePixelRatio);
+renderer.setSize(innerWidth, innerHeight); document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 2000);
+const fitView = () => { camera.aspect = innerWidth / innerHeight; camera.setViewOffset(innerWidth, innerHeight, -Math.min(157, innerWidth * 0.18), 0, innerWidth, innerHeight); camera.updateProjectionMatrix(); };
+fitView(); const HOME = new THREE.Vector3(0, 0, 175); camera.position.copy(HOME);
+const controls = new OrbitControls(camera, renderer.domElement); controls.enableDamping = true;
+const neg = new THREE.Color('#e0453a'), mid = new THREE.Color('#8b92a5'), pos = new THREE.Color('#2fbf71');
+const col = v => { const c = new THREE.Color(); return v < 0 ? c.lerpColors(mid, neg, Math.min(1, -v)) : c.lerpColors(mid, pos, Math.min(1, v)); };
+const hex = v => '#' + col(v).getHexString();
+const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 32; const g = c.getContext('2d');
+  g.beginPath(); g.arc(16, 16, 14, 0, 7); g.fillStyle = '#fff'; g.fill(); return new THREE.CanvasTexture(c); })();
+
+function cloud(n, size) {
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+  g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+  const p = new THREE.Points(g, new THREE.PointsMaterial({ size, map: dot, alphaTest: 0.5, vertexColors: true, sizeAttenuation: true }));
+  p.frustumCulled = false; scene.add(p); return p;
+}
+const spans = cloud(NS, 0.55), words = cloud(NW, 0.4);
+let layout = "spans", colourBy = "position", diff = false, onlyRated = false, lenMin = 1, lenMax = 99, MAXL = 35, selected = -1;
+const sPos = spans.geometry.attributes.position.array, sCol = spans.geometry.attributes.color.array;
+const wPos = words.geometry.attributes.position.array, wCol = words.geometry.attributes.color.array;
+const show = new Uint8Array(NS);
+// morph between layouts
+let morph = null;
+function setLayout(l, instant) {
+  layout = l; $('lSpans').classList.toggle('on', l === 'spans'); $('lComb').classList.toggle('on', l === 'combined');
+  const to = Float32Array.from(D.xyz[l], v => v * SCALE);
+  if (instant) { sPos.set(to); spans.geometry.attributes.position.needsUpdate = true; } else morph = { from: sPos.slice(), to, t0: performance.now() };
+  words.visible = l === 'combined' && $('cWords').checked; dirty = true;
+}
+wPos.set(Float32Array.from(D.words.xyz, v => v * SCALE)); words.geometry.attributes.position.needsUpdate = true;
+D.words.score.forEach((s, i) => { const c = col(s); wCol[i * 3] = c.r * .45; wCol[i * 3 + 1] = c.g * .45; wCol[i * 3 + 2] = c.b * .45; });
+words.geometry.attributes.color.needsUpdate = true;
+
+function recolour() {
+  const C = D.colour[colourBy], Hh = D.colour.human;
+  for (let i = 0; i < NS; i++) {
+    const L = D.length[i]; show[i] = (!onlyRated || D.human[i] !== null) && L >= lenMin && L <= lenMax ? 1 : 0;
+    let c, f = show[i] ? 1 : 0;
+    if (diff) {
+      if (Hh[i] === null || colourBy === 'human') { c = mid; f *= 0.15; }
+      else { const hp = humanPct[i]; c = col((C[i] - hp) / 100); }
+    } else if (C[i] === null) { c = mid; f *= 0.22; }
+    else c = col(C[i] / 100);
+    if (selected >= 0 && i !== selected) f *= 0.35;
+    sCol[i * 3] = c.r * f; sCol[i * 3 + 1] = c.g * f; sCol[i * 3 + 2] = c.b * f;
+  }
+  spans.geometry.attributes.color.needsUpdate = true;
+  $('colourNote').textContent = NOTES[colourBy] || 'Word-combining method from build_spans.py, shown as a percentile.';
+  dirty = true;
+}
+// human score as a percentile among rated phrases, for the disagreement view
+const humanPct = new Float32Array(NS);
+{ const idx = [...Array(NS).keys()].filter(i => D.human[i] !== null).sort((a, b) => D.human[a] - D.human[b]);
+  idx.forEach((i, r) => humanPct[i] = (r / (idx.length - 1) * 2 - 1) * 100); }
+
+// ---- labels: nearest visible phrases (and words), no overlap
+const layer = $('labels'), pool = []; for (let i = 0; i < 260; i++) { const e = document.createElement('div'); e.className = 'lb'; e.style.display = 'none'; layer.appendChild(e); pool.push(e); }
+const v3 = new THREE.Vector3();
+function project(x, y, z) { v3.set(x, y, z).project(camera); if (v3.z > 1 || v3.z < -1) return null; return [(v3.x + 1) / 2 * innerWidth, (1 - v3.y) / 2 * innerHeight]; }
+let dirty = true;
+function layoutLabels() {
+  const boxes = [], fits = (x, y, w, h) => { if (x < 320 && y < innerHeight) return false; for (const b of boxes) if (Math.abs(b[0] - x) * 2 < b[2] + w && Math.abs(b[1] - y) * 2 < b[3] + h) return false; boxes.push([x, y, w, h]); return true; };
+  const cand = [], cx = camera.position.x, cy = camera.position.y, cz = camera.position.z;
+  for (let i = 0; i < NS; i++) if (show[i]) { const dx = sPos[i * 3] - cx, dy = sPos[i * 3 + 1] - cy, dz = sPos[i * 3 + 2] - cz; cand.push([dx * dx + dy * dy + dz * dz, i]); }
+  if (words.visible) for (let i = 0; i < NW; i++) { const dx = wPos[i * 3] - cx, dy = wPos[i * 3 + 1] - cy, dz = wPos[i * 3 + 2] - cz; cand.push([dx * dx + dy * dy + dz * dz, -1 - i]); }
+  cand.sort((a, b) => a[0] - b[0]);
+  let u = 0;
+  if (selected >= 0) { const s = project(sPos[selected * 3], sPos[selected * 3 + 1], sPos[selected * 3 + 2]); if (s) { const e = pool[u++]; e.className = 'lb'; e.textContent = D.text[selected]; e.style.color = '#fff'; e.style.left = s[0] + 'px'; e.style.top = s[1] + 'px'; e.style.display = 'block'; boxes.push([s[0], s[1], D.text[selected].length * 7, 16]); } }
+  for (const [, k] of cand) {
+    if (u >= Math.min(MAXL + 1, pool.length) || cand.length === 0) break;
+    const isW = k < 0, i = isW ? -1 - k : k; if (!isW && i === selected) continue;
+    const P = isW ? wPos : sPos, s = project(P[i * 3], P[i * 3 + 1], P[i * 3 + 2]); if (!s) continue;
+    const t = isW ? D.words.text[i] : D.text[i]; if (t.length > 60) continue;
+    if (!fits(s[0], s[1], t.length * 6.6 + 6, 15)) continue;
+    const e = pool[u++]; e.className = isW ? 'lb w' : 'lb'; e.textContent = t;
+    const C = isW ? D.words.score[i] : (D.colour[colourBy][i] ?? 0) / 100; e.style.color = hex(C);
+    e.style.left = s[0] + 'px'; e.style.top = s[1] + 'px'; e.style.display = 'block';
+  }
+  for (let k = u; k < pool.length; k++) pool[k].style.display = 'none';
+}
+
+// ---- picking (screen-space nearest visible phrase within 9 px)
+function pick(x, y) {
+  let best = -1, bd = 81;
+  for (let i = 0; i < NS; i++) {
+    if (!show[i]) continue; const s = project(sPos[i * 3], sPos[i * 3 + 1], sPos[i * 3 + 2]); if (!s) continue;
+    const d = (s[0] - x) ** 2 + (s[1] - y) ** 2; if (d < bd) { bd = d; best = i; }
+  }
+  return best;
+}
+const fmt = v => v === null || v === undefined ? '—' : (v >= 0 ? '+' : '') + (+v).toFixed(2);
+function details(i) {
+  selected = i; recolour();
+  if (i < 0) { $('info').textContent = 'Hover a point to read it; click for all its scores.'; return; }
+  const rows = D.methods.slice(2).map(m => [m, D.raw[m][i], D.colour[m][i]]);
+  $('info').innerHTML = `<b style="font-size:14px">“${D.text[i]}”</b>
+    <div class="sub">${D.length[i]} word${D.length[i] === 1 ? "" : "s"}${D.in_train[i] ? ' · in the neural net’s training set' : ''}</div>
+    <table><tr class="hl"><td>people (Stanford)</td><td style="color:${D.human[i] === null ? '#8b92a5' : hex(D.human[i])}">${D.human[i] === null ? 'not rated' : fmt(D.human[i])}</td></tr>
+    <tr class="hl"><td>position in space</td><td style="color:${hex(D.position[i])}">${fmt(D.position[i])}</td></tr>
+    ${rows.map(([m, raw, p]) => `<tr${m === colourBy ? ' class="hl"' : ''}><td>${m}</td><td><span style="color:${hex(p / 100)}">${fmt(raw)}</span> <span style="color:#5f6678">(${p > 0 ? '+' : ''}${p})</span></td></tr>`).join('')}</table>
+    <div class="sub" style="margin-top:6px">Numbers: the method’s raw value (percentile in brackets). Esc clears.</div>`;
+}
+const tip = $('tip'); let lastHover = 0;
+renderer.domElement.addEventListener('pointermove', e => {
+  const now = performance.now(); if (now - lastHover < 60) return; lastHover = now;
+  const i = pick(e.clientX, e.clientY);
+  if (i < 0) { tip.style.display = 'none'; renderer.domElement.style.cursor = ''; return; }
+  renderer.domElement.style.cursor = 'pointer';
+  tip.innerHTML = `<b>${D.text[i]}</b><br><span style="color:#8b92a5">people ${fmt(D.human[i])} · position ${fmt(D.position[i])} · ${colourBy} ${fmt(colourBy === 'human' ? D.human[i] : colourBy === 'position' ? D.position[i] : D.raw[colourBy][i])}</span>`;
+  tip.style.display = 'block'; tip.style.left = e.clientX + 14 + 'px'; tip.style.top = e.clientY + 14 + 'px';
+});
+let downAt = null;
+renderer.domElement.addEventListener('pointerdown', e => downAt = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerup', e => { if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 4) return; const i = pick(e.clientX, e.clientY); if (i >= 0) details(i); });
+
+// ---- controls
+let flyTo = null;
+function flyToPoint(i) { const t = new THREE.Vector3(sPos[i * 3], sPos[i * 3 + 1], sPos[i * 3 + 2]); const dir = camera.position.clone().sub(controls.target).normalize();
+  flyTo = { from: controls.target.clone(), to: t, camFrom: camera.position.clone(), camTo: t.clone().add(dir.multiplyScalar(12)), t: 0 }; }
+$('q').addEventListener('keydown', e => { if (e.key !== 'Enter') return; const q = e.target.value.trim().toLowerCase(); if (!q) return;
+  let best = -1; for (let i = 0; i < NS; i++) { const t = D.text[i].toLowerCase(); if (t === q) { best = i; break; } if (best < 0 && t.includes(q)) best = i; }
+  if (best < 0) { $('info').textContent = `No shown phrase contains “${q}” (only 120,000 of 1.95 million are on the map).`; return; } details(best); flyToPoint(best); });
+$('colour').onchange = e => { colourBy = e.target.value; recolour(); if (selected >= 0) details(selected); };
+$('cDiff').onchange = e => { diff = e.target.checked; recolour(); };
+$('lSpans').onclick = () => setLayout('spans'); $('lComb').onclick = () => setLayout('combined');
+$('cWords').onchange = () => { words.visible = layout === 'combined' && $('cWords').checked; dirty = true; };
+$('cRated').onchange = e => { onlyRated = e.target.checked; recolour(); };
+const lenUpd = () => { lenMin = +$('lenMin').value; lenMax = +$('lenMax').value; if (lenMax >= 40) lenMax = 99; $('lenv').textContent = `${lenMin}–${lenMax === 99 ? '40+' : lenMax}`; recolour(); };
+$('lenMin').oninput = lenUpd; $('lenMax').oninput = lenUpd;
+$('maxL').oninput = e => { MAXL = +e.target.value; $('labv').textContent = MAXL; dirty = true; };
+$('home').onclick = () => { flyTo = { from: controls.target.clone(), to: new THREE.Vector3(), camFrom: camera.position.clone(), camTo: HOME.clone(), t: 0 }; };
+$('spin').onclick = () => { controls.autoRotate = !controls.autoRotate; $('spin').classList.toggle('on', controls.autoRotate); };
+controls.addEventListener('change', () => dirty = true);
+addEventListener('resize', () => { fitView(); renderer.setSize(innerWidth, innerHeight); dirty = true; });
+
+// keyboard flying, same keys as the hyperspace sim and the word map
+const keys = new Set(), FLY = new Set('KeyW KeyA KeyS KeyD KeyR KeyF KeyC KeyI KeyJ KeyK KeyL Space ArrowLeft ArrowRight ArrowUp ArrowDown ShiftLeft ShiftRight'.split(' '));
+addEventListener('keydown', e => { if (e.key === 'Escape') { details(-1); return; } if (e.target instanceof HTMLInputElement && e.target.type === 'text') return; if (!FLY.has(e.code)) return; keys.add(e.code); e.preventDefault(); flyTo = null; });
+addEventListener('keyup', e => keys.delete(e.code)); addEventListener('blur', () => keys.clear());
+const kv = (...c) => c.some(x => keys.has(x)) ? 1 : 0, vel = new THREE.Vector3(), _f = new THREE.Vector3(), _r = new THREE.Vector3(), _u = new THREE.Vector3(0, 1, 0), _d = new THREE.Vector3();
+let lastT = performance.now();
+function keyFly() {
+  const now = performance.now(), dt = Math.min(0.05, (now - lastT) / 1000); lastT = now;
+  const x = kv('KeyD', 'ArrowRight') - kv('KeyA', 'ArrowLeft'), y = kv('Space', 'KeyR') - kv('KeyC', 'KeyF'), z = kv('KeyW', 'ArrowUp') - kv('KeyS', 'ArrowDown');
+  const yaw = (kv('KeyJ') - kv('KeyL')) * 1.3 * dt, pitch = (kv('KeyI') - kv('KeyK')) * 1.3 * dt;
+  camera.getWorldDirection(_f); _r.crossVectors(_f, _u).normalize();
+  _d.set(0, 0, 0).addScaledVector(_r, x).addScaledVector(_u, y).addScaledVector(_f, z);
+  if (_d.lengthSq() > 0) _d.normalize().multiplyScalar((keys.has('ShiftLeft') || keys.has('ShiftRight') ? 3.6 : 1.6) * 14);
+  vel.lerp(_d, Math.min(1, dt * 8));
+  if (vel.lengthSq() > 1e-4) { const st = vel.clone().multiplyScalar(dt); camera.position.add(st); controls.target.add(st); dirty = true; }
+  if (yaw || pitch) { const off = controls.target.clone().sub(camera.position), dist = Math.max(off.length(), 6); off.normalize().applyAxisAngle(_u, yaw);
+    const r2 = new THREE.Vector3().crossVectors(off, _u).normalize(), up = off.clone().applyAxisAngle(r2, pitch); if (Math.abs(up.y) < 0.97) off.copy(up);
+    controls.target.copy(camera.position).addScaledVector(off, dist); dirty = true; }
+}
+setLayout('spans', true); recolour();
+let lastLab = 0;
+renderer.setAnimationLoop(() => {
+  keyFly();
+  if (flyTo) { flyTo.t = Math.min(1, flyTo.t + 0.025); const e = 1 - Math.pow(1 - flyTo.t, 3);
+    controls.target.lerpVectors(flyTo.from, flyTo.to, e); camera.position.lerpVectors(flyTo.camFrom, flyTo.camTo, e); if (flyTo.t >= 1) flyTo = null; dirty = true; }
+  if (morph) { const t = Math.min(1, (performance.now() - morph.t0) / 1200), e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    for (let k = 0; k < sPos.length; k++) sPos[k] = morph.from[k] + (morph.to[k] - morph.from[k]) * e;
+    spans.geometry.attributes.position.needsUpdate = true; if (t >= 1) morph = null; dirty = true; }
+  controls.update();
+  const now = performance.now();
+  if (dirty && now - lastLab > 90) { layoutLabels(); dirty = false; lastLab = now; }
+  renderer.render(scene, camera);
+});
+window.__spans = { D, details, setLayout, camera, controls };
+</script>
+</body>

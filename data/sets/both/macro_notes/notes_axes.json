@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Rare adverbs and positive odds and ends",
+  "theme": "A mildly positive mixed region of unusual adverbs, positive words and short phrases.",
+  "why_related": "One pocket mixes \"unboundedly\", \"with awe\", \"affluence\" and \"widespread\"; another has \"eyeful\", \"fitfully\", \"sentimental\" and \"more successful\"; a third has \"concertedly\", \"lazily\" and \"romancing\". The meanings differ a lot. What they share is being rare, longer words (many ending in -ly) with a slight positive lean (about +0.2), so the link is partly word shape and partly tone.",
+  "message": "The model groups rare adverbs by their form and a faint positive feel, not by one topic."
+ },
+ {
+  "id": 1,
+  "name": "Abstract fragments about life and society",
+  "theme": "A neutral region of vague fragments about situations, narrative and society.",
+  "why_related": "The two biggest pockets are fragments: \"in sight , and the whole of\", \"it 's about\", \"a life in stasis\" in one, and \"familiar situations and\", \"the fleeting joys\", \"of the cultural elite as\" in the other. A third has \"in contrasts\", \"narrative form\" and \"an especially poignant\". The link is an abstract, descriptive register and loose grammar, with sentiment near zero.",
+  "message": "Abstract critic-speak fragments land together in the neutral middle."
+ },
+ {
+  "id": 2,
+  "name": "Negative film complaints",
+  "theme": "A negative region of critical phrases about a film's weaknesses.",
+  "why_related": "The larger pocket mixes \"the movie in a superficial way , while never\", \"feels less like bad cinema\" and \"your film becomes boring , and your\". The more negative pocket holds \"The film 's lack of\" and \"trivializes the movie with too many nervous gags and pratfalls\". Shared words film and movie plus criticism tie them together.",
+  "message": "Criticism that mentions the film itself clusters by both tone and the repeated words film and movie."
+ },
+ {
+  "id": 3,
+  "name": "Comedy and drama that fall flat",
+  "theme": "A clearly negative region of long phrases about stale, empty comedy and drama.",
+  "why_related": "Two pockets, both strongly negative: \"sinks further and further into comedy futility\", \"the stale , standard , connect-the-dots storyline which\" in one, and \"a pure comedy with absolutely no meaning , and no desire\" and \"Lacks dramatic punch and depth\" in the other. They share words like comedy and drama and an emphatically negative tone.",
+  "message": "Strongly negative verdicts on comedy and drama form a tight pocket."
+ },
+ {
+  "id": 4,
+  "name": "Film and cinema as a subject",
+  "theme": "A near-neutral region of fragments that talk about film, cinema and filmmakers.",
+  "why_related": "One pocket holds \"Even film silliness\", \"as bold as anything the cinema\" and \"ponder anew what a movie can be\". The second holds \"the filmmakers ' motives\" and \"the actors provide scant reason\". Meaning is varied; the main link is the shared words film, cinema, movie and filmmakers.",
+  "message": "Phrases that mention film or cinema cluster by word, with sentiment averaging out to zero."
+ },
+ {
+  "id": 5,
+  "name": "Scenes and Hollywood genre talk",
+  "theme": "A near-neutral region about scenes, Hollywood and genre.",
+  "why_related": "The larger pocket has \"the numerous scenes of\", \"scenes and occasionally\" and \"in virtually every scene\". A smaller, mildly negative pocket has \"falling into the Hollywood trap and\" and \"flick cliches\". The link is the words scene, movie and Hollywood.",
+  "message": "Industry and scene vocabulary groups by topic, with a small negative edge."
+ },
+ {
+  "id": 6,
+  "name": "Positive single words",
+  "theme": "A clearly positive region almost entirely of single positive and unusual words.",
+  "why_related": "One large pocket holds \"style\", \"emergent\", \"multitalented\", \"researcher\", \"courtly\", \"dexterous\"; a smaller, more positive one holds \"masterwork\", \"applause\", \"dreams\" and \"excite\". Not all are strictly about praise (\"researcher\" is neutral), but the region averages about +0.43, so the model has put admiring and skill-related words together.",
+  "message": "Single words with a positive feel cluster, even loosely related ones."
+ },
+ {
+  "id": 7,
+  "name": "Abstract ideas and culture",
+  "theme": "A neutral region of fragments about ideas, philosophy and culture.",
+  "why_related": "One pocket has \"the philosophical\", \"The idea of\", \"in the tradition of The\" and \"of the human heart\". The other has \"in common with them\", \"puckishly\", \"premedical\" and \"Our culture\". It is mixed: abstract-sounding phrases and a few odd words.",
+  "message": "Abstract, cultural vocabulary groups by register rather than by tone."
+ },
+ {
+  "id": 8,
+  "name": "Negative single words",
+  "theme": "A strongly negative region of single words for ugliness, cruelty and failure.",
+  "why_related": "The biggest pocket holds \"senselessly\", \"dissatisfying\", \"revolting\", \"brainlessly\" and \"unluckiness\". A smaller one holds \"desertion\", \"discombobulate\", \"sulkiness\" and \"ruins a\". The average is about -0.45, the most negative of the word groups.",
+  "message": "The model treats negative words as a family, with meaning and spelling (-ly, -ness endings) both helping."
+ },
+ {
+  "id": 9,
+  "name": "Time, life and everyday phrases",
+  "theme": "A large neutral miscellany of fragments about time, life and common phrases.",
+  "why_related": "The biggest pocket mixes \"to the last\", \"to the past\", \"lives and\", \"of Life\" and \"for years\". Others have \"on life\", \"sex and\", \"once in a while\" and \"in quite a while\". Time words and 'life' show up repeatedly, but most of this region is grammatical filler with no sentiment.",
+  "message": "Time and life words give a weak thematic pull to a large mass of neutral fragments."
+ },
+ {
+  "id": 10,
+  "name": "Praise for films and cinema",
+  "theme": "A positive region of long phrases praising a film or the movies.",
+  "why_related": "The biggest pocket has \"A bold and subversive film\" and \"thought-provoking foreign cinema\". The second, smaller and less positive, has \"a movie worthy of his\" and \"for an intelligent movie in which you can release your pent up anger\". The link is positive tone and the words film, movie and cinema.",
+  "message": "Praise that names the film itself clusters together."
+ },
+ {
+  "id": 11,
+  "name": "Everyday phrases and actions",
+  "theme": "A neutral miscellany of fragments about doing, going and working.",
+  "why_related": "Pockets include \"at play\", \"to work from\", \"to his crew\", then \"into that\", \"the choices\", \"in the past\", and \"at war\", \"in a hurry\", \"pursued\". There is no clear topic; the link is short everyday phrases of motion and activity.",
+  "message": "Short everyday phrases group by grammar and loose action words with no sentiment."
+ },
+ {
+  "id": 12,
+  "name": "Un- words and odd adverbs",
+  "theme": "A mildly negative region of un- prefixed and unusual words.",
+  "why_related": "One pocket: \"unmodified\", \"an unsettled\", \"atypical\", \"uneventfully\", \"foolhardily\", \"undeniable\". The link is mostly spelling (the un- and -ly shapes) with a slight negative sense of things being off or odd.",
+  "message": "The model clusters words by prefix and suffix, giving a mild negative lean to the un- family."
+ },
+ {
+  "id": 13,
+  "name": "Nouns and places",
+  "theme": "A neutral region of short noun phrases about objects and places.",
+  "why_related": "One pocket has \"the pocket\", \"a work\", \"the Country\", \"the country\" and \"underpants\". The other has \"an image\", \"up the\", \"The combination\", \"transponder\" and \"a City\". The link is a determiner followed by a concrete noun, so grammar plays as much a role as meaning.",
+  "message": "Article-plus-noun fragments cluster by structure."
+ },
+ {
+  "id": 14,
+  "name": "Essence and human spirit",
+  "theme": "A positive region of abstract positive nouns and uplifting phrases.",
+  "why_related": "One pocket holds \"essentiality\", \"essentialism\", \"audaciousness\" and \"the human spirit triumphs\", with \"solid , psychological\". The abstract -ity, -ness and -ism nouns plus uplifting tone link them. It is positive (about +0.36).",
+  "message": "Abstract nouns with uplifting meaning cluster by both suffix and mood."
+ },
+ {
+  "id": 15,
+  "name": "Happy endings and fanciful flourishes",
+  "theme": "A positive region of phrases about upbeat, imaginative films.",
+  "why_related": "One pocket holds \"of a happy ending\", \"via surrealist flourishes\", \"action-packed an experience\" and \"the twisted humor\". It is a single positive pocket (about +0.31) tied by playful, imaginative praise.",
+  "message": "Light, imaginative praise forms a small positive pocket."
+ },
+ {
+  "id": 16,
+  "name": "Storylines and audiences",
+  "theme": "A small neutral region about stories and the audience.",
+  "why_related": "The one pocket has \"The storylines\", \"the storylines\", \"thirst of an audience\" and \"a story for more than four minutes\". Repeats and the word story link it.",
+  "message": "The model groups story talk even in small numbers, and repeated phrases tighten the pocket."
+ },
+ {
+  "id": 17,
+  "name": "Odd nouns, colours and chemicals",
+  "theme": "A neutral mixed region of unusual nouns and short fragments.",
+  "why_related": "One pocket holds \"puce\", \"citrate\", \"gules\", \"cyanide\" and \"kerchief\" (colours and substances). Another holds \"tumble\", \"this load\", \"frazzle\". A third holds \"girl 's\", \"Women 's\", \"sextet\" and \"apace\". It is mixed, with only the first pocket having a clear theme.",
+  "message": "Rare words group by loose meaning and look, with little sentiment."
+ },
+ {
+  "id": 18,
+  "name": "Workplace titles and bosses",
+  "theme": "A small mildly positive region of job titles.",
+  "why_related": "One pocket has \"supervisor\", \"chief\", \"staffer\" and \"cabal\", plus \"fantail\" and \"programme\" that fit less well. The link is roles in an organisation.",
+  "message": "Job-title words form a clean meaning cluster."
+ },
+ {
+  "id": 19,
+  "name": "Vivid, worthwhile moviegoing",
+  "theme": "A strongly positive region of phrases praising a film.",
+  "why_related": "One pocket (about +0.47) holds \"vivid , vibrant individual and the movie 's\", \"overall feel of the film is\", \"and thought-provoking film\" and \"a worthwhile moviegoing experience\". The link is positive tone and the words film and movie.",
+  "message": "Positive film praise clusters by tone and shared words."
+ },
+ {
+  "id": 20,
+  "name": "Un- words and odd verbs",
+  "theme": "A mildly negative region of odd verbs and un- words.",
+  "why_related": "One pocket has \"overlong\", \"dilation\", \"out of reach\", \"unplanned\", \"gallows\"; the other has \"unglazed\", \"divining\", \"drooling\", \"unrhymed\" and \"outdone\". The link is mostly spelling (un-, -ed, -ing) plus a slightly negative mood.",
+  "message": "Word shape and slight negativity group these words more than shared meaning."
+ },
+ {
+  "id": 21,
+  "name": "Style and ultimate mysteries",
+  "theme": "A mildly positive region of phrases about style and mystery.",
+  "why_related": "One pocket: \"a surprise by the time\", \"ultimate mysteries\", \"with its own style\", \"with a visual style\", \"labor of love that\". The link is a mild positive tone and the word style.",
+  "message": "Phrases about style and artistry cluster in a small positive pocket."
+ },
+ {
+  "id": 22,
+  "name": "Film and movie fragments",
+  "theme": "A large neutral region dominated by the words film and movie.",
+  "why_related": "The pockets are \"The film 's\", \"throughout the film\", \"of the actors\" (140 items) and \"of movies\", \"movie life\", \"For a film about action\". Meaning is thin and sentiment is zero, so the link is the shared word film or movie.",
+  "message": "This is a clear word effect: the model clumps by the word 'film' itself."
+ },
+ {
+  "id": 23,
+  "name": "Tools, bridges and rare words",
+  "theme": "A neutral mixed region of rare nouns and objects.",
+  "why_related": "One pocket has \"erector\", \"bridge\", \"sharp\", \"hip\", \"galt\" and \"ice cream\"; the other has \"colloquium\", \"rotatable\", \"capful\" and \"acquitter\". They are mostly rare single words with no shared topic, and the link is largely rarity.",
+  "message": "Rare, odd words land together because the model has little context for them."
+ },
+ {
+  "id": 24,
+  "name": "Directors, screenplays and put-downs",
+  "theme": "A negative region of phrases that criticise directors and screenplays.",
+  "why_related": "One pocket has \"too burdened by the actor\", \"fearing that his film is molto superficiale\" and \"a movie character more unattractive or odorous\". Another has \"around his screenplay 's sappier elements\" and \"directors , sadly proving once again ego does n't always go hand\". The link is negative tone about directors and writers.",
+  "message": "Criticism aimed at filmmakers forms its own negative pocket."
+ },
+ {
+  "id": 25,
+  "name": "Superlative film praise",
+  "theme": "A strongly positive region praising a film's craft.",
+  "why_related": "One pocket (about +0.45) has \"The film 's greatest asset\", \"profound cinema\", \"cinematography and exhilarating\" and a long line about a fascinating film. The link is superlative praise and the words film and cinema.",
+  "message": "Strong, glowing film praise clusters tightly."
+ },
+ {
+  "id": 26,
+  "name": "Scenes, movies and acting",
+  "theme": "A neutral region about scenes, acting and stage.",
+  "why_related": "One pocket has \"most of the scenes\", \"of the smaller scenes\", \"about this movie\", \"acting lessons\" and \"originated the characters on stage\". The link is scene and acting words.",
+  "message": "Performance and scene vocabulary group by topic."
+ },
+ {
+  "id": 27,
+  "name": "Scenes and directors",
+  "theme": "A neutral region of phrases about scenes and directors.",
+  "why_related": "One pocket of 117 items, such as \"the scenes\", \"in another movie\", \"the director 's\", \"The director 's\" and \"of this movie\". The link is mostly the words scene, movie and director, and the grammar of 'the X 's'.",
+  "message": "The model groups by shared words and a common possessive pattern."
+ },
+ {
+  "id": 28,
+  "name": "TV, brothers and possessives",
+  "theme": "A neutral miscellany of TV, names and possessive phrases.",
+  "why_related": "One pocket has \"of the TV\", \"between the brothers\", \"original Men\", \"the video games\" and \"Peter Mattei 's\". Names and screen media (TV, video games) are the main hint, but the link is partly the possessive 's pattern.",
+  "message": "Names and screen media cluster with possessive fragments."
+ },
+ {
+  "id": 29,
+  "name": "Clever, provocative film praise",
+  "theme": "A very positive region of phrases praising a film.",
+  "why_related": "One pocket (about +0.59, the most positive here) has \"fiercely clever and subtle film\", \"A perfectly competent and often imaginative film\" and \"A comprehensive and provocative film\". The link is glowing adjectives followed by the word film.",
+  "message": "The most enthusiastic praise sits together, linked by adjectives plus 'film'."
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Excess, limits and direction",
+  "theme": "Words about degree, speed, timing and opposition, built mostly from prefixes such as over-, under-, out- and counter-.",
+  "why_related": "The biggest pockets are prefix families: the over- family (overtired, overeaten, overexert) and the under- family (undercurrent, undersupply), plus out- (outwit, outdoes) and counter- (countermeasure, counteroffer). Alongside them sit two true meaning groups, speed words (quickly, rapid, speedy) and clock/time words (clock, timing). The prefix families are held together largely by spelling, since MiniLM reads over- and under- as shared pieces; speed and time are linked to them by the idea of measuring how much, how fast, how soon.",
+  "message": "Degree and direction share one neighbourhood: the model treats over-, under-, out- and counter- as variations on how far or against what something goes, and the negative tilt of over-/under- words (too much, too little) shows in their sentiment."
+ },
+ {
+  "id": 1,
+  "name": "Animals, wood and first names",
+  "theme": "A broad region of animals (fish, dogs, deer, birds), wood and timber words, and common given names.",
+  "why_related": "The fish family (redfish, whitefish, bluefish) and dog words (canine, pup, doggie) are plain animal meaning. Wood and timber (lumber, woodwork) sit near them because many animal and farm compounds contain wood or wood-like parts (woodpecker, dogwood). The -head family (deadhead, hothead, fathead) is a spelling cluster that lands here through the shared sub-word, and is notably negative because most of its members are insults. The first names (rebecca, kathy, diane) group because the model sees them as one kind of token.",
+  "message": "Concrete, everyday nature words cluster by what they are; where the pull is spelling (-head, -wood) the model groups by word piece even when the meanings differ."
+ },
+ {
+  "id": 2,
+  "name": "Un-, in- and im- negations",
+  "theme": "Words that deny or reverse something, almost all starting with un-, in- or im-.",
+  "why_related": "The in- family (indecipherable, indivisible, indubitable), the im- family (implosive, impassive), the un- participles (unassisted, unadorned, untraded) and in- words like insolent and insipid sit together because they share a negating prefix. The alliteration words (alliterative, allusive) are a meaning group that comes in through the al-/in- word shapes rather than through negation. The link here is mostly spelling: the model reads the prefix and puts words that start the same way in one place, even when in- is not really a negative (insole, implosion).",
+  "message": "A negating prefix is a strong organiser: the model gathers un-/in-/im- words by their first letters, and the region leans negative (54 percent) because the prefix carries a sense of lack."
+ },
+ {
+  "id": 3,
+  "name": "Re-, con- and pre- word beginnings",
+  "theme": "Words built on re-, con-, pre- and ir-, about repeating, restoring, and things that come before or against.",
+  "why_related": "The con- family (contingence, constriction, concoct) is the largest and is a spelling group. Next to it sit the re- words in two flavours: reinsure, reinstate (meaning: putting something back), and retrace, reenact, retook (doing again). The pre- family (pretrial, preexisting) and the ir- family (irreversibly, irresistibly) are further prefix pockets. They sit together because Latin-derived prefixes share a formal, abstract register. The ir- group is notably negative, while the re- restoration words are warm.",
+  "message": "The model reads a formal Latin-prefix layer of English as one neighbourhood, and within it re- words about restoring and repeating come out friendlier than ir- words about what cannot be done."
+ },
+ {
+  "id": 4,
+  "name": "Grief, emotion and be- verbs",
+  "theme": "A negative emotional region of mourning, sorrow and distress, mixed with several unrelated prefix families.",
+  "why_related": "The strongest group is feeling-based: mourning, sadness, sorrowing, mournful (average about -0.5). The ego words (egotism, egoist) and emotion words (emotive, emanate, empties) sit with it through emo-/em- shapes. The -fully adverbs (tastefully, tactfully) and the be- verbs (besiege, befoul, besmirch) group by spelling and by often describing slights or distress. The per- family (perversity, perpetuate, pervade) is pure spelling. So the core is genuine sorrow, with the rest drawn in by shared word pieces and a mildly negative tone.",
+  "message": "Strong negative feeling words form a tight core, and the model builds a wider region around it from words that merely look similar or share a gloomy tone."
+ },
+ {
+  "id": 5,
+  "name": "Guns, sport, film and games",
+  "theme": "The things people shoot, play, watch and draw: weapons, sport, cinema, boxing, printing and sketching.",
+  "why_related": "Gun words (rifle, pistol, firearm) are the largest group and are negative; sport (athletes, sporting) and film (cinema, filmmakers) are positive and are the shared leisure link. Boxing, drawing (sketch, draw) and printing are activities in the same family as playing and recording, and compounds like gunplay, playback and paintball tie the play and weapon senses together by shared roots. What links the groups is the word shot, play and hit, which pulls in both leisure and violence.",
+  "message": "Entertainment and weapons sit side by side because the same verbs (shoot, shot, hit, play) serve both; the model keeps them apart by tone, with guns negative and sport and film positive."
+ },
+ {
+  "id": 6,
+  "name": "Places, nations and politics",
+  "theme": "Geography and public life: countries, cities, compass directions, battles, homes and government.",
+  "why_related": "The European countries group (france, germany, denmark) and the American cities group (boston, seattle, california) are plain place names. The compass words (southward, northeastward) are a word-shape family about direction. Battle words and election and government words sit close because both cover contested public matters, and home words (house, homes) connect to nation as territory. The region is notably positive (42 percent positive words), mostly from place and home words, with battle the negative exception.",
+  "message": "Where things are, who governs them and who fights over them form one neighbourhood; the model treats country, home and politics as related ideas of belonging to a place."
+ },
+ {
+  "id": 7,
+  "name": "Anti- and the -ize words",
+  "theme": "A small region around the anti- prefix and a few words ending in -ize/-ality.",
+  "why_related": "The anti- family (antireligious, antiserum, antitheses) is the largest group, joined by a smaller group of anti- words naming causes (antifascist, anticommunist). Next to them are -ize families: idealizing, vitalize, and rationality/irrationality. These sit together because anti- and -ize/-ality words are all long abstract words about ideas and positions, and rationality in particular links to the anti- group by contrast. The link is partly spelling and partly the shared register of abstract argument. The -ize words are warm while the political anti- words are cold.",
+  "message": "Opposition words cluster tightly by prefix, and the model puts them near abstract idea-words such as ideal and rational, since both are the vocabulary of argument."
+ },
+ {
+  "id": 8,
+  "name": "Law, threat and motivation",
+  "theme": "Crime, punishment, protection and secrecy, along with trying, succeeding and motivating.",
+  "why_related": "Threat words (threatening, undermined) and prison words (imprisonment, convict, criminal) are strongly negative feeling groups. They sit with enforcement and protection (safeguarding, protect) as parts of one story: harm, and the system that answers it. Secrecy words (secretive, reveal) and strength and weakness (strong, weaker) fit the same power theme. Attempt and motivation words (attempted, succeeds, inspire, motivation) form a positive meaning group, linked by the idea of effort against an obstacle.",
+  "message": "The model sees crime, defence and effort as one neighbourhood about power and pressure, with threat and prison at the dark end and motivation and success at the bright end."
+ },
+ {
+  "id": 9,
+  "name": "Slang, grumbles and odd spellings",
+  "theme": "A grab-bag of short, informal and unusual words: interjections, grumbling words and near-nonsense tokens.",
+  "why_related": "The largest group is short interjections (yah, heh, hah, yaw), which have no shared meaning except being sounds. Grumble words (grouchy, grumbly, grate) are a real feeling cluster, mildly negative. The remaining pockets (sow/soar, coot/cosy, nip/nimbly, muck/musky) seem to be pulled together by shared first letters and short, odd word shapes rather than by meaning. This is the region where the model is least sure, so it groups by look and sound.",
+  "message": "Rare and slangy words give the model little meaning to work with, so it falls back on spelling; this region shows what the map does with words it barely understands."
+ },
+ {
+  "id": 10,
+  "name": "Desire, gender and affection",
+  "theme": "Sensuality, affection, gender words and joyful warmth, in a small region.",
+  "why_related": "The gender words (maleness, femaleness, masculine, feminine) and sensual words (seduced, sensually, sensual) share the theme of sexuality and the body. The amor- words (amorous, amor, amorist) are a spelling family on the same theme. Jubilant, jubilance is a warm feeling group, and the -ish adverbs (devilishly, boyishly, puckishly) connect through character types. A small mix of man- words (manhood, mandible, mantis) sits here by spelling only.",
+  "message": "Affection, desire and gender are close neighbours; most of this region is about people and bodies, with a few spelling intruders such as man- words."
+ },
+ {
+  "id": 11,
+  "name": "Excitement, medicine and the mind",
+  "theme": "Exuberant and strained words (ex-, en-) beside medical and psychological vocabulary.",
+  "why_related": "The ex- group (exultant, exasperating, exaltation) and en- group (enthral, energise, ensue) are the biggest, positive in tone, and linked by shared spelling plus a sense of heightened feeling. The stod-/sta- group (stodgy, stifle, stag) is a spelling pocket on the same letters. Medical and mind words (neurological, hemorrhagic, psychopathological) form a technical cluster on the other side. The link between the two halves is word shape (ex-, en-, neuro-, psycho- are all Greek and Latin starts) and the idea of strong states of body and mind.",
+  "message": "The model joins strong feeling and clinical language because both use Latin and Greek word pieces; excitement and neurology are neighbours by form more than by meaning."
+ },
+ {
+  "id": 12,
+  "name": "Inter-, sub- and trans- structure words",
+  "theme": "Technical connecting words built on inter-, sub-, trans- and fore-, about things between, under and across.",
+  "why_related": "The sub- family (sublease, submerge, subtenant), the inter- family (intermingle, interspecies) and the trans- family (transversal, translatable) are all spelling groups. The fore- words (forename, foretold) add a position prefix. The language group (dialectal, languish) and composed/composition group are meaning clusters, with the language pair linked by the similar sounding start. What holds the region together is prefixes of position and relation, and its tone is mostly mild and positive.",
+  "message": "Position prefixes (between, under, across, before) form their own formal vocabulary neighbourhood, and the model gathers words by that structure."
+ },
+ {
+  "id": 13,
+  "name": "Joy, kindness and cleverness",
+  "theme": "The warmest region: humour, joy, charm, kindheartedness and praise.",
+  "why_related": "Heart words (kindhearted, goodhearted, wholeheartedly), joy words (joyful, joyous) and humour words (humorous, comedic) share the idea of warmth towards others. The praise group (fabulously, exquisitely) is a strong positive feeling cluster. The dumb group (dumb, dumbest) is the negative exception, sitting here because the model links it to cleverness by contrast. The trick- words (trickery, tricking) are spelling-based and mildly negative. Most of the region is genuinely positive in meaning.",
+  "message": "Warm and playful words cluster tightly in the map; the model also places their opposite, such as dumb, next to them because it organises by topic as well as tone."
+ },
+ {
+  "id": 14,
+  "name": "Science, measurement and prefixes",
+  "theme": "Technical vocabulary: electric, automatic, hyper-, circle and symmetry words, chemistry and measurement.",
+  "why_related": "Electro- (electrode, electromagnet) and auto- (automatic, automated) are spelling families for technical things. The hyper- family (hyperbolic, hyperirritable) is also a prefix cluster but is negative since it means too much. Circle words (circular, concentric, radial), symmetry (bisymmetric, asymmetrical) and oxygen words (oxidize, oxidant) are meaning groups from geometry and chemistry. Measurement words (radiometry, spectrometry, microscopy) in the distinctive list show the larger theme of instruments and units.",
+  "message": "Scientific words are a Greek-and-Latin vocabulary, so the model groups them by prefix as well as topic; geometry, electricity and chemistry end up in one technical neighbourhood."
+ },
+ {
+  "id": 15,
+  "name": "Pulling, tension and tools",
+  "theme": "Physical force and shape: twisting, pulling, tightness, slackness, falling, plus phones and big things.",
+  "why_related": "Tension words (tight, tensioned, twisting) and slack words (slacker, slackens) are opposites that sit together because the model links them through the same idea of how taut something is. Rolling, falling and dropping share downward motion. The mega- words (megaton, megacity) and tele- words (telegraphing) are prefix families about large size and distance, which tie in with stretched and long things. Phone and photo words (cellphone, device) connect through tele- and photo- pieces.",
+  "message": "Words about force, stretch and drop cluster as physical motion, while the model joins prefixes of size and distance to the same area."
+ },
+ {
+  "id": 16,
+  "name": "Work, money and education",
+  "theme": "Business, jobs, income, profit, college and trade: everyday economic life.",
+  "why_related": "Employment words (employer, workplace, company), profit words (revenue, profitable) and commerce words (merchant, trader) are one clear meaning theme about earning. College and university words join because school is the route to work. The -book compounds (workbook, checkbook, phonebook) and freeload- words are spelling or compound pockets on the same topic. This is one of the most positive regions (64 percent positive), as earning and learning words carry mostly good tone.",
+  "message": "Money, jobs and study are one neighbourhood and the model reads them as positive; the region shows a plain topic cluster with little spelling noise."
+ },
+ {
+  "id": 17,
+  "name": "Harsh sounds and sc-/cr- words",
+  "theme": "Unpleasant, scruffy words starting with sc-, cr-, sl-, fr- and cl-, such as scold, scabby, crumple and slur.",
+  "why_related": "Almost every clump here is held together by its opening consonant pair rather than by a shared meaning: scold, scurry, scorch (sc-), creak, crumple (cr-), slur, slouchy (sl-), froth, frigid (fr-), clod, cleave (cl-). They share a tone, though. Many of these words are rough or unpleasant (scabby, scuff, crumple), which is why the region is 61 percent negative and almost never positive. Splatter and spew form the one clearer meaning group, about spilling.",
+  "message": "Sound and spelling create a mood: words that begin with harsh consonant clusters tend to be unpleasant, and the model puts them together regardless of definition."
+ },
+ {
+  "id": 18,
+  "name": "Clothes, colour and weather",
+  "theme": "Everyday surroundings: clothing, colour, snow and winter, sun, stone and wet.",
+  "why_related": "Clothing (garment, apparel, attire) and colour (colored, dyed) are plain meaning clusters linked by dyeing and wearing. Snow and winter words and the sun- family (sunbathe, sunlit) are weather and season. Lace, neckline and armhole are parts of garments. Stone words (stonework, gemstone) are the odd one, linked through jewellery and texture. The distinctive words (rainwear, bedclothes, sundress, nightwear) show the common thread: what we wear in different weather.",
+  "message": "Clothes and weather are one neighbourhood because we dress for the conditions; the model keeps these everyday concrete words positive and compact."
+ },
+ {
+  "id": 19,
+  "name": "De-, dis- and destruction",
+  "theme": "Words of undoing, loss and damage, most starting with de-, dis- or def-.",
+  "why_related": "The strongest group is feeling-based: desecrate, desolation, desiccate, debilitate. Dis- words (disinherit, displease, disrepute) are the most negative group, with detest/detach and deflect/defer as smaller de- families. The shared idea is taking away or reversing, which de- and dis- carry. Most of it is spelling, but the prefix really does mean undoing, so spelling and meaning agree. The re- pocket (redoubt, redemptive) is the positive exception, sitting here because of the shared de-/re- shape.",
+  "message": "The undoing prefixes de- and dis- gather a large pool of negative words, and here spelling and meaning point the same way (this is the most negative region on the map)."
+ },
+ {
+  "id": 20,
+  "name": "Getting, choosing and thinking",
+  "theme": "Abstract everyday verbs: obtaining, choosing, discovering, finishing, persisting, and describing.",
+  "why_related": "Obtain and arrive words (receive, brought), choice words (choose, particular) and discovery words (informative, methodical) are all about doing something purposeful in order. Finish and quit words (completion, ceased) mark the end of that process, and persist/renew words the continuing of it. Metaphor words are an academic neighbour. The tone is positive (53 percent positive), and the link is a shared sense of steps in a task: begin, get, decide, find, finish.",
+  "message": "Verbs of getting, choosing and finishing sit together as the vocabulary of getting things done, and the model reads that process as mildly positive."
+ },
+ {
+  "id": 21,
+  "name": "Faith, death and family",
+  "theme": "Religion, ritual, marriage, killing, ghosts and Christmas: life's big occasions and its ending.",
+  "why_related": "Church and clergy words and worship words are a clear religious meaning group. Marriage words (spouse, marital) are the other life ceremony, and Christmas words (merrymaking, holidayseason) are a warm festival group. The killing words (murder, fatal) are the strongest negative feeling group on the map, and ghost words (haunting, spirits) bridge toward death. The -iness words (godliness, loveliness, kindliness) join through god and goodness. They sit together because worship, marriage, festivals and death are the big shared rituals.",
+  "message": "Ceremony and mortality form one neighbourhood; the model puts the highest joy (Christmas) and the darkest word group (killing) in the same area because both belong to the major events of human life."
+ },
+ {
+  "id": 22,
+  "name": "Body, digestion and medicine",
+  "theme": "The inner body: stomach and bowel, heart, teeth, plus chemicals and some stray bl-/ra- words.",
+  "why_related": "Digestive words (bowel, intestinal, digestion) and heart words (cardiology, aortic) are clear medical meaning groups, and the chlorine words (chlorate, chloroform) are the chemistry side. Words like vagina and sperm form a biology group. The rabid/raucous and blobbed/bleat clusters are mostly spelling, pulled in by shared starts, though many are unpleasant words. Most of the region is clinical and mildly negative.",
+  "message": "Anatomy, illness and chemicals share a technical vocabulary, and the model groups them as clinical language; a few harsh-sounding words join on spelling alone."
+ },
+ {
+  "id": 23,
+  "name": "Rare words and borrowed names",
+  "theme": "A mixed region of unusual words: foreign loanwords, surnames, and fl-, ti-, ve- and sh- starts.",
+  "why_related": "The kl-/kr- group (kraut, klutz, krawczyk) is mostly proper names and German or Slavic loanwords. Other groups are made of shared letter starts: flouncy, flimsiness (fl-), tigress, tiff (ti-), venal, venerate (ve-), shaky, shaggy (sh-). Tact words (tacit, tactful, tawdry) are one of the few real meaning groups. The distinctive words (knickknack, marzipan, pipsqueak, belvedere) are rare. There is little shared meaning, and the grouping is mostly by spelling.",
+  "message": "Rare and borrowed words are placed by how they look, so this region marks the model's edge of knowledge."
+ },
+ {
+  "id": 24,
+  "name": "Food, taste and smell",
+  "theme": "Flavour and the senses of the mouth: fruit, cheese, drinks, smell, teeth, flowers.",
+  "why_related": "Fruit words (strawberry, banana, tomato) and flower words (floral, flowering) are warm meaning groups. Drinking (alcohol, liquor), smell (stench, odour) and teeth and mouth words (oral, dental) belong to the same theme of what we take in through the mouth and nose. Iron words (ironware, ironies) are an odd spelling-driven pocket. The distinctive words (sweetener, cinnamon, grapefruit, tastebud) confirm a flavour theme.",
+  "message": "Taste, smell and eating form one sensory neighbourhood; the model keeps pleasant fruit and flowers apart from smell and drink, which sit lower in tone."
+ },
+ {
+  "id": 25,
+  "name": "Travel, roads and places to work",
+  "theme": "Getting around: roads, boats, planes, coast, camp and wilderness, plus rooms.",
+  "why_related": "Road words (highway, roadside), aircraft words (airplane, aviation) and coast words (sea, shore) all cover moving through land, air and water. Campsite and landscape words are the places you travel to. The -room family (storeroom, showroom, workroom) and bag words (handbag, carpetbag) are compound pockets, linked by being ordinary objects and spaces in travel and work. The region is warm, 50 percent positive.",
+  "message": "Transport and landscape are one neighbourhood; the model gathers vehicles, routes and destinations together."
+ },
+ {
+  "id": 26,
+  "name": "Sound, noise and -less words",
+  "theme": "Sound, loudness and voice, plus -less adjectives and the ant- starts.",
+  "why_related": "Scream, roar and growl are a negative group of loud sounds, set against the quiet and sound words in the distinctive list (quietness, noiselessly, soundlessly). Vociferous and voracious words, and rapturous, warble words, are pocketed by shared sounds in the spelling. The -less family (heartlessly, mindlessly, painlessly) is a spelling group, negative, and linked by absence, as in silence being the absence of sound. The ant- words (antagonize, antecedent) are spelling only.",
+  "message": "Loud, quiet and absence ideas are close in the model: noiselessness and -less words are neighbours because both describe something being missing."
+ },
+ {
+  "id": 27,
+  "name": "Light, heat and water",
+  "theme": "Physical science of light, cold, vapour and water: luminous, evaporation, astronomy, hydro-.",
+  "why_related": "Light words (luminous, illuminated, fluorescent), lamplight words (firelight, candlelight) and astronomy words are about brightness. Cold and chilly words and evaporation and condensation words are about heat and state changes. The hydro- family (hydrographic, hydrologic) is a spelling group on water, and clean words (scrubbed, wipe) are loosely linked via washing and water. The common idea is physical energy: light, heat, cold and vapour.",
+  "message": "Light, temperature and water are one natural-science neighbourhood, and the model places the hydro- prefix family beside them."
+ },
+ {
+  "id": 28,
+  "name": "Mistakes, errors and mis- words",
+  "theme": "Error and misunderstanding: mis- words, contradiction, forgetting, answering and knowing.",
+  "why_related": "The mis- family (misdeal, misrule, misconstrue, misled) is the largest and the most negative group, at about -0.6 on average, and mis- literally means wrongly, so spelling and meaning agree. Contradict words (contradicting) and forget/recall words are meaning groups about things not lining up. Answer and respond, and knowing (aware, knows) are the right-answer side of the same topic. Objectivist and positivist words sit nearby through philosophical talk about what is true.",
+  "message": "Wrongness and correctness are a single axis in the model: mis- words, contradictions and mistaken beliefs sit beside answering and knowing."
+ },
+ {
+  "id": 29,
+  "name": "Trust, worry and guilt",
+  "theme": "Inner states of trust and distrust, caution, danger, guilt and complaint.",
+  "why_related": "Trust words (trustful, trusting, distrustful) form a spelling family that runs positive to negative. Unsafe and danger words and the remorse/guilt words are meaning groups about worry and conscience. Complaint words (complaining, complains) express discontent, and imagining and wonder words (wonderment, believes) link to belief. Mischievous and menacing words fit the same cautious mood. Together they describe feeling secure or not, and the region is close to evenly split between negative and positive.",
+  "message": "Trust and distrust sit together with caution and guilt: the model treats them as one scale of how safe a person feels, so opposite words land as neighbours."
+ }
+]

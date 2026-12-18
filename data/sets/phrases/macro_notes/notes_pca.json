@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Fragments naming the film or movie",
+  "theme": "Phrase fragments that talk about 'the movie', 'the film' or 'the filmmakers' as an object, with no clear good or bad lean.",
+  "why_related": "The two biggest pockets, e.g. 'is a brilliant movie' and 'movie is so clumsily', are linked mostly by the shared words film, movie and filmmakers rather than by opinion. Smaller pockets add the people behind the film: 'like Steven Spielberg' and 'with telling scenes' (directors and scenes), and 'awkwardly staged scenes' (acting and staging). Sentiment is near zero (0.03) with praise and complaint mixed together, so the link is the vocabulary of cinema, not mood.",
+  "message": "The model groups phrases by what they mention (the word film or movie) far more strongly than by whether they praise or pan it."
+ },
+ {
+  "id": 1,
+  "name": "Short adverb and connective scraps",
+  "theme": "A large mixed region of short fragments such as adverbs, linking phrases and clipped verdict words, slightly negative on average.",
+  "why_related": "One pocket holds opening or linking pieces like 'To that end' and 'despite several attempts'; another holds negative adverbs and endings like 'horrendously' and 'in this forgettable effort', which is the most negative pocket (-0.066). Others ('with the capacity to surprise', 'it grows tedious') pair a vague evaluation with a function-word frame. The link is mainly that these fragments are short, context-free and carry little concrete subject matter.",
+  "message": "When a phrase has no real topic, the model files it by grammatical role and general evaluative flavour, so the region is mixed and only weakly negative."
+ },
+ {
+  "id": 2,
+  "name": "Mixed-verdict phrases about entertainment",
+  "theme": "Fragments that weigh entertainment against flaws, pairing words like 'entertaining', 'dramatic' or 'honesty' with qualifiers such as 'little' or 'too much'.",
+  "why_related": "Pockets such as 'more than fitfully entertaining' and 'too much exploitation and too little art' share the hedged pattern of praise cut with a limit, and lean slightly negative (-0.096). 'silliness and a little bloodshed' and 'with potent doses of honesty and sensitivity' sit together as descriptions of tone and mixed ingredients. A small pocket, 'a boring , pretentious waste of nearly two hours', is plainly negative but is placed here because it also sums up the whole viewing experience. Overall sentiment is balanced (-0.01).",
+  "message": "The model captures hedged, both-sides reviewing as its own kind of meaning, distinct from pure praise or pure scorn."
+ },
+ {
+  "id": 3,
+  "name": "Cinema talk with film and movie",
+  "theme": "Longer fragments where a reviewer speaks about 'the film' or 'the movie' as an experience, from fans of good cinema to jumbled messes.",
+  "why_related": "The most positive pocket (0.131) holds appreciative lines like 'intelligent screenplay' and ''s something vital about the movie'. A neighbouring pocket with sentiment near zero, 'The movie succumbs to being nothing more than a' and 'dissecting , and the film settles too easily along', is the complaining counterpart. They sit together because both are film-talk with the same words and similar grammar, only the verdict differs. Compared with the first film region this one tilts a bit more positive.",
+  "message": "Sentiment is a secondary axis here: the model puts praise and complaint about the same subject next to each other and lets tone differ within the region."
+ },
+ {
+  "id": 4,
+  "name": "Negative lines about weak movies",
+  "theme": "Fragments that criticise a movie's quality, from 'useless' films to actors wasted by their directors.",
+  "why_related": "The biggest pocket ('There 's not much going on in this movie unless you', 'the most part a useless movie , even with') is clearly negative at -0.134. A second pocket about directors and talent ('hard to imagine acting that could be any flatter') is just as negative (-0.126). Even the small pocket with 'is a respectable sequel' is only neutral, so the region as a whole is one of the more negative on the map (46 percent negative).",
+  "message": "Here the model's meaning space does line up with sentiment: complaint about movie quality gathers into one tight negative region."
+ },
+ {
+  "id": 5,
+  "name": "Short bright praise and surprise",
+  "theme": "Small upbeat fragments about fun, surprise and freshness, with a mild positive lean.",
+  "why_related": "Two near-twin pockets (about 0.115 each) hold 'the little surprises' and 'in unexpected places' next to 'in entertaining' and 'fun , splashy and entertainingly nasty'. A third holds lively pieces like 'Tense , terrific , sweaty-palmed fun' and 'tangy new humor'. What links them is meaning: fun, novelty and energy, which is why share_positive (0.35) is more than double share_negative (0.14).",
+  "message": "Words about delight and surprise gather together even in tiny fragments, giving the model a clean positive pocket."
+ },
+ {
+  "id": 6,
+  "name": "Entertainment, humour and visuals",
+  "theme": "Fragments about entertainment value, visual style and humour, split between 'engrossing' and 'lame'.",
+  "why_related": "One pocket is a negative-leaning set of verdicts such as 'all manner of lame entertainment' and 'pass as mere entertainment' (-0.05). Another is positive: 'visually engrossing , never boring' and 'Full is remarkably engaging' (0.068). A third pocket on photography and landscape ('as a photograph , as visually dexterous as it') shares the visual vocabulary. The links are the topics entertainment, humour and looks, and the region as a whole is neutral (0.01) because both moods sit in it.",
+  "message": "The model organises by what quality is being judged (fun, looks, gags) first and by thumbs up or down second."
+ },
+ {
+  "id": 7,
+  "name": "Script, acting and tone descriptions",
+  "theme": "Fragments describing the craft of a film such as script, acting, plot and drama, with positive and negative takes mixed.",
+  "why_related": "The largest pocket is about scripts and acting: 'a strong script and energetic acting' sits beside 'but a lively script', and is mildly positive (0.049). Another is about acting and interviews ('the nerve-raked acting'). A pocket about plot and drama includes 'that the plot feels' and 'dramatic variation' and is close to neutral (-0.017). They cluster because they all name craft elements like script, acting and plot.",
+  "message": "The model has a recognisable craft vocabulary (script, acting, plot) that it keeps together regardless of whether the comment is kind."
+ },
+ {
+  "id": 8,
+  "name": "Odd and implausible, mildly negative",
+  "theme": "A mixed set of fragments about implausibility, dumbness and tedium, leaning negative.",
+  "why_related": "Pockets such as 'wildly implausible' and 'inexcusable dumb' and 'so poorly' carry a clear complaint (about -0.1 to -0.12). Others are more structural: 'Aside from the fact that' and 'though it may be' are grammatical hedges that introduce a qualification. They share a tone of doubt or criticism rather than a topic, which gives a 44 percent negative share.",
+  "message": "Words of disbelief and hedging end up together because the model reads them as a sceptical register."
+ },
+ {
+  "id": 9,
+  "name": "Longer negative film critique fragments",
+  "theme": "Longer fragments that slam a film's focus, acting, scares and wasted talent, with some begrudging praise.",
+  "why_related": "Several pockets share the words film, cinema and movie plus a complaint. The most negative (-0.131) includes 'solace here , no entertainment value , merely a fierce' and 'details are lavish , film has little insight into the'. Others hold 'flat scares and bad acting' and 'squandering a topnotch foursome of actors', which are both about wasted potential. The region is 46 percent negative but its average is only slightly negative (-0.06), because some pockets mix in praise.",
+  "message": "Longer fragments carry enough content for the model to group them by the shape of the criticism, not only the topic."
+ },
+ {
+  "id": 10,
+  "name": "Adjective and adverb praise fragments",
+  "theme": "A very large region of short adjective or adverb fragments, such as 'thoroughly enjoyable', that mostly sound positive.",
+  "why_related": "One pocket holds 'Thoroughly enjoyable' and 'thoroughly enjoyable' along with 'of laughter' and 'of the creative'. Another holds single judgement words like 'derisive' and 'quintessential', with a small positive average (0.037). 'a dull moment' and 'A touch of humor' appear in another pocket, showing that opposites can land near each other because both are brief evaluations. This is partly meaning (enjoyment) and partly structure (short, standalone adjective phrases), and it is mixed.",
+  "message": "Many short evaluative phrases look alike to the model, so grammar and brevity matter as much as the exact opinion."
+ },
+ {
+  "id": 11,
+  "name": "Intriguing but flawed storytelling",
+  "theme": "Fragments about story, performance and dialogue with a positive lean and an expected 'but' turn.",
+  "why_related": "The largest pocket ('good , straightforward tale , but' and 'and amused by several moments and ideas , but') is linked by the trailing 'but', a grammatical sign of praise about to be qualified. Another pocket is about dialogue and writing ('with witty dialogue and inventive', 'of this laughable dialogue with a'). The most positive pocket (0.144) is about wacky humour and amusing improvisation. Average sentiment is 0.09, and 44 percent of items are positive.",
+  "message": "The model picks up that a phrase ending in 'but' belongs to a particular rhetorical pattern, as well as the topic of story and performance."
+ },
+ {
+  "id": 12,
+  "name": "Tiny function-word fragments",
+  "theme": "Very short, mostly meaningless fragments such as prepositions and single words, with near-zero sentiment.",
+  "why_related": "The pockets are made of pieces like 'to the way' and 'of trouble' and 'situation , the', along with single words such as 'clumsy', 'Frankly' and 'refuses'. Another pocket gathers 'a little' and 'A little'. They share almost nothing in meaning; they are united by being tiny pieces of phrases cut out of larger sentences. This is a structural region, and only 15 percent of items are negative and 19 percent positive.",
+  "message": "Without a real topic, the model collects scraps by their shape and length, and sentiment is nearly absent."
+ },
+ {
+  "id": 13,
+  "name": "Short idioms and filler pieces",
+  "theme": "A very large neutral region of short idiomatic pieces such as 'out loud' and 'for once'.",
+  "why_related": "Pockets hold 'for once' and 'For once' alongside 'for this long', and others hold 'out loud', 'few points' and 'out gunning to'. Another has 'The Good', 'the good' and 'right there'. These are phrasal fragments with almost no evaluation (only 14 percent negative, 11 percent positive), so the link is grammatical: short prepositional or idiom pieces that appear at the start or end of sentences.",
+  "message": "Idioms and filler pieces form a neutral reservoir, showing the model treats them as structure rather than opinion."
+ },
+ {
+  "id": 14,
+  "name": "Odd standalone words and short phrases",
+  "theme": "A very neutral region of strange standalone pieces such as 'foo', 'Short and' and 'to the ground'.",
+  "why_related": "One pocket contains 'Short and', 'short and', 'a short' and 'foo', linked by the repeated word short. Another has 'Familiar', 'familiar', 'opportunity' and 'a reaction'. A third has 'from one', 'to the ground', 'turns' and 'wear'. Only 3 percent of items are negative and 6 percent positive, so it is the most neutral region, and the link is spelling and form (including case variants), not meaning.",
+  "message": "Case variants and shared spellings pull items together; the model is nearly blind to sentiment for these tokens."
+ },
+ {
+  "id": 15,
+  "name": "Wit, precision and mixed critique",
+  "theme": "A broad mixed region of fragments praising precision and wit alongside ones calling something insufferable or below expectations.",
+  "why_related": "One pocket has 'Meticulously', 'meticulously' and 'incisive', which are positive words about care and sharpness (0.038). Another has 'a convincing case' and 'a reality check', while another has 'with enough sardonic wit' beside 'few surprises' and 'below expectations'. A last pocket has 'with humor' next to 'insufferable', which shows how mixed this region is. Net sentiment is zero.",
+  "message": "This is a mixed region where the link is the register of sharp analytical language, not agreement on good or bad."
+ },
+ {
+  "id": 16,
+  "name": "Emotion, imagination and human themes",
+  "theme": "Fragments about emotion, artistic merit and human life, leaning positive.",
+  "why_related": "The most positive pocket (0.124) includes 'passion and attitude' and talk of intellectual and emotional depth. Another is about people and life: 'the awkwardness of human life' and ''s emotionally engrossing'. A third has 'naturally poignant', 'compelling , amusing' and 'inventive and mordantly humorous'. The link is serious emotional and artistic vocabulary, and it is 38 percent positive against 19 percent negative.",
+  "message": "Warm, emotional and artistic language sits together because the model links words of feeling with words of praise."
+ },
+ {
+  "id": 17,
+  "name": "Isolated words and awkward pieces",
+  "theme": "A small region of odd single words and fragments such as 'reminiscent', 'horrifying' and 'a muddle'.",
+  "why_related": "One pocket pairs 'the trappings' and 'The trappings' with 'horrifying' and 'reminiscent', and another has 'A muddle', 'a muddle' and 'Deep'. The more positive pocket (0.102) has 'in full consciousness', 'from quirky' and 'The talents'. These have no shared topic; the links are repeated spellings (capital and lowercase versions) and short length. The region is mostly neutral (7 percent negative).",
+  "message": "Duplicate casing is a strong signal, and the model sometimes groups by form where meaning is thin."
+ },
+ {
+  "id": 18,
+  "name": "Opinions about movies as a kind",
+  "theme": "Fragments about 'the film', 'the movie' and 'movies' in general, such as the kind of movie you are watching.",
+  "why_related": "The largest pocket ('into a really funny movie', 'makes the movie special', ''s an often-cute film but') is linked by film and movie words and is mildly positive (0.072). A second pocket about 'to such films' and 'A movie so bad that it' is the most positive (0.134), yet it includes negative phrasing, showing it is held together by wording. A third, 'kind of movie that you', is about types of audience and genre.",
+  "message": "Mentions of film and movie pull phrases together regardless of verdict, so this region is mostly a vocabulary cluster."
+ },
+ {
+  "id": 19,
+  "name": "Performances and acting description",
+  "theme": "Fragments about performances, acting and being watchable, both warm and scathing.",
+  "why_related": "One pocket combines 'Filled with honest performances and exceptional detail' with 'An often watchable , though goofy and lurid , blast', all about performances, and is around neutral. Another, with 'Fine acting' and 'the mediocre performances', is slightly positive (0.046). A third has teen-audience and school-play comparisons such as 'resembles a bad high school production of Grease , with'. The shared word is performances or acting, and share_negative (0.34) and share_positive (0.36) are nearly equal.",
+  "message": "Acting vocabulary is its own topic, so praise and scorn about performances sit side by side."
+ },
+ {
+  "id": 20,
+  "name": "Intense, bold and rich descriptions",
+  "theme": "Fragments describing thrilling, gripping and extraordinary stories, with some clichés and weak plots mixed in.",
+  "why_related": "The largest pocket (0.129) has 'intense and thrilling at times', 'for its extraordinary themes' and 'the cliche-laden', so strong adjectives of intensity dominate regardless of side. A smaller pocket has 'in its quiet , epic way , daring , inventive' and 'the ideas tie together beautifully'. A negative pocket has 'A sentimental mess that never rings true' and 'chaotic , visually sloppy'. The region leans positive (0.11, 43 percent positive).",
+  "message": "Strong, vivid adjectives group together first, and their direction of praise or complaint splits them into pockets."
+ },
+ {
+  "id": 21,
+  "name": "Clever but flawed in balance",
+  "theme": "A small neutral region of fragments weighing cleverness against problems such as bland or exaggerated.",
+  "why_related": "One pocket has ''s flawed and brilliant' next to 'seems hopelessly juvenile', which sets cleverness beside failure. Another is about subtlety and expectations: 'lowering your expectations' and 'and subtlety , not to'. A third pairs 'have otherwise been bland' and 'overplayed and exaggerated'. Sentiment is neutral (-0.02) with equal positive and negative shares (30 percent each), so the theme is balanced judgment.",
+  "message": "The model has a place for ambivalent verdicts, where praise and fault are in the same phrase."
+ },
+ {
+  "id": 22,
+  "name": "Light summer-entertainment fragments",
+  "theme": "A tiny positive region of casual, flashy fragments about stunts, performances and silly summer entertainment.",
+  "why_related": "All 29 items form a single pocket (0.065): 'light enough and the performances', 'worth seeing', 'has the right stuff for silly summer entertainment and' and 'stunts , more stuff in attempt to'. They are linked by a light-popcorn tone, and share_positive (0.31) is more than twice share_negative (0.14).",
+  "message": "Even a handful of fragments can form a coherent tone-based region, here casual enthusiasm for a fun flick."
+ },
+ {
+  "id": 23,
+  "name": "Hedged and puzzling verdicts",
+  "theme": "A mixed region of phrases describing something as amusing, perplexing or an unwieldy mess.",
+  "why_related": "The biggest pocket has 'a simple premise', 'a compelling reason' and 'perplexing', all about explanations and reasons, with neutral sentiment. A second pocket has 'quite admirable', 'about as interesting' and 'actually amusing'. A third has 'A bit of an unwieldy mess' and 'reckless squandering of', and a fourth has 'silly and overwrought' and 'completely honest'. It is mixed rather than unified.",
+  "message": "This region shows the model leaving evaluative fragments of different directions together when they share a hedging style."
+ },
+ {
+  "id": 24,
+  "name": "Scares, screams and second looks",
+  "theme": "A mixed region of horror words like 'terrifying' and 'run out screaming' beside everyday pieces like 'a second look'.",
+  "why_related": "One pocket has 'run out screaming', 'as the second' and 'scarier', mixing horror and the word second. Another has 'a second look' and 'The best thing that can be said of the picture'. A third has 'is what I was expecting' and 'comes alive as', and a fourth has 'a mess from start', 'terrifying' and 'screamingly'. The shared words second and scare-related ones link them, so it is partly topical and partly lexical.",
+  "message": "Shared words such as second pull in otherwise unrelated phrases, and a real horror theme is only part of the story."
+ },
+ {
+  "id": 25,
+  "name": "Acting, remakes and awards talk",
+  "theme": "A small region of fragments about performances, remakes, prequels and Oscar talk.",
+  "why_related": "One pocket has 'fairly straightforward remake', 'welcome with audiences several years' and 'with his fake backdrops and stately pacing', which are about the film as a product. Another has 'seen the prequel' and 'like this movie', which are about sequels. It is slightly positive (0.06), with praise for 'its terrific performances' and 'Kirsten Dunst 's remarkable performance' visible in the distinctive items.",
+  "message": "Industry words such as remake and prequel gather their own small region of film-business talk."
+ },
+ {
+  "id": 26,
+  "name": "Laughs and guilty-pleasure fun",
+  "theme": "Fragments about laughs and enjoyment, from 'plenty of laughs' to talented actors slumming it.",
+  "why_related": "A first pocket ('plenty of laughs and', 'plenty of laughs') sits beside 'too loud , too goofy and', a negative take on the same comedic energy. A second has 'laugh for not quite and hour and a half' and 'more boring or'. A third has 'Far more enjoyable than' and 'has its share of belly laughs'. The link is laughter and entertainment, and the region is neutral (-0.01) with an even split.",
+  "message": "The model clusters by comedy and fun as a theme, and the verdicts are balanced inside it."
+ },
+ {
+  "id": 27,
+  "name": "Predictable, clichéd narratives",
+  "theme": "A small clearly negative region about predictable stories, clichés and lack of creativity.",
+  "why_related": "All 33 items form one pocket (-0.115): 'the highly predictable narrative falls short', 'even more predictable , cliche-ridden', 'the pacing and lack of creativity' and 'Despite its floating narrative'. The shared meaning is a story that fails to surprise. This is the most negative-leaning region in the file (55 percent negative).",
+  "message": "A specific complaint such as predictability makes a tight, strongly negative cluster, so the model can encode a particular kind of criticism."
+ },
+ {
+  "id": 28,
+  "name": "Feel-good laughs and summer fun",
+  "theme": "A small mildly positive region about big laughs, delightful performances and crowd-pleasing summer diversion.",
+  "why_related": "The more positive pocket (0.106) holds 'a perfectly entertaining summer diversion' and 'a ton of laughs that everyone can enjoy', with 'self-amused trash since Freddy Got Fingered' as an odd outlier. The other holds 'much suspense', 'all the wrong moments' and 'and delightful performance', which are mixed in sentiment. The link is crowd-pleasing entertainment, and 38 percent of items are positive.",
+  "message": "Phrases about broad, easy enjoyment gather together, and the model includes a few negatives that share the same wording."
+ },
+ {
+  "id": 29,
+  "name": "Names and 'the' fragments",
+  "theme": "A neutral region of first names, surnames and short fragments beginning with 'the'.",
+  "why_related": "The biggest pocket mixes 'the man 's', 'The hook' and 'the Hook' with 'blacken', all short fragments starting with or built around 'the' or a rare word. The second pocket is made up of names: 'David', 'Anthony' and 'Alan and his'. Only 1 percent are negative and 2 percent positive, so sentiment is absent. The link is grammar and proper names, not opinion.",
+  "message": "Names and article-led fragments carry no sentiment, so the model keeps them in a neutral corner by form alone."
+ }
+]

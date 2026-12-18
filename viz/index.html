@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Word space · 3D sentiment map</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0d12; color: #e6e8ee; font: 13px/1.4 -apple-system, system-ui, sans-serif; overflow: hidden; }
+  #panel { position: absolute; top: 14px; left: 14px; width: 290px; max-height: calc(100% - 28px); overflow-y: auto; background: rgba(20,23,31,.94); border: 1px solid #262b38; border-radius: 10px; padding: 14px; z-index: 5; box-sizing: border-box; }
+  h1 { font-size: 15px; margin: 0 0 4px; }
+  .sub { color: #8b92a5; font-size: 12px; margin-bottom: 8px; }
+  input[type=text] { width: 100%; box-sizing: border-box; background: #0f1219; border: 1px solid #2d3343; color: #e6e8ee; border-radius: 6px; padding: 7px 9px; font-size: 13px; }
+  label { display: flex; justify-content: space-between; margin-top: 10px; color: #aab0c0; font-size: 12px; }
+  input[type=range] { width: 100%; }
+  .row { display: flex; gap: 6px; margin-top: 8px; }
+  button { flex: 1; background: #1b2030; color: #cfd4e2; border: 1px solid #2d3343; border-radius: 6px; padding: 6px; cursor: pointer; font-size: 12px; }
+  button.on { background: #2a3350; border-color: #4a5a8a; color: #fff; }
+  #legend { margin-top: 12px; height: 10px; border-radius: 5px; background: linear-gradient(90deg, #e0453a, #7a7f8c 50%, #2fbf71); }
+  .ticks { display: flex; justify-content: space-between; color: #8b92a5; font-size: 11px; margin-top: 3px; }
+  #info { margin-top: 12px; border-top: 1px solid #262b38; padding-top: 10px; }
+  #info b { font-size: 15px; }
+  #nlist { max-height: 220px; overflow-y: auto; }
+  #info .n { display: flex; justify-content: space-between; color: #aab0c0; cursor: pointer; padding: 1px 0; }
+  #info .n:hover { color: #fff; }
+  .clumpCard .kind { display: inline-block; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; padding: 1px 6px; border-radius: 8px; background: #262b38; color: #aab0c0; margin-bottom: 5px; }
+  .clumpCard p { margin: 7px 0; line-height: 1.45; color: #cfd4e2; }
+  .clumpCard ul { margin: 4px 0 8px; padding-left: 16px; color: #8b92a5; font-size: 11.5px; line-height: 1.5; }
+  .clumpCard .mlist { max-height: 210px; overflow-y: auto; margin-bottom: 8px; font-size: 11.5px; }
+  .clumpCard .mlist .n { align-items: center; padding: 2px 0; border-bottom: 1px solid #1b1f2a; }
+  .clumpCard .ws { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 8px; }
+  .clumpCard .ws span { font-size: 11px; padding: 1px 6px; border-radius: 8px; background: #1b1f2a; cursor: pointer; }
+  .clumpCard .ws span:hover { background: #2a3142; }
+  #tip { position: absolute; pointer-events: none; background: rgba(15,18,25,.95); border: 1px solid #2d3343; border-radius: 6px; padding: 4px 8px; display: none; z-index: 6; white-space: nowrap; }
+  #labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; }
+  .w { position: absolute; transform: translate(-50%, -50%); font: 600 12px -apple-system, system-ui, sans-serif; white-space: nowrap; text-shadow: 0 0 3px #0b0d12, 0 0 6px #0b0d12; }
+  .w.sel { font-size: 17px; font-weight: 800; padding: 1px 6px; border-radius: 5px; background: rgba(11,13,18,.9); border: 1px solid #5a6aa0; z-index: 3; }
+  .w.nb { font-size: 13px; padding: 0 4px; border-radius: 4px; background: rgba(11,13,18,.75); z-index: 2; }
+  .cl { position: absolute; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; text-shadow: 0 0 4px #0b0d12, 0 0 8px #0b0d12; }
+  .cl .t { font: 700 13px -apple-system, system-ui, sans-serif; }
+  .cl .m { font-size: 10px; color: #8b92a5; }
+  .chk { display: flex; justify-content: flex-start; align-items: center; gap: 8px; margin-top: 9px; color: #cfd4e2; font-size: 12px; cursor: pointer; }
+  .chk input { accent-color: #6d82d8; width: 15px; height: 15px; margin: 0; }
+  .ck { position: absolute; transform: translate(-50%, -50%); font: italic 600 11px -apple-system, system-ui, sans-serif; white-space: nowrap; padding: 0 5px; border-radius: 8px; background: rgba(11,13,18,.6); border: 1px dashed rgba(200,210,235,.28); text-shadow: 0 0 3px #0b0d12; }
+  .ck i { font-style: normal; font-weight: 500; color: #8b92a5; margin-left: 4px; }
+  .sim { position: absolute; transform: translate(-50%, -50%); font: 700 10px Menlo, monospace; padding: 0 3px; border-radius: 3px; background: rgba(11,13,18,.85); color: #c9d4ff; border: 1px solid rgba(159,180,255,.35); z-index: 2; }
+  .axis { position: absolute; transform: translate(-50%, -50%); font: 700 12px -apple-system, system-ui, sans-serif; color: #aab0c0; white-space: nowrap; text-shadow: 0 0 4px #0b0d12; z-index: 1; }
+  #loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #8b92a5; font-size: 14px; }
+</style>
+</head>
+<body>
+<div id="loading">Loading…</div>
+<div id="labels"></div>
+<div id="panel">
+  <h1 id="title">Word space in 3D</h1>
+  <div class="row" id="sets" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:6px 0 8px">
+    <button data-set="words">Words</button><button data-set="phrases">Phrases</button><button data-set="both">Words + phrases</button>
+  </div>
+  <div class="sub" id="setNote"></div>
+  <input id="q" type="text" placeholder="Find a word… (press Enter)" autocomplete="off">
+  <label><span>Neighbour bubble: nearest words</span><b id="kv">10</b></label>
+  <input id="k" type="range" min="1" max="50" step="1" value="10">
+  <label><span>Word labels at once</span><b id="lv">150</b></label>
+  <input id="maxL" type="range" min="20" max="400" step="10" value="150">
+  <label><span>Bubble size</span><b id="bv">0.60</b></label>
+  <input id="bsize" type="range" min="0.1" max="1.5" step="0.05" value="0.6">
+  <label><span>Hide words weaker than |score|</span><b id="mv">0.00</b></label>
+  <input id="minAbs" type="range" min="0" max="0.8" step="0.05" value="0">
+  <label class="chk"><input type="checkbox" id="cFocus"> Focus: show only the selected word and its connections</label>
+  <label class="chk"><input type="checkbox" id="cSim"> Show connection strengths (similarity 0–1)</label>
+  <label class="chk"><input type="checkbox" id="cClumps" checked> Show micro clumps (small glowing pockets of words)</label>
+  <label class="chk"><input type="checkbox" id="cMacros" checked> Show macro clumps (big regions made of micro clumps)</label>
+  <label class="chk"><input type="checkbox" id="cBubbles" checked> Show big bubbles (the 60 large word groups)</label>
+  <label><span>Layout</span></label>
+  <div class="row" id="modes" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr))"></div>
+  <div class="sub" id="modeNote" style="margin-top:6px"></div>
+  <div id="webCtl" style="display:none">
+    <label><span>Web lines per word (0 = none, 10 = all)</span><b id="wv">3</b></label>
+    <input id="webK" type="range" min="0" max="10" step="1" value="3">
+  </div>
+  <div class="row">
+    <button id="mRated">Prefer common words</button>
+    <button id="mSpin">Spin</button>
+    <button id="mHome">Zoom out</button>
+  </div>
+  <div id="legend"></div>
+  <div class="ticks"><span>−1 negative</span><span>0</span><span>+1 positive</span></div>
+  <div class="sub" style="margin-top:10px">Keys: WASD move · Space/C up/down · Shift faster · J/L turn · I/K look up/down</div>
+  <div id="info">Search a word, or click one, to see its neighbour bubble. Esc clears it.</div>
+</div>
+<div id="tip"></div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+// which dataset: ?set=words (default) | phrases | both. Each lives in its own folder with the same files.
+const SET = ['phrases', 'both'].includes(new URLSearchParams(location.search).get('set')) ? new URLSearchParams(location.search).get('set') : 'words';
+const DIR = SET === 'words' ? '' : `sets/${SET}/`;
+const NOUN = { words: 'words', phrases: 'phrases', both: 'items' }[SET], ONE = { words: 'word', phrases: 'phrase', both: 'item' }[SET];
+document.querySelectorAll('#sets button').forEach(b => { b.classList.toggle('on', b.dataset.set === SET);
+  b.onclick = () => { if (b.dataset.set !== SET) location.search = b.dataset.set === 'words' ? '' : '?set=' + b.dataset.set; }; });
+document.getElementById('loading').textContent = `Loading ${{ words: '52.9k words', phrases: '120k phrases', both: '165k words and phrases' }[SET]}…`;
+const [D, nbrBuf, simBuf, CL0, clBuf, LAY] = await Promise.all([
+  fetch(DIR + 'data.json').then(r => r.json()),
+  fetch(DIR + 'nbrs.bin').then(r => r.arrayBuffer()),
+  fetch(DIR + 'nbrs_sim.bin').then(r => r.arrayBuffer()),
+  fetch(DIR + 'clusters.json').then(r => r.json()),
+  fetch(DIR + 'cluster_of.bin').then(r => r.arrayBuffer()),
+  fetch(DIR + 'layouts.json').then(r => r.json()),
+]);
+const BASE = D.base || 'tsne';
+document.getElementById('title').textContent = { words: 'Word space in 3D', phrases: 'Phrase space in 3D', both: 'Words + phrases in 3D' }[SET];
+document.title = document.getElementById('title').textContent;
+document.getElementById('setNote').innerHTML = {
+  words: '52.9k words, placed by meaning (all-MiniLM-L6-v2 → t-SNE). From far away, each bubble is a group of similar words, coloured by their average sentiment. Fly into a bubble, or click it, to open it up.',
+  phrases: '120k Stanford treebank phrases (a sample of 1.95 million), placed by meaning (MiniLM → UMAP). Colour = score from the phrase’s position in the space (.63 vs people). Bubbles, clumps and layouts work as in the word map. <a href="spans.html" style="color:#9fb4ff">Compare scoring methods →</a>',
+  both: 'All 52.9k words (<i>italic</i>, coloured by word score) and 112k phrases of 2+ words (coloured by position score), in one shared space (MiniLM → UMAP).',
+}[SET];
+document.getElementById('q').placeholder = `Find a ${ONE}… (press Enter)`;
+// panel wording follows the dataset (labels are written for words)
+if (SET !== 'words') for (const el of document.querySelectorAll('#panel label span, #panel label.chk, #mRated'))
+  for (const t of [...el.childNodes].filter(n => n.nodeType === 3)) t.textContent = t.textContent
+    .replace('nearest words', `nearest ${NOUN}`).replace('Word labels', 'Labels').replace('Hide words', `Hide ${NOUN}`)
+    .replace('selected word', `selected ${ONE}`).replace('pockets of words', `pockets of ${NOUN}`).replace('large word groups', 'large groups')
+    .replace('Prefer common words', 'Prefer rated ones');
+document.getElementById('loading').remove();
+const SIM = new Uint8Array(simBuf), sim = (i, n) => SIM[i * D.k + n] / 255;
+const NBR = D.nbr === 'u32' ? new Uint32Array(nbrBuf) : new Uint16Array(nbrBuf), KMAX = D.k;
+let CL = CL0, CLUSTER = new Uint8Array(clBuf);  // bubbles + membership: swapped when the layout mode changes
+const N = D.words.length, NC = CL.length, SCALE = 50;
+const index = new Map(D.words.map((w, i) => [w, i]));
+let members = [];
+function setMembers() { members = Array.from({ length: NC }, () => []); for (let i = 0; i < N; i++) members[CLUSTER[i]].push(i); }
+setMembers();
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(devicePixelRatio);
+renderer.setSize(innerWidth, innerHeight);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 2000);
+// centre the 3D view in the space right of the side panel
+const fitView = () => { camera.aspect = innerWidth / innerHeight; camera.setViewOffset(innerWidth, innerHeight, -Math.min(152, innerWidth * 0.18), 0, innerWidth, innerHeight); camera.updateProjectionMatrix(); };
+fitView();
+// start view: fits the word map's t-SNE (bulk of bubbles ~42 units out); bigger layouts get pulled back to match
+const HOME = new THREE.Vector3(0, 0, 110 * Math.max(1, (e => e[Math.floor(e.length * 0.9)])(CL0.map(b => Math.hypot(...b.c) * 50 + b.r * 25).sort((x, y) => x - y)) / 42.3));
+camera.position.copy(HOME);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+scene.add(new THREE.AmbientLight(0xffffff, 0.55));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(1, 1.2, 1.5); scene.add(sun);
+
+const neg = new THREE.Color('#e0453a'), mid = new THREE.Color('#7a7f8c'), pos = new THREE.Color('#2fbf71');
+function colorFor(s, gain = 0.8) {
+  const c = new THREE.Color();
+  return s < 0 ? c.lerpColors(mid, neg, Math.min(1, -s / gain)) : c.lerpColors(mid, pos, Math.min(1, s / gain));
+}
+const hex = (s, g) => '#' + colorFor(s, g).getHexString();
+const fmt = s => (s >= 0 ? '+' : '') + s.toFixed(2);
+
+// ---------- dots ----------
+const posArr = new Float32Array(N * 3), baseCol = new Float32Array(N * 3), dotCol = new Float32Array(N * 3);
+for (let i = 0; i < N; i++) {
+  for (let k = 0; k < 3; k++) posArr[i * 3 + k] = D.xyz[i * 3 + k] * SCALE;
+  const c = colorFor(D.score[i]); baseCol.set([c.r, c.g, c.b], i * 3);
+}
+const focusPos = new Map();  // focus mode: star layout positions for the selected word + its connections
+const P = i => focusPos.has(i) ? focusPos.get(i).clone() : new THREE.Vector3(posArr[i * 3], posArr[i * 3 + 1], posArr[i * 3 + 2]);
+const geo = new THREE.BufferGeometry();
+geo.setAttribute('position', new THREE.BufferAttribute(posArr, 3));
+geo.setAttribute('color', new THREE.BufferAttribute(dotCol, 3));
+const dotTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 32; const x = c.getContext('2d');
+  x.fillStyle = '#fff'; x.beginPath(); x.arc(16, 16, 14, 0, Math.PI * 2); x.fill(); return new THREE.CanvasTexture(c); })();
+const points = new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.22, map: dotTex, alphaTest: 0.5, vertexColors: true, sizeAttenuation: true }));
+points.frustumCulled = false;  // positions change when the layout changes
+scene.add(points);
+
+let BUBBLE = 0.6;  // drawn bubble size vs the region its words fill (slider)
+const bR = new Float32Array(NC);  // each bubble's region radius in world units (changes with layout)  // drawn bubble size vs the region the words fill
+// ---------- cluster bubbles (colour exaggerated: cluster averages are small) ----------
+const spheres = CL.map((c, ci) => {
+  const m = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 20),
+    new THREE.MeshStandardMaterial({ color: colorFor(c.s, 0.25), roughness: 0.55, metalness: 0.05, transparent: true, opacity: 0.6, depthWrite: false }));
+  m.position.set(c.c[0] * SCALE, c.c[1] * SCALE, c.c[2] * SCALE);
+  m.scale.setScalar(c.r * SCALE * BUBBLE);
+  bR[ci] = c.r * SCALE;
+  m.userData.ci = ci; scene.add(m); return m;
+});
+const open = new Float32Array(NC);   // 0 = closed bubble, 1 = fully opened into words
+// per word: its bubble's open level, or more if the camera is close to the word itself. Big bubbles (UMAP etc.)
+// hold separate small clumps far from their centre; zooming into one of those must show its words too.
+const wOpen = new Float32Array(N), NEAR_FAR = 30, NEAR_IN = 14;
+
+// ---------- state ----------
+let focus = false, showSim = false;
+let minAbs = 0, preferRated = false, selected = -1, K = 10, MAXL = 150;
+const near = new Set();
+const visible = new Uint8Array(N);
+function updateOpen() {
+  const zoomFade = Math.min(1, Math.max(0.12, (camera.position.distanceTo(controls.target) - 10) / 50));
+  for (let c = 0; c < NC; c++) {
+    const R = bR[c], d = camera.position.distanceTo(spheres[c].position);
+    const t = Math.min(1, Math.max(0, (R * 3.2 - d) / (R * 3.2 - R * 1.4)));
+    open[c] = t * t * (3 - 2 * t);
+    spheres[c].material.opacity = 0.6 * (1 - open[c]) * zoomFade;
+    spheres[c].visible = open[c] < 0.98 && !(focus && selected >= 0) && !noBubbles;
+  }
+  updateBlobs(); updateMacros();
+}
+function updateDots() {
+  for (let i = 0; i < N; i++) {
+    const ok = Math.abs(D.score[i]) >= minAbs; visible[i] = ok;
+    const dx = posArr[i * 3] - camera.position.x, dy = posArr[i * 3 + 1] - camera.position.y, dz = posArr[i * 3 + 2] - camera.position.z;
+    const t = Math.min(1, Math.max(0, (NEAR_FAR - Math.sqrt(dx * dx + dy * dy + dz * dz)) / (NEAR_FAR - NEAR_IN)));
+    wOpen[i] = Math.max(open[CLUSTER[i]], t * t * (3 - 2 * t));
+    let f = ok ? (noBubbles ? 0.55 + 0.45 * wOpen[i] : 0.1 + 0.9 * wOpen[i]) : 0.02;
+    if (showClumps) f *= CLUMPOF[i] >= 0 ? 1.15 : 0.45;   // dots in a clump stand out from loose ones
+    if (selected >= 0) f = (i === selected || near.has(i)) ? 1 : focus ? 0 : f * 0.25;
+    dotCol[i * 3] = baseCol[i * 3] * f; dotCol[i * 3 + 1] = baseCol[i * 3 + 1] * f; dotCol[i * 3 + 2] = baseCol[i * 3 + 2] * f;
+  }
+  geo.attributes.color.needsUpdate = true;
+}
+
+// ---------- labels: pooled DOM, greedy no-overlap placement ----------
+const layer = document.getElementById('labels');
+const pool = [], clPool = [];
+function el(arr, cls) { const e = document.createElement('div'); e.className = cls; layer.appendChild(e); arr.push(e); return e; }
+for (let i = 0; i < 460; i++) el(pool, 'w').style.display = 'none';
+const simPool = []; for (let i = 0; i < 64; i++) el(simPool, 'sim').style.display = 'none';
+// clump labels: small dense pockets found per layout (HDBSCAN in build_layouts.py)
+let showClumps = true, showMacros = true, noBubbles = false;
+const CLUMP_FAR = 75;   // with bubbles on, clumps fade in once the camera is this close
+let CLUMPOF = Int32Array.from(LAY.clumpOf[BASE]);   // per word: its clump in the current layout, -1 = loose
+// each clump drawn as a soft glowing ellipsoid fitted to its own points (rim glow, additive)
+const blobMat = new THREE.ShaderMaterial({
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  uniforms: { uFill: { value: 0.10 }, uPow: { value: 3.0 } },
+  vertexShader: `varying vec3 vN; varying vec3 vV; varying vec3 vC;
+    void main() { mat4 m = modelMatrix * instanceMatrix; vec4 wp = m * vec4(position, 1.0);
+      vN = normalize(mat3(m) * normal); vV = normalize(cameraPosition - wp.xyz); vC = instanceColor;
+      gl_Position = projectionMatrix * viewMatrix * wp; }`,
+  fragmentShader: `uniform float uFill; uniform float uPow; varying vec3 vN; varying vec3 vV; varying vec3 vC;
+    void main() { float r = 1.0 - abs(dot(normalize(vN), normalize(vV)));
+      gl_FragColor = vec4(vC * (uFill + (1.0 - uFill) * pow(r, uPow)), 1.0); }`,
+});
+// macro clumps: same idea, big and faint with a thin rim; seen from afar, fade as you enter them
+const macroMat = blobMat.clone(); macroMat.uniforms.uFill.value = 0.025; macroMat.uniforms.uPow.value = 6.0;
+const macros = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 32, 20), macroMat, 64);
+macros.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(64 * 3), 3);
+macros.frustumCulled = false; scene.add(macros);
+const macroCol = [], macroPos = [], macroR = [], macroFade = new Float32Array(64);
+let pickedMacro = -1, macroMembers = new Set();
+function buildMacros() {
+  const MK = LAY.macros[mode], M = new THREE.Matrix4();
+  macros.count = MK.length; macroCol.length = macroPos.length = macroR.length = 0;
+  for (let k = 0; k < MK.length; k++) {
+    const q = MK[k], a = q[6].map(v => v * SCALE);
+    M.set(a[0], a[3], a[6], q[0] * SCALE, a[1], a[4], a[7], q[1] * SCALE, a[2], a[5], a[8], q[2] * SCALE, 0, 0, 0, 1);
+    macros.setMatrixAt(k, M); macroCol.push(colorFor(q[4], 0.2)); macroPos.push(new THREE.Vector3(q[0] * SCALE, q[1] * SCALE, q[2] * SCALE));
+    macroR.push(Math.max(Math.hypot(a[0], a[1], a[2]), Math.hypot(a[3], a[4], a[5]), Math.hypot(a[6], a[7], a[8])));
+  }
+  macros.instanceMatrix.needsUpdate = true;
+}
+function updateMacros() {
+  macros.visible = showMacros && !morph && !(focus && selected >= 0);
+  if (!macros.visible) return;
+  for (let k = 0; k < macros.count; k++) {
+    const d = camera.position.distanceTo(macroPos[k]);
+    let f = Math.min(1, Math.max(0.12, (d - macroR[k] * 0.6) / (macroR[k] * 1.2)));
+    if (selected >= 0) f *= 0.3;
+    if (pickedMacro >= 0) f = k === pickedMacro ? Math.max(f, 0.6) * 2.2 : f * 0.5;
+    macroFade[k] = f; const c = macroCol[k];
+    macros.instanceColor.setXYZ(k, c.r * f * 0.55, c.g * f * 0.55, c.b * f * 0.55);
+  }
+  macros.instanceColor.needsUpdate = true;
+}
+const MAXB = Math.max(1400, ...Object.values(LAY.clumps).map(c => c.length));
+const blobs = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 20, 14), blobMat, MAXB);
+blobs.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(MAXB * 3), 3);
+blobs.frustumCulled = false; scene.add(blobs);
+const blobCol = [], blobPos = [];
+function buildBlobs() {
+  const CK = LAY.clumps[mode], M = new THREE.Matrix4();
+  blobs.count = Math.min(CK.length, MAXB); blobCol.length = blobPos.length = 0;
+  for (let k = 0; k < blobs.count; k++) {
+    const q = CK[k], a = q[6].map(v => v * SCALE);
+    M.set(a[0], a[3], a[6], q[0] * SCALE, a[1], a[4], a[7], q[1] * SCALE, a[2], a[5], a[8], q[2] * SCALE, 0, 0, 0, 1);
+    blobs.setMatrixAt(k, M); blobCol.push(colorFor(q[4], 0.25)); blobPos.push(new THREE.Vector3(q[0] * SCALE, q[1] * SCALE, q[2] * SCALE));
+  }
+  blobs.instanceMatrix.needsUpdate = true;
+}
+const blobFade = new Float32Array(MAXB);
+function updateBlobs() {
+  blobs.visible = showClumps && !morph && !(focus && selected >= 0);
+  if (!blobs.visible) return;
+  for (let k = 0; k < blobs.count; k++) {
+    const d = camera.position.distanceTo(blobPos[k]);
+    let f = noBubbles ? 1 : Math.min(1, Math.max(0, (CLUMP_FAR - d) / (CLUMP_FAR * 0.4)));
+    f *= Math.min(1, Math.max(0.25, d / 12));          // fade when you are inside it, so its words stay readable
+    if (selected >= 0) f *= 0.3;
+    if (pickedClump >= 0) f = k === pickedClump ? Math.max(f, 1) * 2.2 : f * 0.6;
+    else if (pickedMacro >= 0) f = macroMembers.has(k) ? Math.max(f, 0.8) * 1.6 : f * 0.35;
+    blobFade[k] = f; const c = blobCol[k];
+    blobs.instanceColor.setXYZ(k, c.r * f * 0.5, c.g * f * 0.5, c.b * f * 0.5);
+  }
+  blobs.instanceColor.needsUpdate = true;
+}
+for (let i = 0; i < NC; i++) { const e = el(clPool, 'cl'); e.innerHTML = '<div class="t"></div><div class="m"></div>'; e.style.display = 'none'; }
+const v = new THREE.Vector3();
+function project(p) {
+  v.copy(p).project(camera);
+  if (v.z > 1 || v.z < -1) return null;
+  return [(v.x + 1) / 2 * innerWidth, (1 - v.y) / 2 * innerHeight];
+}
+const hits = [];
+function layoutLabels() {
+  const boxes = [];
+  hits.length = 0;  // clickable label areas: [x, y, w, h, kind, id], drawn order (later = on top)
+  const fits = (x, y, w, h) => {
+    if (x - w / 2 < 0 || x + w / 2 > innerWidth || y - h / 2 < 0 || y + h / 2 > innerHeight) return false;
+    for (const b of boxes) if (Math.abs(b[0] - x) * 2 < b[2] + w && Math.abs(b[1] - y) * 2 < b[3] + h) return false;
+    boxes.push([x, y, w, h]); return true;
+  };
+  let used = 0;
+  const put = (i, cls, force) => {
+    const s = project(P(i)); if (!s) return;
+    const word = D.words[i], fs = cls === 'w sel' ? 9.5 : cls === 'w nb' ? 7.6 : 7;
+    if (cls === 'w' && word.length > 60) return;   // very long phrases: label only when selected or a neighbour
+    const w = word.length * fs + 10, h = cls === 'w sel' ? 24 : 17;
+    if (!fits(s[0], s[1], w, h) && !force) return;
+    if (used >= pool.length) return;
+    const e = pool[used++];
+    e.className = cls; e.textContent = word; e.style.color = hex(D.score[i]);
+    e.style.fontStyle = SET === 'both' && !word.includes(' ') ? 'italic' : '';
+    e.style.left = s[0] + 'px'; e.style.top = s[1] + 'px'; e.style.display = 'block';
+    hits.push([s[0], s[1], w, h, cls === 'w' ? 0 : 1, i]);
+  };
+  // 1) the selected word and its neighbour bubble always get labels
+  if (selected >= 0) { put(selected, 'w sel', true); for (const j of near) put(j, 'w nb', true); }
+  // 2) words in opened bubbles, nearest to the camera first
+  const cand = [];
+  const focusing = focus && selected >= 0;
+  for (let i = 0; i < N && !focusing; i++) {
+    {
+      if (wOpen[i] < 0.45 || !visible[i] || i === selected || near.has(i)) continue;
+      const dx = posArr[i * 3] - camera.position.x, dy = posArr[i * 3 + 1] - camera.position.y, dz = posArr[i * 3 + 2] - camera.position.z;
+      const d = (dx * dx + dy * dy + dz * dz) * (preferRated && D.human[i] === null ? 2.5 : 1);
+      cand.push([d, i]);
+    }
+  }
+  cand.sort((a, b) => a[0] - b[0]);
+  let placed = 0;
+  for (const [, i] of cand) {
+    if (placed >= MAXL || used >= pool.length) break;
+    const before = used; put(i, 'w', false); if (used > before) placed++;
+  }
+  for (let k = used; k < pool.length; k++) pool[k].style.display = 'none';
+  // connection strengths, written at the middle of each line
+  let su = 0;
+  if (showSim && selected >= 0) {
+    const a = P(selected);
+    for (let n = 0; n < K; n++) {
+      const j = NBR[selected * KMAX + n], s = project(a.clone().add(P(j)).multiplyScalar(0.5));
+      if (!s) continue;
+      const e = simPool[su++]; e.textContent = sim(selected, n).toFixed(2); e.style.color = ''; e.style.borderColor = ''; e.style.background = '';
+      e.style.left = s[0] + 'px'; e.style.top = s[1] + 'px'; e.style.display = 'block';
+    }
+  }
+  // guide labels for the current layout (axis ends, floor names, landscape levels)
+  const G = LAY.guides[mode];
+  if (G && !morph) for (const [x, y, z, text, color] of G.labels) {
+    const sp = project(new THREE.Vector3(x * SCALE, y * SCALE, z * SCALE)); if (!sp || su >= simPool.length) continue;
+    const e = simPool[su++]; e.textContent = text; e.style.left = sp[0] + 'px'; e.style.top = sp[1] + 'px'; e.style.display = 'block';
+    e.style.color = color; e.style.background = 'rgba(11,13,18,.85)'; e.style.borderColor = 'transparent';
+  }
+  for (let k = su; k < simPool.length; k++) simPool[k].style.display = 'none';
+  // 3) bubble titles for closed bubbles, nearest first
+  const order = [...Array(NC).keys()].sort((a, b) => camera.position.distanceToSquared(spheres[a].position) - camera.position.distanceToSquared(spheres[b].position));
+  for (const c of order) {
+    const e = clPool[c], s = open[c] < 0.5 && !focusing && !noBubbles ? project(spheres[c].position) : null;
+    const title = CL[c].label.join(' · ');
+    if (!s || !fits(s[0], s[1], title.length * 7.4 + 12, 32)) { e.style.display = 'none'; continue; }
+    e.firstChild.textContent = title; e.firstChild.style.color = hex(CL[c].s, 0.25);
+    e.lastChild.textContent = `${CL[c].n.toLocaleString()} ${NOUN} · avg ${fmt(CL[c].s)}`;
+    hits.push([s[0], s[1], title.length * 7.4 + 12, 32, -1, c]);
+    e.style.left = s[0] + 'px'; e.style.top = s[1] + 'px'; e.style.display = 'block';
+  }
+}
+
+// ---------- neighbour bubble ----------
+const lineGeo = new THREE.BufferGeometry();
+const lines = new THREE.LineSegments(lineGeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.9 }));
+lines.frustumCulled = false;  // geometry changes every selection; never let a stale bounding sphere hide it
+scene.add(lines);
+const nbBubble = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 12),
+  new THREE.MeshBasicMaterial({ color: 0x9fb4ff, wireframe: true, transparent: true, opacity: 0.1, depthWrite: false }));
+nbBubble.visible = false; scene.add(nbBubble);
+// ---- focus mode: words stay in their real spots; only words not connected to the selected word are hidden ----
+function layoutFocus() { focusPos.clear(); }
+function rebuildLines() {
+  if (selected < 0) { lineGeo.setAttribute('position', new THREE.Float32BufferAttribute([], 3)); lineGeo.setAttribute('color', new THREE.Float32BufferAttribute([], 3)); return 1.5; }
+  const c = P(selected), segs = [], cols = [];
+  let r = 1.5;
+  for (let n = 0; n < K; n++) {
+    const p = P(NBR[selected * KMAX + n]); segs.push(...c.toArray(), ...p.toArray()); r = Math.max(r, c.distanceTo(p) + 1);
+    // stronger connection = brighter line (when strengths are on), otherwise a soft blue
+    const b = showSim ? Math.max(0.12, (sim(selected, n) - 0.3) / 0.7) ** 1.5 : 0.45;
+    cols.push(0.62 * b, 0.7 * b, b, 0.62 * b, 0.7 * b, b);
+  }
+  lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(segs, 3));
+  lineGeo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3));
+  return r;
+}
+
+function drawBubble() {
+  near.clear();
+  if (selected >= 0) for (let n = 0; n < K; n++) near.add(NBR[selected * KMAX + n]);
+  layoutFocus();
+  if (selected < 0) { nbBubble.visible = false; rebuildLines(); return 0; }
+  const r = rebuildLines(), c = P(selected), nb = NBR.subarray(selected * KMAX, selected * KMAX + K);
+  nbBubble.position.copy(c); nbBubble.scale.setScalar(r); nbBubble.visible = !focus;
+  const avg = nb.reduce((a, j) => a + D.score[j], 0) / nb.length;
+  document.getElementById('info').innerHTML =
+    `<b>${D.words[selected]}</b> &nbsp;score <b style="color:${hex(D.score[selected])}">${fmt(D.score[selected])}</b>` +
+    `<div class="sub">${D.human[selected] === null ? 'no human rating (predicted)' : 'people rated it ' + fmt(D.human[selected])} · in bubble “${CL[CLUSTER[selected]].label.join(' · ')}”</div>` +
+    `<div class="sub" style="margin:6px 0 2px">${K} nearest ${NOUN} (full 384-D space)${showSim ? ' · <span style="color:#c9d4ff">strength</span> then score' : ''} · their average <b style="color:${hex(avg)}">${fmt(avg)}</b></div>` +
+    `<div id="nlist">` + Array.from(nb).map((j, n) => `<div class="n" data-j="${j}"><span>${n + 1}. ${D.words[j]}</span><span>${showSim ? `<span style="color:#c9d4ff">${sim(selected, n).toFixed(2)}</span> &nbsp;` : ''}<span style="color:${hex(D.score[j])}">${fmt(D.score[j])}</span></span></div>`).join('') + `</div>`;
+  document.querySelectorAll('#info .n').forEach(e => e.onclick = () => select(+e.dataset.j, true));
+  return r;
+}
+
+let flyTo = null;
+function flyToPoint(target, dist) {
+  const dir = camera.position.clone().sub(controls.target).normalize();
+  flyTo = { from: controls.target.clone(), to: target.clone(), camFrom: camera.position.clone(), camTo: target.clone().add(dir.multiplyScalar(dist)), t: 0 };
+}
+function select(i, fly) {
+  selected = i;
+  const r = drawBubble();
+  if (i >= 0 && fly) flyToPoint(P(i), Math.max(9, r * 1.6));
+  if (i < 0) document.getElementById('info').textContent = 'Search a word, or click one, to see its neighbour bubble. Esc clears it.';
+  dirty = true;
+}
+
+// ---------- layout modes: same words, bubbles and neighbours; only positions change ----------
+const MODES = {
+  tsne: ['t-SNE', 'Keeps each word next to its closest neighbours, but evens everything out into a ball.'],
+  umap: ['UMAP', 'Keeps neighbours and more of the big picture: clumps, arms and gaps.'],
+  pca:  ['PCA', 'The 3 strongest straight directions, unwarped. True shape, but they hold only ~7% of the variation.'],
+  axes: ['Meaning axes', 'Left to right = sentiment score (−1 to +1). Up and depth = the 2 strongest meaning directions.'],
+  landscape: ['Landscape', 'A flat meaning map (UMAP) where height = sentiment: positive words form hills, negative words valleys. The grid is 0.'],
+  pos: ['Part of speech', 'One floor per word type (most likely tag from the en-lexicon list), spread by meaning. Labels show each floor’s average sentiment and strength.'],
+  web: ['Connection web', 'Springs pull every word toward its 10 nearest words; lines show each word’s 3 strongest connections.'],
+  pacmap: ['PaCMAP', 'A newer cousin of UMAP that keeps both close neighbours and the big picture.'],
+};
+let mode = BASE, morph = null;
+const modeBtns = {};
+for (const m of Object.keys(MODES)) {
+  if (!LAY.modes.includes(m)) continue;
+  const b = document.createElement('button'); b.textContent = MODES[m][0]; b.onclick = () => setMode(m);
+  document.getElementById('modes').appendChild(b); modeBtns[m] = b;
+}
+function setMode(m) {
+  if (pickedClump >= 0 || pickedMacro >= 0) { pickedClump = pickedMacro = -1; macroMembers = new Set(); select(-1); }
+  if (m === mode && !morph) return;
+  mode = m;
+  for (const [k, b] of Object.entries(modeBtns)) b.classList.toggle('on', k === m);
+  document.getElementById('modeNote').textContent = MODES[m][1];
+  const to = Float32Array.from(LAY.xyz[m], v => v * SCALE);
+  CL = LAY.clusters[m].list; CLUSTER = Uint8Array.from(LAY.clusters[m].of); setMembers();
+  CLUMPOF = Int32Array.from(LAY.clumpOf[m]);
+  CL.forEach((c, ci) => spheres[ci].material.color.copy(colorFor(c.s, 0.25)));
+  const bto = CL.map(b => [b.c[0] * SCALE, b.c[1] * SCALE, b.c[2] * SCALE, b.r * SCALE]);
+  const bfrom = spheres.map((s, c) => [s.position.x, s.position.y, s.position.z, bR[c]]);
+  morph = { from: posArr.slice(), to, bfrom, bto, t: 0, t0: performance.now() };
+  guideLines.visible = webLines.visible = false;
+  // nothing selected: pull the camera back so the whole new layout fits (taller layouts need more room)
+  if (selected < 0) {
+    // fit the bulk of the bubbles (90th percentile), so a few stray ones can't push the camera far away
+    const ext = bb => { const e = bb.map(b => Math.hypot(b[0], b[1], b[2]) + b[3] * 0.5).sort((x, y) => x - y); return e[Math.floor(e.length * 0.9)]; };
+    const k = Math.max(1, ext(bto) / ext(LAY.clusters[BASE].list.map(b => [b.c[0] * SCALE, b.c[1] * SCALE, b.c[2] * SCALE, b.r * SCALE])));
+    flyTo = { from: controls.target.clone(), to: new THREE.Vector3(), camFrom: camera.position.clone(), camTo: HOME.clone().multiplyScalar(k), t: 0 };
+  }
+}
+function stepMorph() {
+  if (!morph) return;
+  morph.t = Math.min(1, (performance.now() - morph.t0) / 1200);  // time-based: always ~1.2 s, whatever the frame rate
+  const e = morph.t < 0.5 ? 4 * morph.t ** 3 : 1 - (-2 * morph.t + 2) ** 3 / 2;
+  for (let k = 0; k < posArr.length; k++) posArr[k] = morph.from[k] + (morph.to[k] - morph.from[k]) * e;
+  geo.attributes.position.needsUpdate = true;
+  for (let c = 0; c < NC; c++) {
+    const a = morph.bfrom[c], b = morph.bto[c], q = i => a[i] + (b[i] - a[i]) * e;
+    spheres[c].position.set(q(0), q(1), q(2)); bR[c] = q(3); spheres[c].scale.setScalar(bR[c] * BUBBLE);
+  }
+  if (selected >= 0) { const r = rebuildLines(); nbBubble.position.copy(P(selected)); nbBubble.scale.setScalar(r); }
+  if (morph.t >= 1) { morph = null; updateGuides(); buildBlobs(); buildMacros(); }
+  dirty = true;
+}
+// guide lines for the current layout (sentiment axis, floor outlines, landscape zero-plane grid)
+const guideGeo = new THREE.BufferGeometry();
+const guideLines = new THREE.LineSegments(guideGeo, new THREE.LineBasicMaterial({ color: 0x5a6480, transparent: true, opacity: 0.6 }));
+guideLines.frustumCulled = false; scene.add(guideLines);
+// web mode: every word's 3 strongest connections drawn as faint lines, so the network is visible
+const webGeo = new THREE.BufferGeometry();
+const webLines = new THREE.LineSegments(webGeo, new THREE.LineBasicMaterial({ color: 0x7f95e0, transparent: true, opacity: 0.08, depthWrite: false }));
+webLines.frustumCulled = false; scene.add(webLines);
+let WEB_K = 3;   // lines per word in connection-web mode (slider: 0 none .. 10 = every spring)
+function updateGuides() {
+  const G = LAY.guides[mode];
+  guideGeo.setAttribute('position', new THREE.Float32BufferAttribute(G ? G.segs.map(v => v * SCALE) : [], 3));
+  guideLines.visible = !!G && !morph;
+  document.getElementById('webCtl').style.display = mode === 'web' ? '' : 'none';
+  webLines.visible = mode === 'web' && !morph && WEB_K > 0;
+  if (webLines.visible) {
+    const seg = new Float32Array(N * WEB_K * 6);
+    for (let i = 0, o = 0; i < N; i++) for (let n = 0; n < WEB_K; n++, o += 6) {
+      const j = NBR[i * KMAX + n];
+      seg.set(posArr.subarray(i * 3, i * 3 + 3), o); seg.set(posArr.subarray(j * 3, j * 3 + 3), o + 3);
+    }
+    webGeo.setAttribute('position', new THREE.BufferAttribute(seg, 3));
+  }
+}
+updateGuides(); buildBlobs(); buildMacros();
+modeBtns[BASE].classList.add('on'); document.getElementById('modeNote').textContent = MODES[BASE][1];
+
+// ---------- controls ----------
+const $ = id => document.getElementById(id);
+let dirty = true;
+$('q').addEventListener('keydown', e => {
+  if (e.key !== 'Enter') return;
+  const w = e.target.value.trim().toLowerCase();
+  let hit = index.has(w) ? index.get(w) : -1;
+  if (hit < 0 && SET !== 'words') { const lw = D.words.map(x => x.toLowerCase()); hit = lw.indexOf(w); if (hit < 0) hit = lw.findIndex(x => x.includes(w)); }
+  if (hit >= 0) select(hit, true); else $('info').textContent = `"${w}" isn't in the map` + (SET === 'words' ? '.' : ' (only a sample of the 1.95 million phrases is shown).');
+});
+addEventListener('keydown', e => { if (e.key === 'Escape') { select(-1); pickedClump = pickedMacro = -1; macroMembers = new Set(); dirty = true; } });
+// clicking a clump: describe what it is and why it forms (text made in build_layouts.py describe())
+let pickedClump = -1;
+const KIND = { spelling: 'Spelling family', ending: 'Shared ending', feeling: 'Feeling group', meaning: 'Meaning group' };
+function showClump(k) {
+  const q = LAY.clumps[mode][k], d = q[7]; pickedClump = k; pickedMacro = -1; macroMembers = new Set(); dirty = true;
+  const info = document.getElementById('info');
+  info.innerHTML = `<div class="clumpCard"><span class="kind">${KIND[d.kind]}</span><br><b style="color:${hex(q[4], 0.25)}">${d.title}</b>
+    <p><b style="font-size:12px">Why it groups:</b> ${d.why}</p><ul>${d.facts.map(f => `<li>${f}</li>`).join('')}</ul>
+    <div class="ws">${d.words.map(w => `<span style="color:${hex(D.score[index.get(w)], 0.25)}">${w}</span>`).join('')}</div>
+    <button id="ckFly">Fly into this clump</button></div>`;
+  info.querySelectorAll('.ws span').forEach(e => e.onclick = () => select(index.get(e.textContent), true));
+  document.getElementById('ckFly').onclick = () => flyToPoint(new THREE.Vector3(q[0] * SCALE, q[1] * SCALE, q[2] * SCALE), 9);
+  info.scrollIntoView({ block: 'start' });
+}
+function showMacro(g) {
+  const q = LAY.macros[mode][g], d = q[7], CK = LAY.clumps[mode];
+  pickedMacro = g; pickedClump = -1; macroMembers = new Set(d.members); dirty = true;
+  const info = document.getElementById('info');
+  const nt = d.note;
+  info.innerHTML = `<div class="clumpCard"><span class="kind">Macro clump</span><br><b style="color:${hex(q[4], 0.2)}">${nt ? nt.name : d.title}</b>
+    ${nt ? `<div style="font-size:11px;color:#8b92a5;margin-top:2px">${d.title}</div>
+    <p><b style="font-size:12px">Theme:</b> ${nt.theme}</p>
+    <p><b style="font-size:12px">Why these clumps are related:</b> ${nt.why_related}</p>
+    <p><b style="font-size:12px">Message:</b> ${nt.message}</p>` : `<p><b style="font-size:12px">Why it groups:</b> ${d.why}</p>`}
+    <ul>${d.facts.map(f => `<li>${f}</li>`).join('')}</ul>
+    <div style="font-size:11px;color:#8b92a5;margin-bottom:3px">Clumps inside (biggest first, click one):</div>
+    <div class="mlist">${d.members.map(k => `<div class="n" data-k="${k}"><span style="color:${hex(CK[k][4], 0.25)}">${CK[k][7].title}</span><span class="kind" style="margin:0 0 0 6px">${KIND[CK[k][7].kind]}</span></div>`).join('')}</div>
+    <button id="ckFly">Fly into this region</button></div>`;
+  info.querySelectorAll('.mlist .n').forEach(e => e.onclick = () => showClump(+e.dataset.k));
+  document.getElementById('ckFly').onclick = () => flyToPoint(macroPos[g], macroR[g] * 1.6);
+  info.scrollIntoView({ block: 'start' });
+}
+$('k').oninput = e => { K = +e.target.value; $('kv').textContent = K; if (selected >= 0) drawBubble(); dirty = true; };
+$('bsize').oninput = e => {
+  BUBBLE = +e.target.value; $('bv').textContent = BUBBLE.toFixed(2);
+  spheres.forEach((m, c) => m.scale.setScalar(bR[c] * BUBBLE)); dirty = true;
+};
+$('maxL').oninput = e => { MAXL = +e.target.value; $('lv').textContent = MAXL; dirty = true; };
+$('minAbs').oninput = e => { minAbs = +e.target.value; $('mv').textContent = minAbs.toFixed(2); dirty = true; };
+$('cClumps').onchange = e => { showClumps = e.target.checked; dirty = true; };
+$('cMacros').onchange = e => { showMacros = e.target.checked; dirty = true; };
+$('cBubbles').onchange = e => { noBubbles = !e.target.checked; dirty = true; };
+$('webK').oninput = e => { WEB_K = +e.target.value; $('wv').textContent = WEB_K; webLines.material.opacity = WEB_K > 5 ? 0.05 : 0.08; updateGuides(); };
+$('cFocus').onchange = e => { focus = e.target.checked; if (selected >= 0) drawBubble(); dirty = true; };
+$('cSim').onchange = e => { showSim = e.target.checked; if (selected >= 0) drawBubble(); dirty = true; };
+$('mRated').onclick = e => { preferRated = !preferRated; e.target.classList.toggle('on', preferRated); dirty = true; };
+$('mSpin').onclick = e => { controls.autoRotate = !controls.autoRotate; e.target.classList.toggle('on', controls.autoRotate); };
+$('mHome').onclick = () => { select(-1); flyTo = { from: controls.target.clone(), to: new THREE.Vector3(), camFrom: camera.position.clone(), camTo: HOME.clone(), t: 0 }; };
+controls.addEventListener('change', () => dirty = true);
+
+// hover + click: words when a bubble is open, otherwise the bubble itself
+const ray = new THREE.Raycaster(); ray.params.Points.threshold = 0.35;
+const mouse = new THREE.Vector2(), tip = $('tip');
+// Picking works on the screen: a click on a word's label, or within 10 px of its dot, picks that word.
+const isPickable = i => i === selected || near.has(i) ||
+  (!(focus && selected >= 0) && visible[i] && wOpen[i] > 0.45);
+function pick(ev) {
+  const x = ev.clientX, y = ev.clientY;
+  // 1) labels: selected/neighbour labels first (they sit on top), then other words, then bubble titles
+  let best = null;
+  for (const h of hits) {
+    if (Math.abs(h[0] - x) * 2 <= h[2] && Math.abs(h[1] - y) * 2 <= h[3]) {
+      if (!best || h[4] > best[4]) best = h;
+    }
+  }
+  if (best) return best[4] >= 0 ? { word: best[5] } : best[4] === -0.5 ? { clump: best[5] } : { cluster: best[5] };
+  // 2) nearest pickable dot within 10 px
+  let bi = -1, bd = 100;
+  for (let i = 0; i < N; i++) {
+    if (!isPickable(i)) continue;
+    v.set(posArr[i * 3], posArr[i * 3 + 1], posArr[i * 3 + 2]).project(camera);
+    if (v.z > 1 || v.z < -1) continue;
+    const dx = (v.x + 1) / 2 * innerWidth - x, dy = (1 - v.y) / 2 * innerHeight - y, d = dx * dx + dy * dy;
+    if (d < bd) { bd = d; bi = i; }
+  }
+  if (bi >= 0) return { word: bi };
+  // 3) a clump blob under the cursor (nearest visible one)
+  mouse.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1); ray.setFromCamera(mouse, camera);
+  if (blobs.visible) for (const h of ray.intersectObject(blobs)) if (blobFade[h.instanceId] > 0.3) return { clump: h.instanceId };
+  if (macros.visible) for (const h of ray.intersectObject(macros)) if (macroFade[h.instanceId] > 0.3) return { macro: h.instanceId };
+  // 4) a closed bubble under the cursor
+  if (focus && selected >= 0) return {};
+  mouse.set(x / innerWidth * 2 - 1, -(y / innerHeight) * 2 + 1);
+  ray.setFromCamera(mouse, camera);
+  const sh = ray.intersectObjects(spheres.filter(m => m.visible && open[m.userData.ci] < 0.45))[0];
+  return sh ? { cluster: sh.object.userData.ci } : {};
+}
+renderer.domElement.addEventListener('pointermove', ev => {
+  const h = pick(ev);
+  renderer.domElement.style.cursor = h.word !== undefined || h.cluster !== undefined || h.clump !== undefined || h.macro !== undefined ? 'pointer' : '';
+  if (h.word === undefined && h.cluster === undefined && h.clump === undefined && h.macro === undefined) { tip.style.display = 'none'; return; }
+  tip.style.display = 'block'; tip.style.left = ev.clientX + 12 + 'px'; tip.style.top = ev.clientY + 12 + 'px';
+  tip.innerHTML = h.word !== undefined
+    ? `<b>${D.words[h.word]}</b> <span style="color:${hex(D.score[h.word])}">${fmt(D.score[h.word])}</span>`
+    : h.macro !== undefined ? (q => `<b>${q[7].note ? q[7].note.name : q[5]}</b><br><span style="color:#8b92a5">macro clump · ${q[7].members.length} micro clumps, ${q[3].toLocaleString()} ${NOUN} · click for details</span>`)(LAY.macros[mode][h.macro])
+    : h.clump !== undefined ? (q => `<b>${q[5]}</b><br><span style="color:#8b92a5">clump of ${q[3]} ${NOUN} · avg ${fmt(q[4])} · click to see why it groups</span>`)(LAY.clumps[mode][h.clump])
+    : `<b>${CL[h.cluster].label.join(' · ')}</b><br><span style="color:#8b92a5">${CL[h.cluster].n} ${NOUN} · avg ${fmt(CL[h.cluster].s)} · click to open</span>`;
+});
+let downAt = null;
+renderer.domElement.addEventListener('pointerdown', ev => downAt = [ev.clientX, ev.clientY]);
+renderer.domElement.addEventListener('pointerup', ev => {
+  if (!downAt || Math.hypot(ev.clientX - downAt[0], ev.clientY - downAt[1]) > 4) return;
+  const h = pick(ev);
+  if (h.word !== undefined) select(h.word, false);
+  else if (h.cluster !== undefined) flyToPoint(spheres[h.cluster].position, bR[h.cluster] * 1.3);
+  else if (h.clump !== undefined) { if (selected >= 0) select(-1); showClump(h.clump); }
+  else if (h.macro !== undefined) { if (selected >= 0) select(-1); showMacro(h.macro); }
+});
+addEventListener('resize', () => { fitView(); renderer.setSize(innerWidth, innerHeight); dirty = true; });
+
+// ---- keyboard flying, same keys as the hyperspace sim: WASD/arrows move, Space/R up, C/F down, Shift faster,
+//      J/L turn, I/K look up/down. (No Q/E roll: the orbit camera keeps "up" fixed.)
+const keys = new Set(), FLY_KEYS = new Set('KeyW KeyA KeyS KeyD KeyR KeyF KeyC KeyI KeyJ KeyK KeyL Space ArrowLeft ArrowRight ArrowUp ArrowDown ShiftLeft ShiftRight'.split(' '));
+addEventListener('keydown', e => {
+  if (e.target instanceof HTMLInputElement && e.target.type === 'text') return;   // typing in the search box
+  if (!FLY_KEYS.has(e.code)) return;
+  keys.add(e.code); e.preventDefault(); flyTo = null;
+});
+addEventListener('keyup', e => keys.delete(e.code));
+addEventListener('blur', () => keys.clear());
+const kv = (...c) => c.some(x => keys.has(x)) ? 1 : 0;
+const flyVel = new THREE.Vector3(), _f = new THREE.Vector3(), _r = new THREE.Vector3(), _u = new THREE.Vector3(0, 1, 0), _d = new THREE.Vector3();
+let lastT = performance.now();
+function keyFly() {
+  const now = performance.now(), dt = Math.min(0.05, (now - lastT) / 1000); lastT = now;
+  const x = kv('KeyD', 'ArrowRight') - kv('KeyA', 'ArrowLeft'), y = kv('Space', 'KeyR') - kv('KeyC', 'KeyF'), z = kv('KeyW', 'ArrowUp') - kv('KeyS', 'ArrowDown');
+  const yaw = (kv('KeyJ') - kv('KeyL')) * 1.3 * dt, pitch = (kv('KeyI') - kv('KeyK')) * 1.3 * dt;
+  camera.getWorldDirection(_f); _r.crossVectors(_f, _u).normalize();
+  const speed = (keys.has('ShiftLeft') || keys.has('ShiftRight') ? 3.6 : 1.6) * 14;   // world units per second
+  _d.set(0, 0, 0).addScaledVector(_r, x).addScaledVector(_u, y).addScaledVector(_f, z);
+  if (_d.lengthSq() > 0) _d.normalize().multiplyScalar(speed);
+  flyVel.lerp(_d, Math.min(1, dt * 8));                 // smooth start and stop
+  if (flyVel.lengthSq() > 1e-4) { const step = flyVel.clone().multiplyScalar(dt); camera.position.add(step); controls.target.add(step); dirty = true; }
+  if (yaw || pitch) {                                   // turn the view around the camera itself
+    const off = controls.target.clone().sub(camera.position), dist = Math.max(off.length(), 6);
+    off.normalize().applyAxisAngle(_u, yaw);
+    const r2 = new THREE.Vector3().crossVectors(off, _u).normalize(), up = off.clone().applyAxisAngle(r2, pitch);
+    if (Math.abs(up.y) < 0.97) off.copy(up);
+    controls.target.copy(camera.position).addScaledVector(off, dist); dirty = true;
+  }
+}
+renderer.setAnimationLoop(() => {
+  keyFly();
+  if (flyTo) {
+    flyTo.t = Math.min(1, flyTo.t + 0.025); const e = 1 - Math.pow(1 - flyTo.t, 3);
+    controls.target.lerpVectors(flyTo.from, flyTo.to, e); camera.position.lerpVectors(flyTo.camFrom, flyTo.camTo, e);
+    if (flyTo.t >= 1) flyTo = null;
+    dirty = true;
+  }
+  stepMorph();
+  controls.update();
+  if (dirty) {
+    updateOpen(); updateDots();
+    if (morph) { if (!layer.hidden) layer.hidden = true; } else { layer.hidden = false; layoutLabels(); }
+    dirty = false;
+  }
+  renderer.render(scene, camera);
+});
+window.__map = { select, index, flyToPoint, spheres, get CL() { return CL; }, get CLUSTER() { return CLUSTER; }, camera, controls, open, posArr, setMode, showMacro };
+</script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Un- and in- negations",
+  "theme": "Rare words that say something is not so: un-, in- and -ably forms such as unavoidable, inaccessibly, impossibly. Mixed in are lexicon and speech words.",
+  "why_related": "The big pull is spelling: the un- family (untidy, unsent, unsound) and the long un-/in- adverbs (uncommented, unfermented, inadmissibly) share a prefix the model reads strongly. The con- family (conciliate, concoct) is also spelling. The lexicon words (lexicography, linguistic) and talk words (verbalize, wording) are a genuine meaning link: language about language.",
+  "message": "A negating prefix is enough to bring thousands of rare words together, even when their meanings differ; the model groups by how a word starts before it groups by what it says."
+ },
+ {
+  "id": 1,
+  "name": "Names, weather and birds",
+  "theme": "People's first names, wind and winter words, compound birds and hills sit together as everyday, concrete, mostly pleasant things.",
+  "why_related": "The first-name clumps (dave, steve; carlos, pedro) are linked by word type: they are proper names, split into English and Spanish-speaking sets. The wind and winter clumps (windy, snowing) and the -bird compounds (songbird, seabird) share outdoor weather and nature meaning, and also word pieces such as snow- and wind-. Hills and mountains add landscape.",
+  "message": "Names and nature end up as neighbours because both are plain, concrete vocabulary; the model separates by word type (a name) and by scene (outdoors), not by emotion."
+ },
+ {
+  "id": 2,
+  "name": "Less, hate and wrongdoing",
+  "theme": "Negative words of lack, dislike and wrongdoing: -less words, hate, stupidity, crime, denial, plus a protective group.",
+  "why_related": "The -less words (artlessly, heartless, nameless, godless) are an ending family about something missing and share a negative tone. The dislike and hate clump (despise, hating) and the dumb/stupid clump share strong negative feeling. Criminal and dishonest typical words (lawlessness, fraudulently) share wrongdoing. Weird words are a milder negative. The protect/safeguard clump is the one positive counterweight, linked as the opposite of harm.",
+  "message": "Lack, scorn and wrongdoing form a clear negative area in which the ending -less does much of the work; the model also keeps protection nearby as the opposite idea."
+ },
+ {
+  "id": 3,
+  "name": "Marzipan, mousse and -light",
+  "theme": "A scattering of foreign food words, rare names and odd p-/m- starting words, with a -light family.",
+  "why_related": "Most clumps here are driven by spelling or origin rather than meaning. Pu- words (pustule, puerile, pumice) share the start of the word. Names (majidi, kahlo) share being foreign names. Food words (marzipan, mousse, marjoram, sarsaparilla) share a real meaning link. The -light compounds (lamplight, firelight) share an ending. The mer- words (merriment, meringue) group by letters only.",
+  "message": "This is a catch-all pocket: rare, foreign and spelled-alike words that match no big theme, held together mainly by sub-word pieces and loose food and name associations."
+ },
+ {
+  "id": 4,
+  "name": "Quantity, time and breaking",
+  "theme": "Words about measuring, counting and size, plus days of the week, music, and breaking.",
+  "why_related": "Measurement words (measured, quantify, mathematical) and size words (range, maximum, scale) share the idea of how much. The weekday clump (monday, tuesday) is a closed set of time words. The superlative -most words (uppermost, inmost) are partly spelling, partly position. Music and breaking are weaker links; the tiny fragments (oft, tot, twit) sit here mostly because they are short odd tokens.",
+  "message": "Counting, sizing and ordering things in time are treated as one neighbourhood; the odd members show that short fragments and leftovers also get parked next to the nearest theme."
+ },
+ {
+  "id": 5,
+  "name": "Mind, spirit and kind-heartedness",
+  "theme": "Religion, emotion, devotion and gentleness, plus -hearted compounds and -like adjectives.",
+  "why_related": "The religion clump (christianity, theological) and the emotion clump (affective, emotionality) share inner life. The -hearted family (kindhearted, wholeheartedly) and the gentleness words (polite, humble) share a warm tone and a word piece. The -like words (catlike, ladylike) are an ending link, and the en- words (enthral, entrant) are spelling, not meaning.",
+  "message": "Faith, feeling and gentle character are one neighbourhood, and the model leans on the shared word piece -heart- to tie warmth words together."
+ },
+ {
+  "id": 6,
+  "name": "Tools, media and making",
+  "theme": "Words for making and recording things: programs, books, drawing, phones, computers, and -man job words.",
+  "why_related": "Programming and computers (coding, computerized, microcomputer) and phones (smartphone, iphone) are technology. Books (storybook, paperback) and lines/tabs sit with writing and drawing. The -man words (workman, doorman) are an ending family, linked by spelling, and the -book/-print compounds add the written-record theme.",
+  "message": "Making, writing and technology share a neighbourhood: objects that store or produce information. The -man family shows that a common ending can tag along regardless of meaning."
+ },
+ {
+  "id": 7,
+  "name": "Anger, contempt and dis- words",
+  "theme": "Negative words of hostility: anger, aggression, disdain, plus rare dis-/de- words about breaking down or refusing.",
+  "why_related": "The feeling clumps (anger, disdain, aggression) are linked by strong negative sentiment, not by spelling. The -ious words (licentiousness, pernicious) share an ending and a mostly negative tone. The ex- and em- clumps (exasperating, emphatic) are mainly a shared word start, with exasperating the only clearly negative member. The dis-/de- typical words (disobedience, debilitate) add a negating prefix.",
+  "message": "Hostility is a real emotional neighbourhood in the map: the model puts anger, scorn and violence together, and negative prefixes (dis-, de-) reinforce it."
+ },
+ {
+  "id": 8,
+  "name": "-isms and -ators",
+  "theme": "Abstract nouns for beliefs and doers: humanism, egoism, isolationism, intimidator, eliminator.",
+  "why_related": "The -ism words (neutralism, mutualism, egoism) and -ist people (internationalist, individualist) share endings and a theme of doctrines and the people who hold them. The -ator words (intimidator, assimilator) share an ending only. The det- words (detach, detest, determinate) are a shared opening. Evaporation sits oddly here and is mostly sound-alike (evap-, condens-).",
+  "message": "Suffixes define this region: beliefs, believers and agents are grouped by how the words end, with little shared emotion."
+ },
+ {
+  "id": 9,
+  "name": "Body, birth and fluids",
+  "theme": "Biological and medical words: fetus, uterus, blood, moisture, worms, circles, motors.",
+  "why_related": "Fetus, prenatal and uterine words, and blood terms (hemorrhoid, hematologic) share reproduction and the body. The moisture clump (moist, wet) and worms (roundworm, parasite) are bodily and organic. Circle words (oval, circlet) and motors (propelled, robotic) are weaker: shape and machinery that share little with the rest beyond being technical.",
+  "message": "Anatomy, birth and body fluids form a clear medical neighbourhood; the circle and motor clumps show the model also keeps nearby technical vocabulary together."
+ },
+ {
+  "id": 10,
+  "name": "-graph words and science",
+  "theme": "Science vocabulary built on -graph, -metry, electro- and socio-, with environment and strength words.",
+  "why_related": "The -graph/-metry family (micrograph, photometry, radiography) is a shared word piece that is also shared meaning: measuring and recording. The electro- and socio- groups are spelling families (electrical, sociological). Environment and ecology words share a subject. Weak/strong and reform- words add smaller, looser links.",
+  "message": "Technical Greek-derived word pieces draw specialist terms together; here spelling and subject largely agree."
+ },
+ {
+  "id": 11,
+  "name": "Learning, work and achievement",
+  "theme": "Positive words about progress: achieving, education, courses, advice, jobs.",
+  "why_related": "Achievement words (accomplish, success) and education words (curriculum, lessons) share a positive tone and a theme of growing and improving. The advice clump (guidance, recommendation) fits the same helping idea. The over- family (overtired, overeaten) is spelling and mildly negative, and web words (website, internet) are a technology fragment, so neither is a theme match.",
+  "message": "Self-improvement, work and learning gather in the most positive large area on the map, and the model groups them by purpose and tone."
+ },
+ {
+  "id": 12,
+  "name": "Back, hands and small bits",
+  "theme": "The word back and its compounds, plus fingers, grip, and short odd fragments.",
+  "why_related": "The back- family (backs, backstop, backspin) is clearly a shared word. Fingers and grip words are a body-part meaning link. The rest (nub, nib; cluck, pluck; snuff, snub) are short, sound-alike words, grouped by spelling and feel rather than shared meaning. Folktale words are a small meaning clump.",
+  "message": "One very productive word, back, anchors a region; the rest shows the model grouping short words by look and sound."
+ },
+ {
+  "id": 13,
+  "name": "Medicine, chemistry and temperature",
+  "theme": "Medical and chemical terms: drugs, infection, lungs, polymers, chlorine, with warm and cold words.",
+  "why_related": "Infection, breathing and chemical clumps (chlorine, polymer, lung) share biology and chemistry. The -ologist words (pathologist, climatologist) are an ending family tied to specialist professions. The warm/cold clump (chilly, warmer) fits as temperature. The poly- words (polystyrene, polycarbonate) are spelling and chemistry together.",
+  "message": "Medicine and chemistry sit together because they share vocabulary and word endings; temperature words are a looser neighbour."
+ },
+ {
+  "id": 14,
+  "name": "Fighting, sports and -er people",
+  "theme": "Battle, guns and sports, plus agent nouns ending in -er.",
+  "why_related": "Battle and weapon clumps (combat, pistol, rifle) share violence and conflict. The sports clump (athlete, football) is related as competition. The -er words (paddler, tackler, lifter, coacher) are a word-ending family. The comparative -er words (dumber, cleverer) share the ending, not meaning. Hair words are an outlier.",
+  "message": "Conflict and sport are neighbours, and the -er ending is strong enough to pull in unrelated words that merely finish the same way."
+ },
+ {
+  "id": 15,
+  "name": "Fear, danger and trust",
+  "theme": "Words of fear, horror, danger, irritation, and trust-related words.",
+  "why_related": "Fear and horror clumps (frightened, horrific, dreadfully) share strong negative feeling. Danger words (unsafe, dangerous) fit the same idea. The trust family (trustful, distrustful) is spelling, with mixed tone. Irritation words are a milder cousin of the same negative feelings. The -fully adverbs (watchfully, truthfully) are an ending family, mostly positive, so they pull the average up.",
+  "message": "Threat and unease are one area, but the trust and -fully words show that a shared word piece can bring opposite moods into the same region."
+ },
+ {
+  "id": 16,
+  "name": "Plants, animals and food",
+  "theme": "Nature and food: plants, animals, drinks, fish, mouth and teeth, weeds.",
+  "why_related": "Gardening and plant words, animals, fish names (-fish) and weeds (-weed compounds) share living things. Beverages, mouth and saliva words belong to eating and drinking. The -fish and -weed families are ending links. The octo-/octa- words (octopus, octagon) are a spelling set: eight, but also a shared start.",
+  "message": "Things grown, caught, eaten and drunk sit together, which is a natural meaning neighbourhood, with prefix families added on the edge."
+ },
+ {
+  "id": 17,
+  "name": "Inter- and inhabiting",
+  "theme": "Words built on inter-, plus inhabit, internal, communication and writing.",
+  "why_related": "The inter- family (interspecies, intermingle, intermittence) shares a prefix and the idea of between. Inhabit words and internal/external are close in spelling (in-). The -ize popularization and communicate words share endings and mild public-life ideas. Writers and writing are a small meaning link.",
+  "message": "A prefix meaning between draws a coherent region, a clear case of the model reading word pieces."
+ },
+ {
+  "id": 18,
+  "name": "Government and management",
+  "theme": "Administration, politicians, wealth, and -fold numbers.",
+  "why_related": "Management and government words (executive, treasurer, legislator) share institutions and authority. Wealth words (rich, prosperous) are a related money idea. The -fold numbers (threefold, tenfold) and -away compounds (getaway, hideaway) are ending families with no shared meaning to the rest. Housekeeper and invention clumps are smaller links.",
+  "message": "Power, office and money form a plain meaning area, with ending families riding along."
+ },
+ {
+  "id": 19,
+  "name": "Thanks, laughter and filler sounds",
+  "theme": "Interjections and feelings: ha, oh, thanks, laughing, sad, plus connectives like but and so.",
+  "why_related": "Laughing and sound clumps (hah, heh, ahh, ohh) share how they are spoken. Thanks words (grateful, pleased) are warm; sad words (pity, saddened) are the opposite, both emotional reactions. The connective clump (but, however, yet) is a word-type link, grouped as small function words.",
+  "message": "Spoken reactions sit together: laughs, sighs, thanks and sorrow are informal reactions, and short function words land beside them."
+ },
+ {
+  "id": 20,
+  "name": "-iness moods and stress",
+  "theme": "Moods and states: moodiness, stress, depression, flexibility, plus -liness words.",
+  "why_related": "The -iness family (moodiness, fussiness, sexiness) is an ending set, mostly describing states. The -liness words (godliness, loveliness) are an ending link with a warmer tone. Stress and depress clumps are a real negative feeling cluster. Flexible and rigid words are opposites on the same scale. Orchestra and choral words are an odd, unrelated clump.",
+  "message": "Suffixes build most of this region, with stress and depression as a separate real emotional centre."
+ },
+ {
+  "id": 21,
+  "name": "Money and buying",
+  "theme": "Cash, payment, spending, banking, prizes, and lock compounds.",
+  "why_related": "Bank, cash and expense clumps (financial, budget, costly) share money and buying meaning. The over- money words (overspend, overpay, overstock) share a prefix and too-much. Sold, bought and accepted are transaction verbs. Awards and prizes are a reward link. The -lock words (padlock, airlock) are a compound family.",
+  "message": "Money, paying and prizes form a neighbourhood, with over- showing excess in spending."
+ },
+ {
+  "id": 22,
+  "name": "Mis-, under- and lack",
+  "theme": "Negative words of failure and loss: misrule, inaction, abandon, unproductive, deprecate.",
+  "why_related": "The mis- family (misled, misrepresent, misconstrue) is spelling and consistently negative. Disappearance and abandon words share loss. Unproductive, underproduction and nonuse share not working or lacking. Obligation and permissive words come from a similar -miss/-lig stem and are looser. Resist and withstand fit as opposition.",
+  "message": "This is the most negative region: lack, error and loss gather together, and negative prefixes (mis-, non-, under-) carry much of the grouping."
+ },
+ {
+  "id": 23,
+  "name": "Re- and counter- words",
+  "theme": "Words of going back and reversing: reinsert, revert, rewrite, countermeasure, degrade.",
+  "why_related": "The counter- family (countermove, counteroffensive) and re- words (reinstate, rewrite, reassign) share prefixes meaning against or again. Reverse words (reversion, reversal) share meaning. Degrade words and the indulge group are looser, joined by tone and spelling. Rev- and rein- pairs are sound-alikes.",
+  "message": "Prefixes that mean again or against bring many words together; this is mostly a spelling effect, not shared subject."
+ },
+ {
+  "id": 24,
+  "name": "Coasts, places and -head/-house",
+  "theme": "Places and geography: shore, coast, towns, countries, directions, plus -head and -house compounds.",
+  "why_related": "Coast and location words (beachfront, riverfront) share place. Cities (boston, brooklyn) and countries (germany, china) are named places. Direction words (southward, northeastward) are a closed set. The -head (warhead, fathead) and -house (townhouse, doghouse) compounds are endings. Cloth words are an outlier.",
+  "message": "Geography is a firm neighbourhood, and compounds with head and house are drawn in by the word piece."
+ },
+ {
+  "id": 25,
+  "name": "Degree adverbs and praise",
+  "theme": "Intensifiers and strong praise: extremely, very, brilliantly, remarkable, often, previously.",
+  "why_related": "The -ly adverbs of praise (brilliantly, wonderfully) share ending and positive feeling. Remarkable and magnificent are the adjective versions. Time and frequency adverbs (often, rarely; before, after) are the same word type. Confusion words and -ly kin words (motherly, godly) are weaker.",
+  "message": "Words about how much or how often are grouped by word type (adverbs), and praise words add a positive tilt."
+ },
+ {
+  "id": 26,
+  "name": "Numbers, colour and transformation",
+  "theme": "Calculating, colour, converting, virtuosos, and trans-/-ulate words, plus sexual terms.",
+  "why_related": "Calculation words (multiply, compute) and colour words are the largest meaning clumps. Transform and convert words share change. The -ulate family (populate, stipulate) and virtuoso forms are spelling sets. Romanticize and the trans-/erotic typical words are loosely related, sharing mostly word pieces, so this region is a mix of several themes.",
+  "message": "A technical mix: maths, colour and change appear together, and the model uses word pieces to join unrelated parts."
+ },
+ {
+  "id": 27,
+  "name": "Grouchy -y words and nationalities",
+  "theme": "Informal -y words, grumbling, mud, pomp, and nationality words.",
+  "why_related": "The -y informal adjectives (corny, girly, sporty, slushy) share an ending and a casual, mildly negative tone. Grouchy and griever words are a real feeling link. Muck and mush words are sound-alikes. Nationality words (swedish, german) are a separate closed set. Pomp and po- words are spelling.",
+  "message": "Informal -y words carry a negative tone in this model, and nationality terms sit nearby as a set of their own."
+ },
+ {
+  "id": 28,
+  "name": "Metal, boards and -ware",
+  "theme": "Materials and objects: metal, steel, stone, boards, vehicles, feet, kitchenware.",
+  "why_related": "Metal and steelwork clumps and -ware words (cookware, brassware) share materials and goods. The -board family (blackboard, chessboard) is an ending. Vehicle words (truck, automobile) and foot words (toe, toenail) are everyday objects. Glamorize words are an outlier.",
+  "message": "Solid made things group together, with -board and -ware families drawn in by endings."
+ },
+ {
+  "id": 29,
+  "name": "Nerves, mind and sync",
+  "theme": "Neurology and psychiatry, plus sync-, syn- and psych- spelling groups.",
+  "why_related": "Neuroscience and psychiatry clumps (neurological, psychosomatic) share the nervous system and mind. The psychopath and psychoanalyst words share psych-. The sync- and syn- words (synchronize, synapse, synergy) are a spelling pull, with synapse tying back to neurons. Vital- words are a loose fit.",
+  "message": "A small, sharp region: brain and mind terms are drawn together by their word pieces and their subject."
+ }
+]

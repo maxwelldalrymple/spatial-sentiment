@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Emotions, awards and time",
+  "theme": "Abstract positive nouns: emotions, love, passion, awards and spans of time.",
+  "why_related": "The pockets are all single-word or short noun topics. \"of love and companionship\" and \"the passion\" (+0.16) are feelings, \"award\", \"prize\" and \"honors\" (+0.22) are rewards, \"the years\" and \"timeframe\" are time, and \"certainties\" with \"confusions\" are states of mind. Words about wanting and winning sit close because they share a positive emotional register, so the region is mildly positive (+0.09).",
+  "message": "The model links words that feel good (love, prizes, passion) even when they are different kinds of thing, so sentiment helps shape meaning here."
+ },
+ {
+  "id": 1,
+  "name": "Story, characters and children",
+  "theme": "Phrases about stories, characters, films and young people, mostly cut-off fragments.",
+  "why_related": "Pockets are \"the characters and\" and \"intriguing characters and\", \"tells a story as\" and \"a tale and\", \"The film has an\" and \"a film 's\", \"film whose very subject is\", and \"Children and\" with \"kids often appear to\". The link is partly topic (story, characters, kids) and partly grammar, since many items stop on 'and' or 'an'. Sentiment is neutral because the fragments carry no verdict.",
+  "message": "Story-craft words group together, but the frequent clipped endings show the model also groups by sentence shape."
+ },
+ {
+  "id": 2,
+  "name": "Concrete objects and trades",
+  "theme": "A broad mix of concrete nouns: materials, clothing, body parts, news and theft.",
+  "why_related": "Items like \"wood\", \"material\", \"wall\" and \"knife\" anchor it. Pockets are \"journalist\" and \"news\", \"toe\", \"foot\" and \"shoe\", \"clothing\" and \"airplane\", \"thieves\" and \"theft\" (negative, -0.08) and \"materialism\". These are everyday word meanings with no movie topic. Only the theft pocket carries a negative mood. Overall near neutral.",
+  "message": "Plain physical objects cluster by what they are, and the model gives them almost no sentiment unless the idea itself is negative, like theft."
+ },
+ {
+  "id": 3,
+  "name": "Latin-style words with prefixes",
+  "theme": "Rare, formal words beginning with re-, dis-, in- and con-.",
+  "why_related": "This is mostly a spelling region. Items like \"constriction\", \"rescission\", \"dissuasion\" and \"abstention\" share Latin prefixes, as do \"reconstitution\", \"reattempt\" and \"retrial\". One group is business (\"goods\", \"finance\", \"the market\"). The spelling pocket \"disinterest\", \"dissuader\", \"diffidence\" is strongly negative (-0.43), and \"abstention\", \"insanitary\" is also negative (-0.21), because many of these words describe refusal or lack.",
+  "message": "Word-pieces such as dis- and in- pull words together and make them look negative, even though the words themselves are rare and neutral."
+ },
+ {
+  "id": 4,
+  "name": "Entertaining, thinking and 'and' fragments",
+  "theme": "Fragments about entertaining and interesting, plus short function words.",
+  "why_related": "Pockets include \"entertaining enough , but\" and \"entertaining itself than in\" (positive, +0.18), \"to think of it\" and \"thinking about how\" (slightly negative), \"themselves\" and \"ourselves\", \"illuminating study of\" and \"has merit and\", and \"All but\" and \"it other than\". The link is mostly grammar: fragments ending in 'and', 'but' or 'than'. Only 'entertaining' carries sentiment.",
+  "message": "Short connective fragments cluster by shape, and the one meaningful pocket is 'entertaining', which brings in the positive tilt."
+ },
+ {
+  "id": 5,
+  "name": "Film, filmmaking and screens",
+  "theme": "Phrases about film as a medium: films, filmmaking, screens and theatres.",
+  "why_related": "Items like \"a film worth watching\" and \"the kind of film\" anchor it. Pockets are \"The film\" and \"other films\", \"An enigmatic film\" and \"A moving and important film\", \"the screen at times\", \"the theater\" (slightly negative, -0.04), and \"One of the best of a growing strain of daring films\" (+0.13). The shared word 'film' ties it together; theatre is a mild negative.",
+  "message": "The word 'film' is a strong anchor for the model, with praise-heavy phrases on top and the physical theatre slightly lower."
+ },
+ {
+  "id": 6,
+  "name": "Art, emotions and 'and' lists",
+  "theme": "Art and emotion phrases, most of them fragments ending in 'and'.",
+  "why_related": "Pockets include \"a deeply humanistic artist\", \"An indispensable peek at the art and\", \"the emotions and\", \"scenery , vibe and\" and \"performances and\" (strong positive, +0.30). A pocket like \"night and\" and \"to light on the\" is plain grammar. The link is half topic (art, emotion, scenery) and half the shared grammatical ending.",
+  "message": "Cut-off lists that end on 'and' cluster together, and the 'performances' pocket stands out as clearly positive."
+ },
+ {
+  "id": 7,
+  "name": "Art, music, church and sport",
+  "theme": "Positive culture words: art, music, performances, church, cities and sports.",
+  "why_related": "Pockets are \"artwork\" and \"a work of art\" (+0.14), \"the Catholic\", \"church\" and \"congregation\" (+0.14), \"exceptional performances\" (very positive, +0.37), \"cities\" and \"urbanity\", and \"sports\", \"baseball\" and \"athletes\" (+0.15). The topics differ, but all are cultural pursuits with a positive feel, so the region leans positive (+0.09, 38 percent positive).",
+  "message": "The model groups human cultural activities by a shared warm tone, so unrelated topics like church and baseball sit near art."
+ },
+ {
+  "id": 8,
+  "name": "Acting, colours and warmth",
+  "theme": "Praise for acting mixed with colour and warmth words.",
+  "why_related": "Pockets are \"The acting\" and \"good acting\", colours like \"colorful\", \"black\" and \"dark green\", warmth words like \"Warm and exotic\" and \"bright\" (+0.12), \"the stand-up comic\", and long reviews of \"JFK\" and \"Unfaithful\". The link between acting and colours is loose: positive adjectives like 'warm' and 'bright' sit close to praise for acting. Overall positive (+0.08).",
+  "message": "Praise words and pleasant colour words share a tone, so the model puts them together even though acting and colour are different subjects."
+ },
+ {
+  "id": 9,
+  "name": "Drama, plot, humor and families",
+  "theme": "Core film-craft topics: drama, plot, humor, stories, families and grief.",
+  "why_related": "This is a clear topic region. The largest pocket is plot and characters (\"a meaty plot and well-developed characters\"), plus \"humor , characterization\" and \"the humor aspects\" (+0.15), \"The stories\" and \"true story\", \"mothers , daughters and their relationships\" and \"families\" (+0.12), and \"passion , grief and fear\". Slightly positive (+0.05).",
+  "message": "Plot, humor and family are a stable theme, with humor and families carrying a mild positive tilt."
+ },
+ {
+  "id": 10,
+  "name": "Violent and harsh verbs",
+  "theme": "Single verbs of force and escape: wring, beat, crush, cut and flee.",
+  "why_related": "Items are \"wring\", \"beat\", \"crushing\", \"hurtling\" and \"wracking\". Pockets include \"pinching\", \"cut\" and \"cutting\", \"fleeing\", \"escape\" and \"screaming\" (-0.11), odd spellings like \"mottled\" and \"mown\" (-0.12), and \"shaking\" and \"touching\". The negative lean is clear (-0.06, 36 percent negative). One pocket is the exception: \"greatly moving\" and \"focused\" (+0.06).",
+  "message": "Words of physical force cluster together and carry a negative colour, which the model has learned from how such verbs are used."
+ },
+ {
+  "id": 11,
+  "name": "Adverbs and negation",
+  "theme": "Manner adverbs such as 'powerfully' and 'awfully', plus negation.",
+  "why_related": "Pockets are \"spectacularly\", \"fabulously\" and \"magnificently\" (very positive, +0.40), \"artlessly\", \"tirelessly\" and \"senselessly\" (-ly adverbs with -less, negative at -0.13), \"artistically\" and \"stylishly\", and negation like \"Not only\", \"does n't exactly\" and \"does n't really\" (-0.08). The link is grammar, the -ly ending, and sentiment sorts it within: positive adverbs together, 'less' adverbs and negations together.",
+  "message": "The model recognises -ly adverbs as one type and then splits them by feeling, with -less words and negations on the negative side."
+ },
+ {
+  "id": 12,
+  "name": "Comic performances and film names",
+  "theme": "Comic acting, Hollywood names and genre franchises.",
+  "why_related": "Pockets are \"The comic performances\" and \"comic book\" (+0.16), \"A rehash of every gangster movie\" and \"gangster flicks\", \"Caine and Brendan Fraser\", \"Spy Kids\", and \"Steven Spielberg\" with \"Tarantino\". The link is named people, franchises and genre words rather than a feeling. Overall slightly positive (+0.05).",
+  "message": "Names and genre labels cluster because they appear in similar film-talk contexts, with comedy words leaning positive."
+ },
+ {
+  "id": 13,
+  "name": "Adjectives ending in -ous and -less",
+  "theme": "Spelling-based words ending in -ous, -less and -ic.",
+  "why_related": "Items are \"dexterous\", \"odorous\", \"bulbous\" and \"porous\". Pockets are \"painless\", \"frictionless\" and \"sexless\" (-0.09), \"cancerous\" and \"biological\", \"thin\" and \"thick\", \"inner\" and \"outer\", and \"political\" and \"governmental\". The ending is the main link, and 'less' words bring a negative lean (-0.04, 34 percent negative).",
+  "message": "Word endings like -ous and -less organise this region more than meaning, and the 'without' sense of -less makes it lean negative."
+ },
+ {
+  "id": 14,
+  "name": "Film sentences with 'film'",
+  "theme": "Long sentences containing 'film', with praise and complaint evenly mixed.",
+  "why_related": "The two big pockets are \"film suffers from its own\", \"film is really not so much bad\", \"cliche-ridden film filled with more\" and \"has made a film so unabashedly\", \"a film more cloyingly\". Together they are over a thousand items linked by the word 'film' alone. A smaller pocket is \"the telling of a story largely untold\". Sentiment is balanced (-0.01), with 36 percent negative and 30 percent positive.",
+  "message": "The word 'film' dominates here, so opposite opinions about a film sit together."
+ },
+ {
+  "id": 15,
+  "name": "Words starting with un- and im-",
+  "theme": "Negative-leaning negated adjectives like impossible and unavoidable.",
+  "why_related": "Items are \"inalienably\", \"impossibly\", \"unavoidable\" and \"unsociable\". Pockets are \"indefinably\", \"impenetrably\" (-0.12), \"unissued\", \"unsound\" (-0.22), \"untenable\", \"unpayable\" and \"unavoidable\" (-0.31) and \"indecipherable\". More than half of the items are negative (54 percent). The link is spelling and the prefix 'un-' or 'in-', which carries a built-in 'not'.",
+  "message": "The model reads a negating prefix as a signal for negative feeling, so un- and in- words are among the most negative regions."
+ },
+ {
+  "id": 16,
+  "name": "Misc adverbs, sitting through and taste",
+  "theme": "Odd adverbs, 'sit through', filling, senses and taste.",
+  "why_related": "This is a mixed region. Pockets are \"to sit through\" and \"match the ordeal of sitting through it\" (negative complaints about length), \"fills it\" and \"spits out\", \"northwardly\", \"puckishly\" and \"southwestwardly\" (spelling with -ly), \"gazing out\" and \"stare and\", and \"an acquired taste that takes time to enjoy\" (-0.10). Only the sitting-through and taste ideas are really related, and the -ly words are grouped by spelling.",
+  "message": "This region is mostly a collection of oddments grouped by spelling and grammar, with one thread about enduring a film."
+ },
+ {
+  "id": 17,
+  "name": "Rare science and body words",
+  "theme": "Obscure words: slang, chemical, medical and biological terms.",
+  "why_related": "Items are \"mushiness\", \"sponginess\", \"sputum\", \"pustule\" and \"coitus\". Pockets include \"microclimatic\" and \"biographic\", \"pissesmeoff\" and \"blood\", \"hydrolytic\", \"hematite\" and \"hydroxyl\", \"flouncy\" and \"flabby\", and \"brain\" and \"brains\" (+0.06). The link is rare, technical or bodily vocabulary, plus shared spellings like micro-, hydr- and fl-. Mildly negative (-0.05), mostly through gross body terms.",
+  "message": "The model groups rare technical and bodily words together by sound and spelling, with the gross ones nudging the average negative."
+ },
+ {
+  "id": 18,
+  "name": "Directors, names and possessives",
+  "theme": "Phrases with famous names and 's, plus scattered sport and sea items.",
+  "why_related": "Pockets include \"Lisa Rinzler 's\" and \"Robinson 's\", \"the beauty of baseball\" and \"sports dreams\", \"the costuming of the stars\", \"Grant 's two best films\", and \"treading desperately in a nasty sea\" with \"drowns out\". Names ending in 's are grammar, sport and star talk are topic, and the sea items are an odd fit. Neutral overall.",
+  "message": "Possessive names group by form, and the mix with sports and sea items shows the region is only loosely held together."
+ },
+ {
+  "id": 19,
+  "name": "Mixed-tone adjectives of mood",
+  "theme": "Adjectives about mood, art and unease, mixing attractive and unpleasant ones.",
+  "why_related": "Items like \"unabashedly sentimental\", \"artistic\", \"poetic\" and \"deeply unsettling\" anchor it. Pockets are \"effectively creepy-scary\" and \"darkly comic\", \"disgustful\", \"attractive\" and \"ugly\" in one group (neutral), \"artistic\" and \"artistically inept\" (+0.13), \"stressful\" and \"painful\", and \"insanely violent and very graphic\". The shared element is intense descriptive adjectives. Opposites such as \"attractive\" and \"ugly\" sit together, so sentiment is split.",
+  "message": "The model groups strong descriptive adjectives by intensity and register rather than by whether they praise or insult."
+ },
+ {
+  "id": 20,
+  "name": "Soap opera, vampires and IMAX",
+  "theme": "A small set of specific genre and format words.",
+  "why_related": "Pockets are \"a long soap opera\" and \"a mundane soap opera\" (negative, -0.23), \"rollerskate\" and \"rollerblade\", \"vampire tale\" and \"vampires\" (-0.12), \"angels\" and \"Angel Of Death\", and \"the immense IMAX screen\". The soap opera items are the clearest link, and the others share roughly the idea of special named subjects. It is an odd mix.",
+  "message": "Soap opera is used as a put-down in many phrases, so the model gives that genre label a firm negative lean."
+ },
+ {
+  "id": 21,
+  "name": "Verbs of doing and satisfying",
+  "theme": "Verbs like continue, succeed, finish and satisfy, with positive tilt.",
+  "why_related": "Items are \"continues\", \"contributing\", \"to finish\" and \"satisfying\". Pockets are \"has been\" and \"has something to say\", \"smart and satisfying\" and \"exciting and satisfying\" (strong positive, +0.27), \"winning\", \"participated\" and \"contributing\" (+0.17), and \"undertaken\" and \"proceeding\". The link is verbs of achievement or progress, and sentiment is mildly positive (+0.06).",
+  "message": "Verbs of getting things done read as positive, and 'satisfying' is one of the model's clearest positive anchors."
+ },
+ {
+  "id": 22,
+  "name": "Directors and film makers",
+  "theme": "Phrases about directors and their work, with famous names.",
+  "why_related": "Items are \"admirably mature work from a gifted director\" and \"an important director who has something new to say\". Pockets are \"from a director who understands how\" (+0.08), \"the ultimate Scorsese film\" and \"gangster flick\", \"Steven Soderbergh 's Full Frontal\", \"Mr. Spielberg 's\" and \"the only thing wrong with the clumsy comedy Stealing Harvard\" (negative, -0.30). The word 'director' and named directors are the link; the \"Stealing Harvard\" group is the one clearly negative pocket.",
+  "message": "Directors cluster by name and role, with one strongly negative sub-pocket for a specific film that was panned."
+ },
+ {
+  "id": 23,
+  "name": "Prefix words: un-, over-, dis-",
+  "theme": "Negative-leaning words built on un-, over- and dis-.",
+  "why_related": "Items are \"unsoiled\", \"untuned\", \"untraded\" and \"unremunerated\". The biggest pocket is un- words (-0.14), then \"retrace\" and \"retold\", \"exculpate\" and \"exasperating\", \"overtired\", \"overeaten\" and \"overrule\" (-0.37), and \"disinherit\", \"dislodge\" and \"dissuade\" (-0.42). The link is the prefix. Negative on average (-0.12, 45 percent negative).",
+  "message": "The model reads the prefix as a clue to negative feeling, so over- and dis- words carry the strongest negative sentiment on the map."
+ },
+ {
+  "id": 24,
+  "name": "Premises, moments and Bond",
+  "theme": "A mixed region of 'moments', premises, promises, Bond and Iran.",
+  "why_related": "Pockets are \"several moments\" and \"moments and ideas\", \"the intriguing premise\", \"Iranian drama\" and \"the Kurdish refugees\", \"Bond movie\" and \"The first Bond movie\", \"the promise\" and \"Promises\" (+0.16), and \"blandness\" and \"lameness\" (-0.16). Words are linked by sound and spelling (Promise and Promises, moments), more than idea, and the sentiment is mildly positive (+0.06).",
+  "message": "Shared words (moment, promise, Bond) hold groups together, with 'blandness' standing out as a small negative cluster."
+ },
+ {
+  "id": 25,
+  "name": "Cast, thrillers and war films",
+  "theme": "Film talk about casts, actors, thrillers, war movies and effects.",
+  "why_related": "Pockets include \"an engrossing thriller\" and \"a conventional thriller\", \"sentimental war movies\" and \"cinematic violence\", \"The cast\" and \"the capable cast\" (+0.19), \"other actors\" and \"the lead actors\", and \"the special effects\". Together they cover who and what is in a film. Slightly positive overall (+0.08), driven by cast praise.",
+  "message": "Film personnel and genre terms sit together as a coherent topic, and cast words carry the positivity."
+ },
+ {
+  "id": 26,
+  "name": "Humor, laughs and mixed-tone sentences",
+  "theme": "Sentences about humor, laughs, stories and art that mix praise and complaint.",
+  "why_related": "Pockets are \"the laughs are\" and \"few laughs\" (+0.17), \"depicting\" and \"as art is concerned\", \"youngsters enough stimulating\", \"Captures all the longing , anguish and ache\" and \"the tale to make it far more satisfying\". Examples like \"uproarious humor with an underlying seriousness\" and \"the humor dwindles\" show opposites together. A mixed region linked by long review sentences.",
+  "message": "Long review sentences about humor and emotion are grouped by length and style, so praise and criticism end up in one place."
+ },
+ {
+  "id": 27,
+  "name": "Comedy, romance and holidays",
+  "theme": "Types of comedy, plus holiday and Star Trek items.",
+  "why_related": "Pockets are \"comedy full of gentle humor\" and \"a lighthearted comedy\", \"a romantic comedy\" and \"delightful romantic comedy\" (+0.15), \"the holiday season\" and \"christmastime\", \"Star Trek\", and \"flatulence gags\" and \"the fart jokes\" (negative, -0.13). The word 'comedy' links most of the region. The fart-joke pocket is a clear low point.",
+  "message": "The model keeps comedy together and gives gentle or romantic comedy a positive lean, while crude jokes sit as a negative sub-group."
+ },
+ {
+  "id": 28,
+  "name": "Entertaining, funny and charming",
+  "theme": "The clearest positive region: amusing, funny, charming and fascinating words.",
+  "why_related": "Pockets are \"at least funny\" and \"is really funny\" (+0.22), \"charming and quirky\" and \"Charming and witty\", \"intriguing , provocative\" and \"daring and original\" (+0.30), \"is fascinating\", and \"youthful\" and \"young\". More than half the items are positive (54 percent), which is the highest share on the map (+0.16 average). The link is plain praise adjectives, with 'youthful' as a stray.",
+  "message": "The model has a distinct positive area of praise adjectives, and it is the cleanest example of sentiment shaping the layout."
+ },
+ {
+  "id": 29,
+  "name": "Comparison and difficulty words",
+  "theme": "Size and degree words: more, difficult, bad, big and low.",
+  "why_related": "Items are \"difficult\", \"the harder\", \"comparable\" and \"least\". Pockets are \"Far more\" and \"way more\" (+0.04), \"bad\" and \"plain bad\" (negative, -0.15), \"hard\" and \"a difficult\", \"serviceable\" and \"lowly\", and \"larger\" and \"enormous\". The link is words that compare or grade, a grammatical role, and sentiment is neutral apart from the 'bad' pocket.",
+  "message": "Comparison and degree words cluster by function, and only the word 'bad' pulls the average noticeably negative."
+ }
+]

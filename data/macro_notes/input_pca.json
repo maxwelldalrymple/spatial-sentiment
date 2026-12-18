@@ -1,0 +1,10837 @@
+[
+ {
+  "id": 0,
+  "n_words": 554,
+  "avg_sentiment": 0.06,
+  "share_negative": 0.2,
+  "share_positive": 0.37,
+  "typical_words": [
+   "plant",
+   "drug",
+   "quilt",
+   "fruit",
+   "gelding",
+   "tattoo",
+   "crystal",
+   "lunge",
+   "butterfly",
+   "water",
+   "pea",
+   "gel",
+   "adulterant",
+   "perfume",
+   "mystique",
+   "postnasal",
+   "bottlenose",
+   "worshipper",
+   "nazi",
+   "poisons",
+   "cocktail",
+   "chanceless",
+   "borealis",
+   "foam",
+   "silhouette"
+  ],
+  "distinctive_common_words": [
+   "geranium",
+   "botanical",
+   "flora",
+   "silkweed",
+   "rosemary",
+   "gloriole",
+   "tilapia",
+   "artichoke",
+   "chrysalis",
+   "sarcophagi",
+   "varicose",
+   "euphonium",
+   "oregano",
+   "vaseline",
+   "glorioles",
+   "cauliflower",
+   "semolina",
+   "malachite",
+   "poinsettia",
+   "mistletoe"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 46,
+    "avg": 0.088,
+    "words": [
+     "quilt",
+     "chanceless",
+     "wooden",
+     "water",
+     "ottoman",
+     "porno",
+     "musical",
+     "bread",
+     "episcopal",
+     "seclude"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 46,
+    "avg": 0.14,
+    "words": [
+     "bottlenose",
+     "ketone",
+     "vegetable",
+     "gel",
+     "pill",
+     "elderflower",
+     "moth",
+     "relaxer",
+     "palisade",
+     "butterfly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": 0.152,
+    "words": [
+     "tattoo",
+     "nazi",
+     "cocktail",
+     "casket",
+     "balaclava",
+     "cuaron",
+     "cuar\u00f3n",
+     "fruit",
+     "limb",
+     "vogue"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": -0.006,
+    "words": [
+     "drug",
+     "disparager",
+     "creeping",
+     "morph",
+     "soaking",
+     "efface",
+     "straining",
+     "deglaze",
+     "genitals",
+     "debauch"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 27,
+    "avg": 0.022,
+    "words": [
+     "quesadilla",
+     "mystique",
+     "colossus",
+     "cloven",
+     "postnasal",
+     "ocarina",
+     "peridot",
+     "bastille",
+     "agitato",
+     "quinine"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": 0.097,
+    "words": [
+     "orb",
+     "beads",
+     "muse",
+     "needle",
+     "silhouette",
+     "magneto",
+     "zeta",
+     "mutterer",
+     "olympia",
+     "astronaut"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.062,
+    "words": [
+     "spine",
+     "thorax",
+     "gelding",
+     "infector",
+     "magnesia",
+     "eccentrics",
+     "aviate",
+     "leavemealone",
+     "bipedal",
+     "moisten"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.131,
+    "words": [
+     "bath",
+     "clannish",
+     "veranda",
+     "dishwater",
+     "magnolia",
+     "clarissa",
+     "h\u00e9l\u00e8ne",
+     "swordswoman",
+     "lyre",
+     "crochet"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.003,
+    "words": [
+     "dismember",
+     "stifles",
+     "distil",
+     "disaccord",
+     "petal",
+     "stalwart",
+     "fisticuffs",
+     "celebrant",
+     "babyhood",
+     "asylum"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.061,
+    "words": [
+     "noontide",
+     "heraldry",
+     "purports",
+     "northerly",
+     "heavies",
+     "psalm",
+     "ilovechristmas",
+     "arable",
+     "threepence",
+     "weepings"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.171,
+    "words": [
+     "souffl\u00e9",
+     "souffle",
+     "italian",
+     "origami",
+     "scarpia",
+     "lacquerer",
+     "abalone",
+     "vestige",
+     "ciabatta",
+     "ferrera"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.108,
+    "words": [
+     "spryness",
+     "villainess",
+     "tragedian",
+     "glossless",
+     "demonic",
+     "nymphomaniac",
+     "patrimony",
+     "succotash",
+     "afflicter",
+     "coyness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.067,
+    "words": [
+     "lurches",
+     "cryptogam",
+     "pacifier",
+     "berretta",
+     "ebony",
+     "centurial",
+     "powder",
+     "auteuil",
+     "iguana",
+     "mammal"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.009,
+    "words": [
+     "twine",
+     "pajamas",
+     "medley",
+     "psycho",
+     "sepulcher",
+     "oxen",
+     "rabies",
+     "debonair",
+     "kool-aid",
+     "pubic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.121,
+    "words": [
+     "hayloft",
+     "glut",
+     "saltshaker",
+     "applesauce",
+     "chocolate",
+     "allspice",
+     "muesli",
+     "folkdance",
+     "besmirch",
+     "clotted"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.025,
+    "words": [
+     "largo",
+     "twilight",
+     "guinea",
+     "rookery",
+     "ignorami",
+     "blood",
+     "pantaloon",
+     "backstroke",
+     "firstborn",
+     "backscratcher"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.033,
+    "words": [
+     "truffaut",
+     "soul",
+     "titties",
+     "couth",
+     "culled",
+     "soapsuds",
+     "jumble",
+     "phish",
+     "hubris",
+     "thrall"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.066,
+    "words": [
+     "flavorsome",
+     "incisor",
+     "perfume",
+     "eatingdisorders",
+     "adulterant",
+     "roughage",
+     "molests",
+     "lousiness",
+     "creole",
+     "deathbed"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.096,
+    "words": [
+     "encroacher",
+     "adventuresome",
+     "enslaver",
+     "classicist",
+     "effigy",
+     "ageist",
+     "alienate",
+     "indict",
+     "zingers",
+     "phonemic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.012,
+    "words": [
+     "nemeses",
+     "acquaint",
+     "enchantress",
+     "paranoiacs",
+     "decapitator",
+     "biaxial",
+     "areole",
+     "opioid",
+     "tapemeasure",
+     "alliterate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.092,
+    "words": [
+     "lunge",
+     "namaste",
+     "noregrets",
+     "undercoat",
+     "gunmetal",
+     "dwellers",
+     "weimar",
+     "adulterer",
+     "pudding",
+     "boiled"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.016,
+    "words": [
+     "carnal",
+     "guacamole",
+     "chortle",
+     "pea",
+     "caries",
+     "noschool",
+     "snoot",
+     "caress",
+     "calamitous",
+     "brimstone"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.166,
+    "words": [
+     "egyptian",
+     "pharaoh",
+     "councilwoman",
+     "balloonist",
+     "clara",
+     "moonscape",
+     "plank",
+     "paraffin",
+     "gauls",
+     "bathwater"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.163,
+    "words": [
+     "plant",
+     "carpet",
+     "crystal",
+     "palette",
+     "dye",
+     "halogen",
+     "muralist",
+     "iodizer",
+     "embroiderer",
+     "antarctic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.167,
+    "words": [
+     "incense",
+     "orchids",
+     "cotton",
+     "aquatic",
+     "whitehead",
+     "aerobatic",
+     "microbe",
+     "scaffold",
+     "acetylene",
+     "truncheon"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.069,
+    "words": [
+     "brachiosaur",
+     "breadfruit",
+     "mastodon",
+     "scarlet",
+     "worshipper",
+     "agamemnon",
+     "moccasin",
+     "toenails",
+     "hairline",
+     "taffeta"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.1,
+    "words": [
+     "tobacco",
+     "cannabis",
+     "valium",
+     "muscle",
+     "tabletop",
+     "sauna",
+     "arsonist",
+     "exciton",
+     "furnisher",
+     "artesian"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.151,
+    "words": [
+     "pallor",
+     "tropical",
+     "midafternoon",
+     "borealis",
+     "flowers",
+     "syphon",
+     "raconteur",
+     "waterborne",
+     "tan",
+     "cymbal"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.064,
+    "words": [
+     "knitwear",
+     "headwear",
+     "redcoat",
+     "rotflol",
+     "slipcase",
+     "citrus",
+     "austrian",
+     "chromo",
+     "satyr",
+     "airway"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "n_words": 468,
+  "avg_sentiment": -0.14,
+  "share_negative": 0.56,
+  "share_positive": 0.25,
+  "typical_words": [
+   "senselessly",
+   "melodiously",
+   "artlessly",
+   "sightlessly",
+   "uncomforting",
+   "unsettled",
+   "passionlessly",
+   "unhopeful",
+   "juicily",
+   "mistakable",
+   "lecherously",
+   "repellently",
+   "lawlessly",
+   "spiritlessly",
+   "tactful",
+   "unquestionably",
+   "waspishly",
+   "unblessed",
+   "ignorable",
+   "unsowed",
+   "dustily",
+   "roomful",
+   "unmonitored",
+   "unwieldy",
+   "devilishly"
+  ],
+  "distinctive_common_words": [
+   "unkindly",
+   "unpalatably",
+   "unsoundly",
+   "pitifully",
+   "undesirably",
+   "obnoxiously",
+   "uncharitable",
+   "unsociably",
+   "unbelievably",
+   "unworriedly",
+   "unfriendly",
+   "disturbingly",
+   "uncharitably",
+   "unthankfully",
+   "unbearably",
+   "unreachably",
+   "negligibly",
+   "unpleasantly",
+   "dismayingly",
+   "unforgivably"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 52,
+    "avg": -0.0,
+    "words": [
+     "untended",
+     "untried",
+     "unshrinking",
+     "worshiped",
+     "bottleful",
+     "unmated",
+     "screenful",
+     "amortised",
+     "grenoble",
+     "unrecorded"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 46,
+    "avg": -0.057,
+    "words": [
+     "sentimentalizes",
+     "disturbing",
+     "percussive",
+     "excessive",
+     "dilatable",
+     "sentimentalize",
+     "frilliness",
+     "easeful",
+     "ruination",
+     "dulled"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 41,
+    "avg": -0.131,
+    "words": [
+     "stringently",
+     "speedily",
+     "harshly",
+     "quietly",
+     "bastardised",
+     "airily",
+     "undone",
+     "painfully",
+     "confusedly",
+     "inappropriate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 33,
+    "avg": -0.034,
+    "words": [
+     "roomful",
+     "lovingness",
+     "discomforting",
+     "uncomfortable",
+     "tiresome",
+     "fancied",
+     "thimble",
+     "gorgeousnesses",
+     "unfarmed",
+     "praiseworthy"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": -0.113,
+    "words": [
+     "nastily",
+     "portentously",
+     "vitally",
+     "chattily",
+     "gawkily",
+     "puportedly",
+     "watchful",
+     "lankily",
+     "forsakenly",
+     "wifty"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 28,
+    "avg": -0.216,
+    "words": [
+     "unleashes",
+     "unshielded",
+     "unwieldy",
+     "sentimentalized",
+     "infuriated",
+     "sentimentalised",
+     "effable",
+     "unadorned",
+     "ruinating",
+     "unloving"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": -0.202,
+    "words": [
+     "melodiously",
+     "exorbitantly",
+     "penetrably",
+     "bombastically",
+     "fineness",
+     "unimaginably",
+     "unanalyzed",
+     "immaterially",
+     "exasperatedly",
+     "unmonitored"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": -0.176,
+    "words": [
+     "distrustfully",
+     "unconfident",
+     "stubbornness",
+     "untrustworthy",
+     "rebelliousness",
+     "treacherousness",
+     "prudent",
+     "unprofessional",
+     "choppiness",
+     "apprehensive"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": -0.312,
+    "words": [
+     "unsettled",
+     "unwinnable",
+     "unsowed",
+     "unblessed",
+     "unchastely",
+     "unnamable",
+     "uncivilly",
+     "spiritlessly",
+     "ignorable",
+     "uproarious"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": -0.3,
+    "words": [
+     "uproariously",
+     "waspishly",
+     "zealously",
+     "astoundingly",
+     "sightlessly",
+     "ludicrously",
+     "artlessly",
+     "bewilderedly",
+     "passionlessly",
+     "infuriatingly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.282,
+    "words": [
+     "devilishly",
+     "dustily",
+     "glamorously",
+     "mistakable",
+     "bitchiness",
+     "wondrously",
+     "portably",
+     "movably",
+     "rampantly",
+     "picturesquely"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.088,
+    "words": [
+     "discomforted",
+     "nauseate",
+     "humoured",
+     "goodhearted",
+     "mystified",
+     "guiltiest",
+     "rudeness",
+     "greathearted",
+     "gaudily",
+     "harmless"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.108,
+    "words": [
+     "senselessly",
+     "perilously",
+     "lawlessly",
+     "juicily",
+     "oafishly",
+     "intelligently",
+     "astutely",
+     "grudgingly",
+     "obliviously",
+     "uncomforting"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.173,
+    "words": [
+     "prodigiously",
+     "unvanquished",
+     "unassisted",
+     "disarmingly",
+     "unproven",
+     "divestible",
+     "disquietingly",
+     "joyously",
+     "unsurprised",
+     "unlived"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.25,
+    "words": [
+     "cliche",
+     "clich\u00e9",
+     "overtired",
+     "perilous",
+     "doily",
+     "achy",
+     "masterful",
+     "palatable",
+     "dully",
+     "breakable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.145,
+    "words": [
+     "talkatively",
+     "troublously",
+     "precociously",
+     "mordantly",
+     "disinterestedly",
+     "lifelessly",
+     "incredulous",
+     "undisputedly",
+     "selflessly",
+     "forbiddingly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.068,
+    "words": [
+     "praiseful",
+     "respectworthy",
+     "trustless",
+     "thankfulness",
+     "blissful",
+     "unleash",
+     "shambles",
+     "discourtesy",
+     "unmarred",
+     "breathtakingly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.183,
+    "words": [
+     "annoyed",
+     "snarling",
+     "heed",
+     "chucklesome",
+     "hysterical",
+     "flustered",
+     "dislike",
+     "insulting",
+     "merciful",
+     "blameless"
+    ]
+   },
+   {
+    "kind": "feeling",
+    "size": 12,
+    "avg": -0.448,
+    "words": [
+     "unquestionably",
+     "intolerably",
+     "untouchably",
+     "repellently",
+     "intoxicatingly",
+     "unhopeful",
+     "unmemorable",
+     "chauvinistically",
+     "heedfulness",
+     "abhorrently"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "n_words": 718,
+  "avg_sentiment": -0.09,
+  "share_negative": 0.47,
+  "share_positive": 0.26,
+  "typical_words": [
+   "untreated",
+   "loud",
+   "trounce",
+   "subdued",
+   "hempseed",
+   "sorrowing",
+   "unsorted",
+   "puzzlement",
+   "fustrated",
+   "unwanted",
+   "unmannered",
+   "afterword",
+   "deformed",
+   "inconsecutive",
+   "dislodge",
+   "angry",
+   "sextuple",
+   "smooth",
+   "dilated",
+   "intense",
+   "storied",
+   "appearance",
+   "underdone",
+   "fidgeted",
+   "alarming"
+  ],
+  "distinctive_common_words": [
+   "unruffled",
+   "unworriedly",
+   "comfortless",
+   "unwelcomed",
+   "symptomless",
+   "chagrined",
+   "slouchy",
+   "unhindered",
+   "unhardened",
+   "disgustful",
+   "bareheaded",
+   "unhygienic",
+   "unashamed",
+   "unmelodious",
+   "freakiness",
+   "unsliced",
+   "unhappiest",
+   "fainthearted",
+   "desolately",
+   "unhampered"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 62,
+    "avg": -0.084,
+    "words": [
+     "subdued",
+     "miscellaneously",
+     "inconsecutive",
+     "cultured",
+     "unelected",
+     "personalities",
+     "ungrounded",
+     "fruition",
+     "altruist",
+     "extricated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 40,
+    "avg": -0.089,
+    "words": [
+     "unfetter",
+     "hempseed",
+     "underdone",
+     "unsent",
+     "unasked",
+     "deformed",
+     "impish",
+     "festive",
+     "resemble",
+     "unheeding"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 38,
+    "avg": 0.05,
+    "words": [
+     "styled",
+     "afire",
+     "shaped",
+     "stippled",
+     "outlaid",
+     "strangle",
+     "endear",
+     "upskirt",
+     "edged",
+     "redoubt"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 38,
+    "avg": -0.199,
+    "words": [
+     "stooping",
+     "thudding",
+     "trounce",
+     "staggers",
+     "drooping",
+     "hankering",
+     "silent",
+     "wheedling",
+     "sheepherding",
+     "tearing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": -0.12,
+    "words": [
+     "immortal",
+     "fadeless",
+     "overripe",
+     "inflame",
+     "injury",
+     "untie",
+     "sisterhood",
+     "triumphal",
+     "bedevilling",
+     "orphaned"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": -0.053,
+    "words": [
+     "slop",
+     "vocal",
+     "slogging",
+     "sledding",
+     "intone",
+     "pileup",
+     "themed",
+     "housewarming",
+     "spooks",
+     "fingerscrossed"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": -0.071,
+    "words": [
+     "prowess",
+     "demise",
+     "lashing",
+     "tightly",
+     "sympathy",
+     "gauging",
+     "supplant",
+     "outstretched",
+     "hurraying",
+     "replier"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": -0.122,
+    "words": [
+     "filmy",
+     "bafflement",
+     "undergarment",
+     "placeless",
+     "gasless",
+     "floodless",
+     "baboonery",
+     "flamboyancy",
+     "tranquillest",
+     "bookless"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": -0.179,
+    "words": [
+     "untreated",
+     "unsorted",
+     "unstirred",
+     "unfelt",
+     "unclothed",
+     "warmness",
+     "houseful",
+     "borderless",
+     "adultlike",
+     "passional"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": -0.052,
+    "words": [
+     "intense",
+     "muddled",
+     "blushing",
+     "deafening",
+     "prettied",
+     "quaint",
+     "babbling",
+     "fearing",
+     "derided",
+     "deceiver"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": -0.12,
+    "words": [
+     "hectic",
+     "scheming",
+     "relaxes",
+     "upbeat",
+     "overplant",
+     "regality",
+     "untied",
+     "fated",
+     "slights",
+     "astound"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": -0.155,
+    "words": [
+     "boldfaced",
+     "dangered",
+     "brightens",
+     "eased",
+     "enthusiasm",
+     "jolted",
+     "wiselier",
+     "flattened",
+     "unwanted",
+     "outdone"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": -0.138,
+    "words": [
+     "pissing",
+     "burnished",
+     "attired",
+     "bloused",
+     "thicken",
+     "outwrestle",
+     "bearbaiting",
+     "grieving",
+     "lethal",
+     "cursing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": -0.072,
+    "words": [
+     "storied",
+     "surfacey",
+     "gloomed",
+     "doomful",
+     "rotatable",
+     "lapful",
+     "sugarcoated",
+     "diseased",
+     "artsy",
+     "waviness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 21,
+    "avg": 0.141,
+    "words": [
+     "sextuple",
+     "lyrical",
+     "pageantry",
+     "writhing",
+     "romantics",
+     "yammering",
+     "breastfeed",
+     "expectorate",
+     "unfreeze",
+     "emoticon"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 21,
+    "avg": -0.214,
+    "words": [
+     "unprotected",
+     "unmissed",
+     "alarming",
+     "illicit",
+     "decried",
+     "lurk",
+     "unsecured",
+     "unusually",
+     "terrorize",
+     "impend"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 21,
+    "avg": -0.004,
+    "words": [
+     "afterword",
+     "rubberize",
+     "death",
+     "anti",
+     "briquette",
+     "drifted",
+     "blooming",
+     "astray",
+     "glum",
+     "redial"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.025,
+    "words": [
+     "sexting",
+     "puzzlement",
+     "implanted",
+     "littered",
+     "stowaway",
+     "repairable",
+     "innocence",
+     "submissive",
+     "abduct",
+     "mishandle"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.111,
+    "words": [
+     "loosening",
+     "crazes",
+     "distain",
+     "heft",
+     "gracing",
+     "pulverize",
+     "dabbling",
+     "shakedowns",
+     "detour",
+     "unfamiliar"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.21,
+    "words": [
+     "armless",
+     "landless",
+     "headless",
+     "atheist",
+     "weightless",
+     "toxic",
+     "sacred",
+     "divinest",
+     "arseholes",
+     "widowhood"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.091,
+    "words": [
+     "angry",
+     "bold",
+     "abrupt",
+     "fume",
+     "humble",
+     "jitters",
+     "sober",
+     "embody",
+     "misdate",
+     "wailing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.017,
+    "words": [
+     "loud",
+     "bleat",
+     "wildling",
+     "bwahahah",
+     "lovethis",
+     "similar",
+     "finest",
+     "stagey",
+     "wept",
+     "bamboozles"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.115,
+    "words": [
+     "withstood",
+     "perchance",
+     "stranglehold",
+     "noises",
+     "wastage",
+     "instep",
+     "handstand",
+     "undertow",
+     "glued",
+     "erupt"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.026,
+    "words": [
+     "smooth",
+     "aggravated",
+     "dilated",
+     "relaxin",
+     "landward",
+     "unabridged",
+     "dimly",
+     "dangerously",
+     "ecstatics",
+     "sulking"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.105,
+    "words": [
+     "harmed",
+     "cleverest",
+     "variously",
+     "overgrown",
+     "frighting",
+     "cardinally",
+     "bittering",
+     "fuss",
+     "heedful",
+     "delight"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.11,
+    "words": [
+     "straitlaced",
+     "veined",
+     "piecemeal",
+     "edginess",
+     "lackluster",
+     "soundless",
+     "hydrated",
+     "guileless",
+     "sneeze",
+     "lonesomes"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.174,
+    "words": [
+     "fustrated",
+     "fidgeted",
+     "sorrowing",
+     "gracefullest",
+     "dislodge",
+     "wieldy",
+     "defenseless",
+     "goalless",
+     "comfort",
+     "tuneful"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.16,
+    "words": [
+     "amoral",
+     "amorist",
+     "stifle",
+     "treachery",
+     "dethrone",
+     "variegated",
+     "nonplus",
+     "solitary",
+     "egomaniac",
+     "anglophile"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.141,
+    "words": [
+     "unmannered",
+     "warmongering",
+     "uncool",
+     "relishing",
+     "dangering",
+     "perishable",
+     "rededicate",
+     "patriotic",
+     "sodomize",
+     "disturb"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "n_words": 565,
+  "avg_sentiment": 0.03,
+  "share_negative": 0.27,
+  "share_positive": 0.35,
+  "typical_words": [
+   "preceded",
+   "art",
+   "keyword",
+   "replicant",
+   "orgasm",
+   "perusal",
+   "peruse",
+   "description",
+   "term",
+   "likeness",
+   "broad",
+   "riddles",
+   "outpouring",
+   "rebirth",
+   "apocalyptic",
+   "convene",
+   "clear",
+   "immersed",
+   "language",
+   "combust",
+   "reversion",
+   "fashion",
+   "embroiled",
+   "flexion",
+   "operative"
+  ],
+  "distinctive_common_words": [
+   "vitalization",
+   "consignation",
+   "inoculation",
+   "canonization",
+   "consecration",
+   "idealogy",
+   "revilement",
+   "cosmographer",
+   "demographer",
+   "necrology",
+   "ethology",
+   "circulate",
+   "prejudicing",
+   "repopulation",
+   "thesis",
+   "ordainment",
+   "contemporize",
+   "exhumation",
+   "sociology",
+   "rejuvenation"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 56,
+    "avg": -0.031,
+    "words": [
+     "chaotic",
+     "spirits",
+     "incarnation",
+     "diffused",
+     "postmistress",
+     "versace",
+     "fumet",
+     "permeate",
+     "gossipries",
+     "mimics"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 47,
+    "avg": 0.024,
+    "words": [
+     "perusal",
+     "perforation",
+     "educationist",
+     "commercialist",
+     "censure",
+     "anointing",
+     "conservationist",
+     "feminization",
+     "adulteration",
+     "gassiness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": -0.035,
+    "words": [
+     "enraging",
+     "peruse",
+     "violence",
+     "entrench",
+     "obit",
+     "disembark",
+     "syncopated",
+     "comradeship",
+     "respite",
+     "heroized"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": 0.064,
+    "words": [
+     "replicant",
+     "successional",
+     "artifice",
+     "proprietress",
+     "perpetuator",
+     "examinee",
+     "incarcerator",
+     "nobility",
+     "ambassadorial",
+     "promisors"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": 0.08,
+    "words": [
+     "immersed",
+     "conjugate",
+     "jubilancy",
+     "fossilize",
+     "idealizer",
+     "epitaph",
+     "regurgitate",
+     "idealogues",
+     "homogenizer",
+     "immersing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": 0.054,
+    "words": [
+     "gaze",
+     "squeezing",
+     "combust",
+     "styles",
+     "mortify",
+     "thrusts",
+     "attracter",
+     "pageants",
+     "marching",
+     "presoak"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": 0.143,
+    "words": [
+     "language",
+     "art",
+     "fancywork",
+     "typeset",
+     "copyist",
+     "countersignal",
+     "eastward",
+     "climate",
+     "commodity",
+     "semipro"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": 0.002,
+    "words": [
+     "rebirth",
+     "molded",
+     "daydreams",
+     "prerecord",
+     "aids",
+     "amorists",
+     "reversion",
+     "neglecters",
+     "devilments",
+     "stress"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.008,
+    "words": [
+     "feudalist",
+     "spells",
+     "archness",
+     "dissect",
+     "noun",
+     "witchcraft",
+     "catholicism",
+     "nuclear",
+     "homologue",
+     "portraiture"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.023,
+    "words": [
+     "colonizer",
+     "individualizer",
+     "stratify",
+     "exteriorize",
+     "fascism",
+     "dogmatize",
+     "rigid",
+     "winterization",
+     "centric",
+     "tabulated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.007,
+    "words": [
+     "defect",
+     "intently",
+     "midmorning",
+     "boredoms",
+     "newbeginnings",
+     "admiring",
+     "bequeath",
+     "anomaly",
+     "inflect",
+     "repudiator"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.021,
+    "words": [
+     "exterritorial",
+     "appropriator",
+     "ensuite",
+     "tenement",
+     "stringent",
+     "surgery",
+     "deformation",
+     "dictionary",
+     "elastically",
+     "legalist"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.144,
+    "words": [
+     "academic",
+     "midcentury",
+     "stratagem",
+     "posterior",
+     "subgenre",
+     "energises",
+     "abrogate",
+     "genomic",
+     "paintings",
+     "capitalist"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.158,
+    "words": [
+     "writers",
+     "broad",
+     "description",
+     "novels",
+     "dialogue",
+     "ethos",
+     "folly",
+     "sovereign",
+     "denomination",
+     "plaintiff"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.12,
+    "words": [
+     "burdens",
+     "assassination",
+     "critical",
+     "perpetrators",
+     "injustice",
+     "deemed",
+     "affects",
+     "unobservant",
+     "und",
+     "grounded"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.029,
+    "words": [
+     "flexion",
+     "term",
+     "decal",
+     "ligation",
+     "rememorize",
+     "resole",
+     "positional",
+     "superimpose",
+     "abbreviate",
+     "genocide"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.016,
+    "words": [
+     "explosions",
+     "convene",
+     "relator",
+     "modus",
+     "emergencies",
+     "exalts",
+     "entrap",
+     "desecrater",
+     "midair",
+     "seams"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.05,
+    "words": [
+     "riddles",
+     "implodes",
+     "miseries",
+     "ghosts",
+     "fashion",
+     "travails",
+     "implorer",
+     "watchword",
+     "desperado",
+     "fogging"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.188,
+    "words": [
+     "social",
+     "humanity",
+     "obligor",
+     "accustom",
+     "boredom",
+     "abate",
+     "arise",
+     "popularizes",
+     "operative",
+     "variations"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.096,
+    "words": [
+     "unclad",
+     "intuit",
+     "preceded",
+     "semifinalist",
+     "gifted",
+     "exile",
+     "magnify",
+     "daft",
+     "naqoyqatsi",
+     "unbutton"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.036,
+    "words": [
+     "outpouring",
+     "vaporize",
+     "theatrical",
+     "choreographed",
+     "facsimile",
+     "laypeople",
+     "centrifuge",
+     "firmament",
+     "partisan",
+     "navigable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.067,
+    "words": [
+     "apocalyptic",
+     "chaos",
+     "orgasm",
+     "demagogue",
+     "interwove",
+     "likeness",
+     "extravaganza",
+     "singlehood",
+     "adolescent",
+     "cramped"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.007,
+    "words": [
+     "mixture",
+     "subscale",
+     "codeword",
+     "injection",
+     "friction",
+     "percolation",
+     "midwifery",
+     "sanitation",
+     "romanesque",
+     "biometrician"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.039,
+    "words": [
+     "lifestyle",
+     "versatile",
+     "intrigue",
+     "keyword",
+     "anticipation",
+     "affect",
+     "retype",
+     "moderate",
+     "excrete",
+     "impersonate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.035,
+    "words": [
+     "distortion",
+     "beamless",
+     "lifework",
+     "recluse",
+     "reverie",
+     "curved",
+     "stanza",
+     "vicarage",
+     "cardio",
+     "perforate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.017,
+    "words": [
+     "conspire",
+     "refasten",
+     "submerged",
+     "contraire",
+     "hyper",
+     "reclose",
+     "seam",
+     "creator",
+     "shiftless",
+     "lowercased"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "n_words": 504,
+  "avg_sentiment": -0.03,
+  "share_negative": 0.38,
+  "share_positive": 0.35,
+  "typical_words": [
+   "incessant",
+   "unoffending",
+   "concessive",
+   "distend",
+   "eroticized",
+   "distended",
+   "ingenious",
+   "impassion",
+   "condescend",
+   "impoundment",
+   "uncompelling",
+   "invigorated",
+   "abjectly",
+   "resplendent",
+   "endlessness",
+   "disinterest",
+   "depletive",
+   "disinherit",
+   "unuttered",
+   "unscarred",
+   "unsubordinated",
+   "envisage",
+   "thematically",
+   "perversity",
+   "sexploitation"
+  ],
+  "distinctive_common_words": [
+   "inadvertency",
+   "disobedience",
+   "effectuality",
+   "inherently",
+   "virtuousness",
+   "desirability",
+   "inaccessibly",
+   "effusiveness",
+   "uneasinesses",
+   "inadvertence",
+   "tenuousness",
+   "inadmissibly",
+   "undeviating",
+   "coexistence",
+   "adorability",
+   "irreversibly",
+   "inexactness",
+   "uneasiness",
+   "debilitative",
+   "invisibly"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 52,
+    "avg": -0.166,
+    "words": [
+     "concessive",
+     "depletive",
+     "uncompelling",
+     "unimpaired",
+     "unsubordinated",
+     "unrepaired",
+     "motiveless",
+     "abjectly",
+     "promiscuous",
+     "unexcited"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 42,
+    "avg": -0.028,
+    "words": [
+     "thematically",
+     "endlessness",
+     "perversity",
+     "combinable",
+     "rigidly",
+     "ingenious",
+     "supremeness",
+     "distorting",
+     "repetitiveness",
+     "absence"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 37,
+    "avg": -0.066,
+    "words": [
+     "envisage",
+     "crowdedness",
+     "undermanned",
+     "espoused",
+     "confidant",
+     "dictatorial",
+     "utterance",
+     "potency",
+     "metaphor",
+     "multifamily"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 34,
+    "avg": 0.043,
+    "words": [
+     "emanate",
+     "masturbate",
+     "appetizing",
+     "amicable",
+     "alcoholism",
+     "stanzas",
+     "decipherer",
+     "depress",
+     "indemnifier",
+     "untwined"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 33,
+    "avg": -0.055,
+    "words": [
+     "unoffending",
+     "unverified",
+     "impassion",
+     "invigorated",
+     "declarable",
+     "clandestinely",
+     "boldnesses",
+     "concealable",
+     "convictional",
+     "extricable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": 0.048,
+    "words": [
+     "unuttered",
+     "distinctive",
+     "parietal",
+     "agonising",
+     "bedevilment",
+     "seamless",
+     "instill",
+     "condemned",
+     "pricy",
+     "untapped"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": 0.139,
+    "words": [
+     "habitation",
+     "invigorates",
+     "abundance",
+     "feudalize",
+     "outwards",
+     "similarity",
+     "figment",
+     "immemorial",
+     "evolution",
+     "disheartening"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": -0.051,
+    "words": [
+     "distend",
+     "distended",
+     "disinherit",
+     "portrayals",
+     "autobiographical",
+     "infringer",
+     "discoverable",
+     "widespread",
+     "nonparent",
+     "decipher"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 28,
+    "avg": 0.12,
+    "words": [
+     "oneself",
+     "interventional",
+     "proximate",
+     "intelligence",
+     "substitutable",
+     "disjointed",
+     "motive",
+     "levelness",
+     "intimately",
+     "socially"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": -0.036,
+    "words": [
+     "incessant",
+     "firmness",
+     "steadfastness",
+     "egoist",
+     "loyalisms",
+     "steadiness",
+     "annoyances",
+     "frictionless",
+     "magnanimous",
+     "impoundment"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": -0.113,
+    "words": [
+     "desecrate",
+     "recumbence",
+     "agonizing",
+     "bereft",
+     "criticizer",
+     "furtively",
+     "extractible",
+     "obedience",
+     "regularity",
+     "rejuvenate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.045,
+    "words": [
+     "feudalizes",
+     "feudalized",
+     "feudality",
+     "supplication",
+     "invigorate",
+     "idealise",
+     "intemperate",
+     "decaying",
+     "verbatim",
+     "improvisation"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.049,
+    "words": [
+     "insurgence",
+     "popularizers",
+     "worshipping",
+     "prejudice",
+     "despondence",
+     "disheartenment",
+     "vastness",
+     "saturated",
+     "equidistant",
+     "spontaneity"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.009,
+    "words": [
+     "condescend",
+     "lifelong",
+     "prose",
+     "abashment",
+     "influent",
+     "consumerist",
+     "perdition",
+     "extractive",
+     "define",
+     "allegorize"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.164,
+    "words": [
+     "eroticized",
+     "displeasure",
+     "forgetfulness",
+     "respectabilities",
+     "antigambling",
+     "avenging",
+     "scantiness",
+     "humoring",
+     "distort",
+     "terrorising"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.065,
+    "words": [
+     "stimulated",
+     "bestialize",
+     "stressing",
+     "striving",
+     "superimposed",
+     "contorting",
+     "deprivers",
+     "verb",
+     "subfreezing",
+     "extremes"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.002,
+    "words": [
+     "plasticize",
+     "birthing",
+     "loitering",
+     "demystify",
+     "misallocation",
+     "flexible",
+     "hospitalize",
+     "fiction",
+     "ejaculate",
+     "refined"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.037,
+    "words": [
+     "possesses",
+     "acceptant",
+     "inhabitation",
+     "cadency",
+     "contagion",
+     "polygamous",
+     "excrement",
+     "lattermost",
+     "nonrandom",
+     "interfaith"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.008,
+    "words": [
+     "angulated",
+     "disinterest",
+     "loopiness",
+     "combustible",
+     "irrational",
+     "refractable",
+     "innumerable",
+     "unpolished",
+     "tranquilize",
+     "exclamation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "n_words": 465,
+  "avg_sentiment": 0.03,
+  "share_negative": 0.32,
+  "share_positive": 0.41,
+  "typical_words": [
+   "gradation",
+   "rectitude",
+   "preemption",
+   "determined",
+   "consolatory",
+   "reinvigoration",
+   "powerment",
+   "repletion",
+   "delimitation",
+   "resentences",
+   "besiegement",
+   "sentence",
+   "accusatory",
+   "contemporize",
+   "reinvade",
+   "solidity",
+   "idealized",
+   "requisition",
+   "repressing",
+   "misdirection",
+   "adaption",
+   "pervading",
+   "alteration",
+   "mechanically",
+   "elation"
+  ],
+  "distinctive_common_words": [
+   "revocability",
+   "removability",
+   "reevaluation",
+   "renewability",
+   "resentencing",
+   "refutability",
+   "repopulation",
+   "redefinition",
+   "mitigation",
+   "reacceptance",
+   "reputability",
+   "finalization",
+   "intervening",
+   "refinement",
+   "reparability",
+   "consignation",
+   "mitigating",
+   "equalization",
+   "promulgation",
+   "resentences"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": -0.071,
+    "words": [
+     "unmerge",
+     "conflated",
+     "restrained",
+     "dismantle",
+     "uncoil",
+     "unburden",
+     "jumbled",
+     "confrontations",
+     "collapsible",
+     "situate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": 0.094,
+    "words": [
+     "powerment",
+     "rectitude",
+     "retributive",
+     "accusative",
+     "humanize",
+     "mechanically",
+     "deactivator",
+     "copulation",
+     "interject",
+     "arbitrational"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": 0.07,
+    "words": [
+     "analogous",
+     "distinguishing",
+     "simulative",
+     "dispensation",
+     "maceration",
+     "notion",
+     "relatedness",
+     "coexist",
+     "popularization",
+     "symbolically"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 28,
+    "avg": -0.076,
+    "words": [
+     "impart",
+     "reinforced",
+     "intensive",
+     "orchestrated",
+     "outmaneuvered",
+     "repetitive",
+     "encrust",
+     "sabotage",
+     "emasculated",
+     "excelled"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": 0.12,
+    "words": [
+     "delimitation",
+     "contributive",
+     "reduplication",
+     "propositional",
+     "conjunction",
+     "redecoration",
+     "idealising",
+     "codification",
+     "attainment",
+     "conveying"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": 0.004,
+    "words": [
+     "reinvade",
+     "obligate",
+     "repute",
+     "resent",
+     "validated",
+     "invalidate",
+     "behave",
+     "repossession",
+     "remortgage",
+     "generosity"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": -0.074,
+    "words": [
+     "determined",
+     "escalate",
+     "decisive",
+     "dominance",
+     "reddening",
+     "successionally",
+     "altercation",
+     "deception",
+     "immortalize",
+     "preserved"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": -0.014,
+    "words": [
+     "gradation",
+     "besiegement",
+     "explication",
+     "conveniences",
+     "disruption",
+     "appeasing",
+     "convenience",
+     "wherein",
+     "imposes",
+     "reversal"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.068,
+    "words": [
+     "pervading",
+     "reinterpret",
+     "divestment",
+     "avoiding",
+     "reconciliation",
+     "continually",
+     "resents",
+     "reacting",
+     "exacting",
+     "truths"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 21,
+    "avg": 0.033,
+    "words": [
+     "imitation",
+     "imitations",
+     "repletion",
+     "alteration",
+     "midevening",
+     "preliterate",
+     "preserves",
+     "inviolate",
+     "propaganda",
+     "authorizer"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.133,
+    "words": [
+     "usefulness",
+     "logicality",
+     "involvedness",
+     "requisition",
+     "elicits",
+     "accusatory",
+     "relationally",
+     "preemption",
+     "democratization",
+     "beneficialness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.059,
+    "words": [
+     "receding",
+     "discussion",
+     "resubmission",
+     "extent",
+     "overrides",
+     "retaliation",
+     "halving",
+     "reattach",
+     "experiences",
+     "appropriated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.149,
+    "words": [
+     "revised",
+     "concluded",
+     "evidence",
+     "prevail",
+     "infirm",
+     "momentarily",
+     "ravaging",
+     "consensus",
+     "comparing",
+     "prevented"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.121,
+    "words": [
+     "prevailing",
+     "ingratiate",
+     "attain",
+     "easiness",
+     "conditioning",
+     "disputes",
+     "correlate",
+     "vexing",
+     "article",
+     "importance"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.034,
+    "words": [
+     "consolatory",
+     "contemporize",
+     "suppositional",
+     "adjudication",
+     "reinvigoration",
+     "formally",
+     "activenesses",
+     "interdiction",
+     "cognitive",
+     "abolish"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.171,
+    "words": [
+     "solicitous",
+     "entrepreneurial",
+     "absorbing",
+     "sustains",
+     "counseling",
+     "apprise",
+     "accredited",
+     "subsidiarity",
+     "cohabitation",
+     "imbalance"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.013,
+    "words": [
+     "sentence",
+     "grammatical",
+     "elation",
+     "resistible",
+     "misconduct",
+     "victimization",
+     "halting",
+     "conditionally",
+     "reciprocity",
+     "morals"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.085,
+    "words": [
+     "disciplinary",
+     "merit",
+     "treasuring",
+     "litigation",
+     "restoration",
+     "postwar",
+     "modernize",
+     "intercede",
+     "ideals",
+     "assignable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.054,
+    "words": [
+     "resentences",
+     "continuance",
+     "fixedness",
+     "consistency",
+     "perpetuity",
+     "disembarkation",
+     "enables",
+     "deactivation",
+     "reproducibility",
+     "forcing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.09,
+    "words": [
+     "repressing",
+     "evincing",
+     "relevancy",
+     "revolutionize",
+     "repartition",
+     "preliminary",
+     "irrigate",
+     "publicize",
+     "validates",
+     "repetition"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.086,
+    "words": [
+     "avoidance",
+     "avoidances",
+     "idealized",
+     "accordance",
+     "debasement",
+     "interdependent",
+     "continual",
+     "internationality",
+     "efficacy",
+     "arbitrary"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.185,
+    "words": [
+     "adaption",
+     "urbanize",
+     "motivation",
+     "scarcity",
+     "enfranchise",
+     "smarting",
+     "valuableness",
+     "deferral",
+     "progressed",
+     "inert"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.074,
+    "words": [
+     "solidity",
+     "opposition",
+     "concocted",
+     "selective",
+     "dismal",
+     "questioning",
+     "counterplea",
+     "outcropping",
+     "popularising",
+     "abscond"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.081,
+    "words": [
+     "distraction",
+     "distractions",
+     "territorialize",
+     "expansive",
+     "impaction",
+     "preparedness",
+     "causative",
+     "repressively",
+     "discrimination",
+     "equilibrate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "n_words": 399,
+  "avg_sentiment": -0.02,
+  "share_negative": 0.39,
+  "share_positive": 0.36,
+  "typical_words": [
+   "munition",
+   "conjectural",
+   "propitious",
+   "incitement",
+   "vindictively",
+   "consonance",
+   "deviancy",
+   "instillation",
+   "nonelection",
+   "incarnate",
+   "emanation",
+   "composedly",
+   "protrusive",
+   "dispensational",
+   "agitative",
+   "reprisal",
+   "desolation",
+   "demonstrative",
+   "explanative",
+   "olfaction",
+   "indention",
+   "disunion",
+   "casement",
+   "nonunion",
+   "denominative"
+  ],
+  "distinctive_common_words": [
+   "inadvertency",
+   "effectuality",
+   "irreversibly",
+   "adorability",
+   "inexactness",
+   "inaccessibly",
+   "effusiveness",
+   "reputability",
+   "tenuousness",
+   "inadvertence",
+   "reductionism",
+   "definability",
+   "coerciveness",
+   "debilitative",
+   "disobedience",
+   "inadmissibly",
+   "opposability",
+   "irresistibly",
+   "unevaluated",
+   "irrelative"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 52,
+    "avg": -0.016,
+    "words": [
+     "agitative",
+     "amoralism",
+     "psychosocial",
+     "omnipresent",
+     "feministic",
+     "amoralisms",
+     "theatricality",
+     "exonerative",
+     "inwardly",
+     "artistically"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 46,
+    "avg": 0.016,
+    "words": [
+     "detriment",
+     "nonuse",
+     "exculpate",
+     "reorient",
+     "casement",
+     "imprison",
+     "inanity",
+     "obliterate",
+     "elegant",
+     "fortuity"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 44,
+    "avg": 0.042,
+    "words": [
+     "composedly",
+     "demonstrative",
+     "atonality",
+     "expressionistic",
+     "expositive",
+     "incommunicative",
+     "erudition",
+     "instillation",
+     "tantalizing",
+     "attenuated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 34,
+    "avg": -0.087,
+    "words": [
+     "munition",
+     "ensconce",
+     "retrogressively",
+     "emanation",
+     "necessity",
+     "denotable",
+     "scarceness",
+     "reoccurrence",
+     "transgression",
+     "dependability"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": 0.041,
+    "words": [
+     "explicate",
+     "exultance",
+     "improvise",
+     "permanent",
+     "manifested",
+     "continuant",
+     "coherent",
+     "infraction",
+     "idealizes",
+     "overcomes"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": 0.07,
+    "words": [
+     "eventuality",
+     "electively",
+     "redemptive",
+     "debated",
+     "evocable",
+     "coerce",
+     "remunerable",
+     "inductively",
+     "sustained",
+     "authoritatively"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.012,
+    "words": [
+     "consonance",
+     "nonunion",
+     "impenetrate",
+     "imitative",
+     "solemnifying",
+     "dissemblance",
+     "declinable",
+     "celebrative",
+     "depictive",
+     "shiftlessness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.095,
+    "words": [
+     "deviancy",
+     "individuality",
+     "extensible",
+     "progressiveness",
+     "reductive",
+     "retaliative",
+     "intellectualizes",
+     "obliteration",
+     "formability",
+     "depravation"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.143,
+    "words": [
+     "subtenant",
+     "vindictively",
+     "incarnate",
+     "disunion",
+     "commodified",
+     "equilaterally",
+     "sacrificial",
+     "agitating",
+     "sidedness",
+     "telegraphically"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.09,
+    "words": [
+     "reprehension",
+     "reprisal",
+     "indention",
+     "nonelection",
+     "encircling",
+     "reoccupation",
+     "reminiscence",
+     "transformable",
+     "interruptive",
+     "liquefiable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.009,
+    "words": [
+     "olfaction",
+     "dissolute",
+     "enticing",
+     "excision",
+     "primacy",
+     "computably",
+     "dissectible",
+     "educative",
+     "imperceptive",
+     "pacification"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.02,
+    "words": [
+     "ascertain",
+     "propensity",
+     "rhetoric",
+     "veracity",
+     "attribution",
+     "perversities",
+     "unrecognizing",
+     "devitalize",
+     "realness",
+     "nonresponse"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.164,
+    "words": [
+     "incitement",
+     "noncontact",
+     "suppressive",
+     "divulgence",
+     "neglect",
+     "disarticulation",
+     "decantation",
+     "abolishable",
+     "briefness",
+     "reemphasize"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.046,
+    "words": [
+     "desolation",
+     "discorporate",
+     "vibratory",
+     "implosion",
+     "decalcify",
+     "collegiality",
+     "freenesses",
+     "depravity",
+     "massiveness",
+     "inhibited"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.028,
+    "words": [
+     "explanative",
+     "conjointly",
+     "detachment",
+     "overcome",
+     "repressive",
+     "occurs",
+     "confounder",
+     "conformed",
+     "remedial",
+     "erstwhile"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.085,
+    "words": [
+     "dispensational",
+     "conjectural",
+     "propitious",
+     "dehumanization",
+     "effectual",
+     "decompensation",
+     "formlessness",
+     "contemporaneously",
+     "experientialism",
+     "nonoccurrence"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "n_words": 475,
+  "avg_sentiment": -0.07,
+  "share_negative": 0.43,
+  "share_positive": 0.23,
+  "typical_words": [
+   "character",
+   "thee",
+   "fractured",
+   "riddled",
+   "face",
+   "flushed",
+   "fist",
+   "erect",
+   "smoother",
+   "style",
+   "spew",
+   "whipped",
+   "dick",
+   "lick",
+   "laced",
+   "friendship",
+   "shat",
+   "punching",
+   "biting",
+   "wetted",
+   "chopped",
+   "hobble",
+   "highness",
+   "riled",
+   "wedged"
+  ],
+  "distinctive_common_words": [
+   "shagged",
+   "puke",
+   "sprung",
+   "spiked",
+   "smack",
+   "puked",
+   "pinch",
+   "snap",
+   "pincher",
+   "theyve",
+   "chug",
+   "pukes",
+   "buddies",
+   "grabby",
+   "lollygag",
+   "haggle",
+   "dunk",
+   "grab",
+   "cluck",
+   "hurl"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": -0.001,
+    "words": [
+     "spilt",
+     "character",
+     "suet",
+     "skit",
+     "dike",
+     "smidge",
+     "squatted",
+     "covet",
+     "kiddos",
+     "throb"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": -0.036,
+    "words": [
+     "poky",
+     "pate",
+     "purvey",
+     "raps",
+     "gantz",
+     "backspin",
+     "betrayer",
+     "divvy",
+     "brill",
+     "moans"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 35,
+    "avg": -0.145,
+    "words": [
+     "rumblings",
+     "chopped",
+     "plummets",
+     "blowup",
+     "thundering",
+     "plummet",
+     "bursting",
+     "scare",
+     "wrangling",
+     "cutout"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 35,
+    "avg": 0.044,
+    "words": [
+     "highness",
+     "nights",
+     "sighting",
+     "twerp",
+     "hint",
+     "freeze",
+     "frau",
+     "stint",
+     "flashes",
+     "squawk"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": -0.083,
+    "words": [
+     "fractured",
+     "spew",
+     "ache",
+     "scuse",
+     "sidelong",
+     "wringer",
+     "lordship",
+     "deseed",
+     "breath",
+     "comedones"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": -0.19,
+    "words": [
+     "wetted",
+     "fogged",
+     "drugged",
+     "ratted",
+     "riddled",
+     "sorrow",
+     "gushing",
+     "weepies",
+     "gumming",
+     "fuddled"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 21,
+    "avg": -0.136,
+    "words": [
+     "whipped",
+     "tamer",
+     "swearer",
+     "hobble",
+     "teaseling",
+     "grosser",
+     "biting",
+     "gallows",
+     "stooge",
+     "rimmed"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.169,
+    "words": [
+     "graveled",
+     "shaky",
+     "matted",
+     "frenzied",
+     "bare",
+     "openmouthed",
+     "flab",
+     "riled",
+     "pansy",
+     "prankish"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.063,
+    "words": [
+     "erect",
+     "rest",
+     "style",
+     "bright",
+     "raped",
+     "gods",
+     "clapping",
+     "wakeup",
+     "stabbing",
+     "bored"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.11,
+    "words": [
+     "clanking",
+     "punching",
+     "slugging",
+     "scrubbed",
+     "zoned",
+     "sharpen",
+     "mast",
+     "frequenter",
+     "hoard",
+     "dost"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.064,
+    "words": [
+     "laced",
+     "folksong",
+     "snared",
+     "bustle",
+     "grosses",
+     "lesbian",
+     "christener",
+     "clung",
+     "flake",
+     "ruffled"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.079,
+    "words": [
+     "tote",
+     "amor",
+     "wanders",
+     "bowed",
+     "narrator",
+     "befall",
+     "tugging",
+     "upslope",
+     "foul",
+     "scandal"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.013,
+    "words": [
+     "churns",
+     "churn",
+     "friendship",
+     "smoother",
+     "bogging",
+     "plod",
+     "slashed",
+     "rundown",
+     "thereabouts",
+     "feuding"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.077,
+    "words": [
+     "pinching",
+     "wedged",
+     "abducted",
+     "thee",
+     "nude",
+     "breakaway",
+     "blobbed",
+     "flushed",
+     "stubbed",
+     "happing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.17,
+    "words": [
+     "dick",
+     "heil",
+     "scaly",
+     "fist",
+     "begetter",
+     "goop",
+     "demur",
+     "ampersand",
+     "moot",
+     "steep"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.083,
+    "words": [
+     "deceased",
+     "mire",
+     "meaner",
+     "roast",
+     "falterer",
+     "poo",
+     "majid",
+     "yank",
+     "freshen",
+     "shenanigan"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.039,
+    "words": [
+     "razzle",
+     "blast",
+     "highball",
+     "chock",
+     "rubdown",
+     "sniffer",
+     "gilt",
+     "mess",
+     "fanboy",
+     "lamenters"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.204,
+    "words": [
+     "cull",
+     "gnash",
+     "pitched",
+     "hiccup",
+     "frigging",
+     "bloat",
+     "overdo",
+     "knockdown",
+     "natty",
+     "crave"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.027,
+    "words": [
+     "boreens",
+     "heaven",
+     "spook",
+     "wench",
+     "trample",
+     "mocha",
+     "twill",
+     "bewitcher",
+     "shackles",
+     "letch"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.16,
+    "words": [
+     "shat",
+     "whore",
+     "lick",
+     "face",
+     "quench",
+     "pith",
+     "tricksier",
+     "naggier",
+     "nuts",
+     "longtime"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.06,
+    "words": [
+     "geld",
+     "sizzle",
+     "lidded",
+     "blond",
+     "burp",
+     "popping",
+     "nigger",
+     "sharp",
+     "tard",
+     "grudge"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.17,
+    "words": [
+     "groggy",
+     "musky",
+     "pudgy",
+     "mousy",
+     "bitty",
+     "gust",
+     "bitchery",
+     "newish",
+     "wicked",
+     "niblet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "n_words": 412,
+  "avg_sentiment": -0.06,
+  "share_negative": 0.43,
+  "share_positive": 0.27,
+  "typical_words": [
+   "orgasmic",
+   "sensualist",
+   "pained",
+   "painlessness",
+   "lowlinesses",
+   "eeriness",
+   "acrobatically",
+   "redolent",
+   "disorganized",
+   "suborbital",
+   "disconcertion",
+   "wetness",
+   "emphatic",
+   "eccentrically",
+   "hypnotic",
+   "epidemical",
+   "emersion",
+   "farcical",
+   "cheerfulness",
+   "cursively",
+   "delicacy",
+   "winglessness",
+   "sentimentalist",
+   "illuminant",
+   "oncologic"
+  ],
+  "distinctive_common_words": [
+   "hypoglycemia",
+   "asceticism",
+   "seismologic",
+   "apotheosis",
+   "nonrenewal",
+   "neuroticism",
+   "feverishness",
+   "hypotonic",
+   "misanthropic",
+   "autohypnosis",
+   "hypoglycemic",
+   "slovenliness",
+   "anaphylactic",
+   "hypotrophy",
+   "hypoxia",
+   "physiologic",
+   "nonromantic",
+   "neurogenic",
+   "agoraphobia",
+   "homoeopathic"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 50,
+    "avg": 0.015,
+    "words": [
+     "poignance",
+     "sufferance",
+     "trepidation",
+     "daydreaming",
+     "onset",
+     "charismatic",
+     "attunement",
+     "devotions",
+     "conversational",
+     "malefaction"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 44,
+    "avg": -0.115,
+    "words": [
+     "wetness",
+     "sensualist",
+     "steaminess",
+     "unsmooth",
+     "coldness",
+     "unclothe",
+     "spiritless",
+     "nontribal",
+     "sanguinity",
+     "veracious"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 38,
+    "avg": -0.099,
+    "words": [
+     "orgasmic",
+     "rotundity",
+     "redolent",
+     "rhapsodically",
+     "eccentrically",
+     "epidemical",
+     "hollowness",
+     "cursive",
+     "inkiness",
+     "cocksureness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 38,
+    "avg": -0.008,
+    "words": [
+     "compellable",
+     "patriarchal",
+     "despotic",
+     "multiethnic",
+     "ritualized",
+     "transversal",
+     "patriarchic",
+     "cultism",
+     "compellation",
+     "proliferative"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": -0.088,
+    "words": [
+     "solemn",
+     "trauma",
+     "pornographic",
+     "tutelage",
+     "triumphalist",
+     "extinguish",
+     "devilment",
+     "distress",
+     "disencumber",
+     "sermonize"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 28,
+    "avg": -0.013,
+    "words": [
+     "hemophiliac",
+     "rhomboidal",
+     "inhalant",
+     "diabetic",
+     "glamorizes",
+     "homicidal",
+     "rheumatic",
+     "jovial",
+     "dextroglucose",
+     "pheromone"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": -0.034,
+    "words": [
+     "cursively",
+     "energetically",
+     "acquiescent",
+     "incensory",
+     "ostracized",
+     "glaciate",
+     "unsymmetrical",
+     "embellish",
+     "thermally",
+     "laudatory"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.153,
+    "words": [
+     "hypnotic",
+     "depresson",
+     "disenchanter",
+     "tranquilizer",
+     "machismo",
+     "meteorologically",
+     "anxiety",
+     "diffident",
+     "nondescript",
+     "liberalist"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.028,
+    "words": [
+     "emersion",
+     "dramatized",
+     "emphases",
+     "motionless",
+     "botanize",
+     "ossified",
+     "pliancy",
+     "phonics",
+     "tranquilizers",
+     "aftertaste"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.02,
+    "words": [
+     "enchanting",
+     "jubilation",
+     "insurrectionist",
+     "reanimation",
+     "chronic",
+     "liberalizer",
+     "childbirth",
+     "animism",
+     "cruciate",
+     "hazardous"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.004,
+    "words": [
+     "emphatic",
+     "disorganized",
+     "egocentric",
+     "venality",
+     "convulsively",
+     "nearsightedly",
+     "devotionally",
+     "alarmism",
+     "idolism",
+     "soporific"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.041,
+    "words": [
+     "atrophy",
+     "seriocomic",
+     "limberness",
+     "ophthalmic",
+     "antisemitic",
+     "sartorial",
+     "biogenic",
+     "disembroil",
+     "hyperthyroidism",
+     "polygenic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.249,
+    "words": [
+     "painlessness",
+     "winglessness",
+     "cheerfulness",
+     "fruitlessness",
+     "heartlessness",
+     "pained",
+     "lowlinesses",
+     "mustiness",
+     "delicacy",
+     "allusive"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.13,
+    "words": [
+     "disconcertion",
+     "theism",
+     "antecedence",
+     "acrobatically",
+     "turntablism",
+     "autointoxication",
+     "asexually",
+     "rancidity",
+     "impressionism",
+     "supernaturalism"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.001,
+    "words": [
+     "illuminant",
+     "effervescent",
+     "adrenalized",
+     "lightlessness",
+     "perseverant",
+     "redistrict",
+     "inscriptionless",
+     "condensable",
+     "completists",
+     "mesmerism"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.308,
+    "words": [
+     "suborbital",
+     "antipoverty",
+     "suffusion",
+     "isotropy",
+     "oncologic",
+     "diabolical",
+     "discoloration",
+     "antinationalistic",
+     "anaesthetize",
+     "antipathy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "n_words": 342,
+  "avg_sentiment": -0.01,
+  "share_negative": 0.37,
+  "share_positive": 0.35,
+  "typical_words": [
+   "comments",
+   "comment",
+   "kfy",
+   "favourite",
+   "originally",
+   "s",
+   "nigh",
+   "hurt",
+   "quick",
+   "previous",
+   "freaking",
+   "quash",
+   "afore",
+   "outstanding",
+   "part",
+   "lonely",
+   "struck",
+   "take",
+   "fab",
+   "above",
+   "likes",
+   "bit",
+   "defeat",
+   "was",
+   "laugh"
+  ],
+  "distinctive_common_words": [
+   "pity",
+   "boo",
+   "lucky",
+   "sucks",
+   "thks",
+   "glad",
+   "sad",
+   "genuinely",
+   "shames",
+   "bro",
+   "shame",
+   "cries",
+   "sobs",
+   "bummed",
+   "shamed",
+   "luckily",
+   "buddy",
+   "jealous",
+   "hope",
+   "bummer"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 41,
+    "avg": -0.008,
+    "words": [
+     "tells",
+     "quash",
+     "was",
+     "guilty",
+     "liar",
+     "afore",
+     "dumb",
+     "struck",
+     "aaaah",
+     "fake"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": -0.062,
+    "words": [
+     "chuckle",
+     "shutup",
+     "enraged",
+     "concerned",
+     "smirk",
+     "legate",
+     "argh",
+     "joking",
+     "phew",
+     "leavened"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 27,
+    "avg": 0.028,
+    "words": [
+     "s",
+     "take",
+     "comment",
+     "quick",
+     "brings",
+     "been",
+     "welcomed",
+     "classic",
+     "only",
+     "prefer"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.039,
+    "words": [
+     "commenting",
+     "previous",
+     "above",
+     "watched",
+     "part",
+     "helped",
+     "there",
+     "loss",
+     "listen",
+     "ban"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": -0.064,
+    "words": [
+     "laugh",
+     "lull",
+     "moaning",
+     "forgettable",
+     "welling",
+     "weaponed",
+     "toils",
+     "thought",
+     "neither",
+     "else"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.173,
+    "words": [
+     "wishful",
+     "crappy",
+     "saddest",
+     "toughish",
+     "panicled",
+     "unfortunates",
+     "fortunate",
+     "goodness",
+     "hooray",
+     "heartbreaking"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.019,
+    "words": [
+     "hum",
+     "thaw",
+     "deem",
+     "rite",
+     "charm",
+     "cased",
+     "sexy",
+     "hilarious",
+     "grinning",
+     "missingyou"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.008,
+    "words": [
+     "surprises",
+     "disappointments",
+     "worrying",
+     "atleast",
+     "delighted",
+     "joying",
+     "shrug",
+     "yippee",
+     "shorn",
+     "bother"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.05,
+    "words": [
+     "epic",
+     "poll",
+     "dynamite",
+     "drunk",
+     "tossed",
+     "boob",
+     "mend",
+     "dreamt",
+     "sow",
+     "fuckin"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.038,
+    "words": [
+     "dumbass",
+     "kfy",
+     "thank",
+     "promise",
+     "dumber",
+     "hooked",
+     "originally",
+     "expecting",
+     "just",
+     "cooly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.072,
+    "words": [
+     "favourite",
+     "rough",
+     "gentler",
+     "roomy",
+     "pleasanter",
+     "dogged",
+     "filthy",
+     "finned",
+     "giggled",
+     "scarier"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.023,
+    "words": [
+     "love",
+     "hurt",
+     "nigh",
+     "hotter",
+     "lonely",
+     "laughs",
+     "goodies",
+     "slugged",
+     "hunch",
+     "panicking"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.043,
+    "words": [
+     "mad",
+     "adore",
+     "revenged",
+     "buggy",
+     "gooood",
+     "reminded",
+     "odd",
+     "goddamnit",
+     "guessable",
+     "handsome"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.101,
+    "words": [
+     "comments",
+     "outstanding",
+     "legitimate",
+     "defeat",
+     "vouch",
+     "some",
+     "expected",
+     "meantime",
+     "legwork",
+     "if"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.151,
+    "words": [
+     "loves",
+     "lovers",
+     "likes",
+     "kiddo",
+     "slob",
+     "favorer",
+     "giggle",
+     "wag",
+     "ditto",
+     "ohgod"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.108,
+    "words": [
+     "told",
+     "incorrectly",
+     "hard",
+     "angrier",
+     "funny",
+     "has",
+     "proudly",
+     "supportive",
+     "disappointing",
+     "bless"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.076,
+    "words": [
+     "woah",
+     "duh",
+     "yah",
+     "freaking",
+     "now",
+     "they",
+     "fab",
+     "hailed",
+     "shouted",
+     "bit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "n_words": 451,
+  "avg_sentiment": -0.02,
+  "share_negative": 0.37,
+  "share_positive": 0.33,
+  "typical_words": [
+   "timing",
+   "killing",
+   "ending",
+   "aftermath",
+   "exposed",
+   "sexually",
+   "notting",
+   "shattered",
+   "outplay",
+   "endless",
+   "imprisoned",
+   "questioned",
+   "re",
+   "imparted",
+   "confused",
+   "disjoin",
+   "treble",
+   "appreciation",
+   "counterpart",
+   "murdering",
+   "revenge",
+   "outraging",
+   "penetrated",
+   "stronger",
+   "silence"
+  ],
+  "distinctive_common_words": [
+   "over",
+   "reposed",
+   "rollback",
+   "regain",
+   "reverting",
+   "reset",
+   "quit",
+   "remount",
+   "dismiss",
+   "ditch",
+   "ended",
+   "complain",
+   "reins",
+   "complains",
+   "stopped",
+   "revert",
+   "renew",
+   "quitted",
+   "dropped",
+   "risking"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 53,
+    "avg": 0.042,
+    "words": [
+     "imprisoned",
+     "imparted",
+     "outraging",
+     "revving",
+     "excitement",
+     "parting",
+     "disappearance",
+     "explodes",
+     "revival",
+     "recast"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 47,
+    "avg": -0.065,
+    "words": [
+     "appreciation",
+     "admire",
+     "is",
+     "compare",
+     "notting",
+     "stronger",
+     "duking",
+     "vanished",
+     "vaunted",
+     "singleminded"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 47,
+    "avg": -0.014,
+    "words": [
+     "broaden",
+     "disjoin",
+     "overlarge",
+     "growing",
+     "deflate",
+     "glows",
+     "overflow",
+     "overflows",
+     "capsize",
+     "copout"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 38,
+    "avg": -0.024,
+    "words": [
+     "silence",
+     "patiently",
+     "sexually",
+     "commotion",
+     "impromptu",
+     "repast",
+     "reassume",
+     "mutual",
+     "punchline",
+     "rot"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": 0.052,
+    "words": [
+     "demanding",
+     "surviving",
+     "honoring",
+     "reinstated",
+     "retribution",
+     "remembering",
+     "improved",
+     "reinstate",
+     "listenting",
+     "cease"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": -0.064,
+    "words": [
+     "penetrated",
+     "endless",
+     "quibble",
+     "murdering",
+     "modified",
+     "instantly",
+     "chopping",
+     "impatient",
+     "distanced",
+     "shorten"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": -0.019,
+    "words": [
+     "slaved",
+     "ending",
+     "policed",
+     "tooled",
+     "revenge",
+     "friending",
+     "infiltrated",
+     "seeping",
+     "shattered",
+     "busied"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 27,
+    "avg": 0.048,
+    "words": [
+     "outplay",
+     "appear",
+     "sees",
+     "recognise",
+     "ones",
+     "shootings",
+     "listening",
+     "fixate",
+     "survivors",
+     "exhort"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": -0.008,
+    "words": [
+     "anticipated",
+     "dominated",
+     "rejoicing",
+     "questioned",
+     "refried",
+     "champing",
+     "thrills",
+     "plunged",
+     "am",
+     "slower"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.149,
+    "words": [
+     "absent",
+     "exposed",
+     "aftermath",
+     "detached",
+     "undated",
+     "uncured",
+     "violater",
+     "undersized",
+     "offshoot",
+     "forbidders"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.066,
+    "words": [
+     "re",
+     "timing",
+     "cleared",
+     "attacking",
+     "defended",
+     "times",
+     "refold",
+     "several",
+     "tricks",
+     "read"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.1,
+    "words": [
+     "foes",
+     "fu",
+     "chops",
+     "takeout",
+     "whose",
+     "yelling",
+     "backfire",
+     "referring",
+     "flush",
+     "staked"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.09,
+    "words": [
+     "revenges",
+     "depleted",
+     "toil",
+     "supping",
+     "revealed",
+     "rightward",
+     "coasting",
+     "wipe",
+     "struggles",
+     "blunder"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.019,
+    "words": [
+     "stumbles",
+     "unroll",
+     "beautiful",
+     "takeaway",
+     "screwup",
+     "rollover",
+     "wen",
+     "smile",
+     "found",
+     "regretters"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.046,
+    "words": [
+     "stirs",
+     "stir",
+     "touched",
+     "threatening",
+     "marries",
+     "unmarked",
+     "blinded",
+     "affair",
+     "emoji",
+     "unfilled"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.036,
+    "words": [
+     "praising",
+     "quality",
+     "positives",
+     "difficulty",
+     "underrate",
+     "unopposed",
+     "overwork",
+     "dismount",
+     "influential",
+     "discarder"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.108,
+    "words": [
+     "confused",
+     "confusing",
+     "killing",
+     "beget",
+     "brainer",
+     "sketched",
+     "reminder",
+     "coursed",
+     "screwups",
+     "cliffhanger"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "n_words": 663,
+  "avg_sentiment": 0.0,
+  "share_negative": 0.26,
+  "share_positive": 0.29,
+  "typical_words": [
+   "bedsore",
+   "cornet",
+   "bone",
+   "costume",
+   "schoolmate",
+   "cuckoo",
+   "cajoler",
+   "doggone",
+   "afro",
+   "pearl",
+   "deserter",
+   "colophon",
+   "cheese",
+   "roguish",
+   "horrent",
+   "lizard",
+   "masher",
+   "rustle",
+   "doohickey",
+   "toilet",
+   "mustache",
+   "rattle",
+   "snout",
+   "pestle",
+   "dogme"
+  ],
+  "distinctive_common_words": [
+   "cornhusker",
+   "minotaur",
+   "cockspur",
+   "ragdoll",
+   "woodpecker",
+   "marmot",
+   "sasquatch",
+   "cottonmouth",
+   "gorgonzola",
+   "goulash",
+   "tailcoat",
+   "stinkards",
+   "knucklehead",
+   "gosling",
+   "woodchuck",
+   "minster",
+   "chewie",
+   "tenderfoot",
+   "stinkhorn",
+   "chinchilla"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 42,
+    "avg": -0.052,
+    "words": [
+     "broiler",
+     "pearl",
+     "smeller",
+     "strangler",
+     "mulligan",
+     "lizard",
+     "swelter",
+     "potboiler",
+     "whoremonger",
+     "gasket"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 39,
+    "avg": 0.094,
+    "words": [
+     "cheese",
+     "colophon",
+     "hossein",
+     "thigh",
+     "crocodile",
+     "miniature",
+     "morsel",
+     "turncoat",
+     "blanket",
+     "silverfish"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": 0.041,
+    "words": [
+     "yellowcake",
+     "waxen",
+     "fruitcake",
+     "cuckoo",
+     "blossom",
+     "beeline",
+     "hooded",
+     "horrent",
+     "toad",
+     "lip"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": 0.054,
+    "words": [
+     "parrotfish",
+     "shellfish",
+     "toadfish",
+     "whitefish",
+     "dogfish",
+     "crayfish",
+     "cuttlefish",
+     "turtledove",
+     "armadillo",
+     "croquette"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": 0.054,
+    "words": [
+     "entree",
+     "entr\u00e9e",
+     "blabber",
+     "aggresses",
+     "ingrain",
+     "gray",
+     "blip",
+     "foliaged",
+     "nettle",
+     "dolor"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": -0.021,
+    "words": [
+     "guano",
+     "loiter",
+     "chirp",
+     "taupe",
+     "slowpoke",
+     "treacle",
+     "tamale",
+     "angora",
+     "molt",
+     "foal"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": -0.111,
+    "words": [
+     "mashed",
+     "flunk",
+     "flunks",
+     "rattle",
+     "junket",
+     "tatter",
+     "grace",
+     "slut",
+     "satan",
+     "castoff"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": -0.006,
+    "words": [
+     "drum",
+     "otar",
+     "mumbo",
+     "chirper",
+     "sonic",
+     "bedbound",
+     "lola",
+     "sandbag",
+     "gabber",
+     "kangaroo"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.022,
+    "words": [
+     "rat",
+     "outsiders",
+     "milks",
+     "collar",
+     "nipple",
+     "mare",
+     "anakin",
+     "sanctuary",
+     "tara",
+     "sappy"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": 0.028,
+    "words": [
+     "toilet",
+     "comedian",
+     "adam",
+     "ayor",
+     "fish",
+     "flexin",
+     "gossipers",
+     "koury",
+     "iceboat",
+     "ensnarer"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": 0.048,
+    "words": [
+     "cajoler",
+     "martha",
+     "quasar",
+     "coconut",
+     "lucy",
+     "callus",
+     "zephyr",
+     "mortgagor",
+     "oarswoman",
+     "ogre"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.05,
+    "words": [
+     "anklet",
+     "nail",
+     "fluted",
+     "bruise",
+     "tart",
+     "pissoir",
+     "epicure",
+     "limbo",
+     "meld",
+     "feudist"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.123,
+    "words": [
+     "coldsweat",
+     "brims",
+     "snout",
+     "knavish",
+     "rustle",
+     "warmouth",
+     "snipe",
+     "haberdasher",
+     "hammy",
+     "frizzle"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.011,
+    "words": [
+     "lookalike",
+     "sonice",
+     "sponger",
+     "mambo",
+     "laggard",
+     "bedevil",
+     "pomp",
+     "bran",
+     "hailstone",
+     "wolf"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.063,
+    "words": [
+     "loafer",
+     "scarab",
+     "bogdanich",
+     "ash",
+     "tormentor",
+     "croak",
+     "stripper",
+     "skyhook",
+     "doodle",
+     "bosom"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.003,
+    "words": [
+     "costumer",
+     "sailor",
+     "dorkier",
+     "spinster",
+     "bolado",
+     "mexican",
+     "teenager",
+     "masque",
+     "honeymooner",
+     "rum"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.065,
+    "words": [
+     "doggone",
+     "doohickey",
+     "roguish",
+     "grizzle",
+     "masher",
+     "grouchier",
+     "claws",
+     "mccracken",
+     "placket",
+     "bushwhacker"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.039,
+    "words": [
+     "serpentine",
+     "scorpion",
+     "gyro",
+     "lilac",
+     "gingerbread",
+     "aquanaut",
+     "crawfish",
+     "gossipmonger",
+     "norwegian",
+     "pimp"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.008,
+    "words": [
+     "schoolmate",
+     "hashiguchi",
+     "bikini",
+     "vagabond",
+     "nimbus",
+     "widow",
+     "dachshund",
+     "sheepshearer",
+     "scald",
+     "thoroughbred"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.165,
+    "words": [
+     "costume",
+     "sportswear",
+     "estela",
+     "nancy",
+     "brazilian",
+     "caprice",
+     "rug",
+     "nakata",
+     "grey",
+     "aranda"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.011,
+    "words": [
+     "mcgowan",
+     "scarf",
+     "clod",
+     "girardot",
+     "clomp",
+     "kale",
+     "kimmel",
+     "pockmark",
+     "dawns",
+     "samira"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.012,
+    "words": [
+     "flint",
+     "turf",
+     "gravel",
+     "sewer",
+     "bagpipes",
+     "grave",
+     "whooper",
+     "birdlife",
+     "colombian",
+     "puppets"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.069,
+    "words": [
+     "haircut",
+     "morlocks",
+     "romeo",
+     "majidi",
+     "cramp",
+     "menfolk",
+     "reverend",
+     "cradle",
+     "headscarf",
+     "birdseed"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.122,
+    "words": [
+     "pettier",
+     "dogme",
+     "paws",
+     "smugger",
+     "shimizu",
+     "dourness",
+     "shaved",
+     "grinch",
+     "stark",
+     "khaki"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.063,
+    "words": [
+     "poodle",
+     "musketeer",
+     "noodle",
+     "cockeye",
+     "rattail",
+     "peploe",
+     "poppet",
+     "dinette",
+     "gerbil",
+     "nanette"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.043,
+    "words": [
+     "burliness",
+     "cleave",
+     "razzie",
+     "jockstrap",
+     "sackcloth",
+     "elizabethans",
+     "werewolf",
+     "collarbone",
+     "flatfish",
+     "lentil"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.005,
+    "words": [
+     "tomato",
+     "jelly",
+     "crackpot",
+     "frost",
+     "tide",
+     "lycra",
+     "burrito",
+     "herpes",
+     "femme",
+     "menzel"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.065,
+    "words": [
+     "bedsore",
+     "jellybean",
+     "gladiator",
+     "cornet",
+     "cayenne",
+     "girdle",
+     "rapscallion",
+     "washerwoman",
+     "moonshiner",
+     "sunburst"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.027,
+    "words": [
+     "wingtip",
+     "bunion",
+     "cleat",
+     "wigwam",
+     "leotard",
+     "carouse",
+     "twig",
+     "cockettes",
+     "dalloway",
+     "nightshirt"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.084,
+    "words": [
+     "gauche",
+     "naggers",
+     "hotcake",
+     "gherkin",
+     "prickets",
+     "shreve",
+     "candy",
+     "grouse",
+     "queerer",
+     "debone"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.047,
+    "words": [
+     "icy",
+     "lazybones",
+     "cheeks",
+     "tshirt",
+     "stenches",
+     "fretted",
+     "nymph",
+     "allure",
+     "fudge",
+     "mcconaughey"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.036,
+    "words": [
+     "melange",
+     "m\u00e9lange",
+     "masseur",
+     "festoon",
+     "brontosaur",
+     "chamois",
+     "wimpier",
+     "torturer",
+     "seaborne",
+     "ghandi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "n_words": 319,
+  "avg_sentiment": 0.16,
+  "share_negative": 0.08,
+  "share_positive": 0.52,
+  "typical_words": [
+   "commerce",
+   "drawings",
+   "ai",
+   "masterwork",
+   "bookwork",
+   "introduction",
+   "industry",
+   "machines",
+   "organized",
+   "programme",
+   "education",
+   "technical",
+   "graphics",
+   "dealings",
+   "exam",
+   "jurisdiction",
+   "government",
+   "handiwork",
+   "enactor",
+   "creating",
+   "mechanics",
+   "illustrates",
+   "unified",
+   "workforce",
+   "managerial"
+  ],
+  "distinctive_common_words": [
+   "surveying",
+   "computing",
+   "computation",
+   "excels",
+   "architecture",
+   "comptroller",
+   "calculating",
+   "spreadsheet",
+   "surveyor",
+   "calculation",
+   "compute",
+   "excel",
+   "operations",
+   "calculate",
+   "efficiencies",
+   "formulary",
+   "technologies",
+   "programming",
+   "digitization",
+   "optimisation"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 34,
+    "avg": 0.142,
+    "words": [
+     "denote",
+     "notation",
+     "numeral",
+     "assembled",
+     "codifier",
+     "preset",
+     "collaborators",
+     "consigner",
+     "quadrant",
+     "metres"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 33,
+    "avg": 0.188,
+    "words": [
+     "graphics",
+     "programme",
+     "provider",
+     "parcel",
+     "careers",
+     "representative",
+     "houses",
+     "shareholder",
+     "lights",
+     "search"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": 0.169,
+    "words": [
+     "machines",
+     "organized",
+     "industry",
+     "workforce",
+     "managerial",
+     "government",
+     "administer",
+     "exam",
+     "interoffice",
+     "institute"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": 0.13,
+    "words": [
+     "masterwork",
+     "innovator",
+     "mechanics",
+     "directorial",
+     "intimidator",
+     "transect",
+     "innovators",
+     "decimator",
+     "constrainer",
+     "programmable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": 0.197,
+    "words": [
+     "synergistically",
+     "functional",
+     "internal",
+     "dispersed",
+     "mobility",
+     "syncopation",
+     "reflect",
+     "importation",
+     "invent",
+     "passages"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 27,
+    "avg": 0.165,
+    "words": [
+     "authority",
+     "territorial",
+     "boundaries",
+     "law",
+     "succession",
+     "successions",
+     "endowment",
+     "promulgate",
+     "consumer",
+     "motivator"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.158,
+    "words": [
+     "jurisdiction",
+     "handiwork",
+     "collocation",
+     "retrieval",
+     "collaboration",
+     "relation",
+     "illustrates",
+     "utility",
+     "taxation",
+     "connectivity"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.116,
+    "words": [
+     "bookwork",
+     "forensics",
+     "discovery",
+     "enactor",
+     "propels",
+     "wiki",
+     "multinational",
+     "multispecies",
+     "cryptograph",
+     "postgraduate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.172,
+    "words": [
+     "mastering",
+     "ai",
+     "optimist",
+     "modeled",
+     "lecture",
+     "teaching",
+     "scaled",
+     "statistics",
+     "transportation",
+     "notations"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.134,
+    "words": [
+     "dealings",
+     "balancing",
+     "sequentially",
+     "channeling",
+     "education",
+     "guidelines",
+     "diversification",
+     "overlap",
+     "incremental",
+     "resolution"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.212,
+    "words": [
+     "drawings",
+     "planner",
+     "commerce",
+     "blueprint",
+     "modeling",
+     "manpower",
+     "buildings",
+     "legislature",
+     "assessor",
+     "chartered"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.241,
+    "words": [
+     "knowledge",
+     "reinvent",
+     "authoritative",
+     "innovate",
+     "conveys",
+     "unified",
+     "diplomacy",
+     "observing",
+     "summarization",
+     "accelerated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.172,
+    "words": [
+     "instructorship",
+     "stagings",
+     "pages",
+     "interflow",
+     "paths",
+     "tutoring",
+     "aviation",
+     "resumes",
+     "faultfinders",
+     "solicitor"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.127,
+    "words": [
+     "uprise",
+     "illustrated",
+     "negotiator",
+     "estate",
+     "thoroughfare",
+     "horizontally",
+     "principals",
+     "flows",
+     "forces",
+     "listneing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.149,
+    "words": [
+     "introduction",
+     "technical",
+     "creating",
+     "counterespionage",
+     "countersignature",
+     "transgress",
+     "representation",
+     "consolidator",
+     "interact",
+     "circularize"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "n_words": 681,
+  "avg_sentiment": 0.1,
+  "share_negative": 0.15,
+  "share_positive": 0.43,
+  "typical_words": [
+   "contribution",
+   "wall",
+   "product",
+   "destination",
+   "getting",
+   "collected",
+   "engine",
+   "ships",
+   "inside",
+   "planned",
+   "community",
+   "higher",
+   "demanded",
+   "room",
+   "connected",
+   "land",
+   "position",
+   "unknown",
+   "e",
+   "begin",
+   "parent",
+   "titles",
+   "asset",
+   "share",
+   "dollars"
+  ],
+  "distinctive_common_words": [
+   "address",
+   "addresses",
+   "setup",
+   "sale",
+   "region",
+   "prepaid",
+   "joined",
+   "grants",
+   "joining",
+   "leased",
+   "register",
+   "onboard",
+   "bidding",
+   "enter",
+   "booking",
+   "signboard",
+   "ticket",
+   "area",
+   "download",
+   "accounts"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 51,
+    "avg": 0.134,
+    "words": [
+     "foreign",
+     "inside",
+     "civilian",
+     "television",
+     "intercontinental",
+     "national",
+     "carriage",
+     "declarer",
+     "militia",
+     "authorities"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 47,
+    "avg": 0.106,
+    "words": [
+     "titles",
+     "lines",
+     "room",
+     "racing",
+     "parachute",
+     "draught",
+     "motorway",
+     "parachutes",
+     "combatants",
+     "ammunition"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 46,
+    "avg": -0.021,
+    "words": [
+     "sideways",
+     "dance",
+     "apocalypse",
+     "downdraft",
+     "evening",
+     "strapped",
+     "dashed",
+     "massacres",
+     "english",
+     "penitentiary"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 43,
+    "avg": 0.128,
+    "words": [
+     "wall",
+     "community",
+     "outbox",
+     "parent",
+     "nomination",
+     "wp",
+     "carrier",
+     "de",
+     "carton",
+     "rewarder"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 35,
+    "avg": 0.16,
+    "words": [
+     "ships",
+     "center",
+     "suburbs",
+     "frontier",
+     "shanghai",
+     "china",
+     "london",
+     "ether",
+     "coin",
+     "downtown"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 34,
+    "avg": 0.075,
+    "words": [
+     "departs",
+     "collected",
+     "destination",
+     "depart",
+     "begin",
+     "chooses",
+     "conquer",
+     "stumped",
+     "recon",
+     "election"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": 0.217,
+    "words": [
+     "demanded",
+     "rewarded",
+     "contributed",
+     "accept",
+     "recognised",
+     "b",
+     "goal",
+     "credited",
+     "higher",
+     "message"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": 0.002,
+    "words": [
+     "e",
+     "arms",
+     "unknown",
+     "uniform",
+     "holes",
+     "faille",
+     "boating",
+     "firearm",
+     "seventh",
+     "avant"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": 0.08,
+    "words": [
+     "descent",
+     "conning",
+     "suggestion",
+     "speed",
+     "translate",
+     "arriving",
+     "begins",
+     "engross",
+     "reader",
+     "assorted"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.021,
+    "words": [
+     "connected",
+     "product",
+     "auto",
+     "busload",
+     "trickle",
+     "grade",
+     "viewed",
+     "moderator",
+     "backtalk",
+     "flight"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.116,
+    "words": [
+     "crafted",
+     "heritage",
+     "rings",
+     "hollywood",
+     "bickerer",
+     "influx",
+     "charities",
+     "subfield",
+     "preserver",
+     "constable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": 0.118,
+    "words": [
+     "eastbound",
+     "uk",
+     "el",
+     "westbound",
+     "mainland",
+     "digging",
+     "slid",
+     "naam",
+     "realm",
+     "uplink"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": 0.134,
+    "words": [
+     "airs",
+     "underway",
+     "outboard",
+     "replace",
+     "tens",
+     "land",
+     "ballot",
+     "filmed",
+     "standard",
+     "commendation"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 21,
+    "avg": 0.176,
+    "words": [
+     "trading",
+     "orders",
+     "retail",
+     "position",
+     "quad",
+     "certified",
+     "checkbook",
+     "schedule",
+     "collateral",
+     "outlet"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 21,
+    "avg": 0.113,
+    "words": [
+     "draw",
+     "multiplayer",
+     "opt",
+     "mastery",
+     "asset",
+     "shift",
+     "mainline",
+     "fop",
+     "commemorative",
+     "crowds"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.014,
+    "words": [
+     "infiltrate",
+     "jury",
+     "delegator",
+     "chord",
+     "concierge",
+     "speaker",
+     "catfight",
+     "exhaust",
+     "sate",
+     "sophomore"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.028,
+    "words": [
+     "protest",
+     "war",
+     "stood",
+     "replant",
+     "protesters",
+     "recreation",
+     "poised",
+     "recognize",
+     "consecutive",
+     "staid"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.1,
+    "words": [
+     "soccer",
+     "charity",
+     "football",
+     "stuffs",
+     "medal",
+     "spammer",
+     "shoplifts",
+     "bulk",
+     "shortest",
+     "tabled"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.156,
+    "words": [
+     "sharecrop",
+     "backroom",
+     "collaborator",
+     "sharecropper",
+     "stronghold",
+     "preplan",
+     "grounds",
+     "samba",
+     "treasury",
+     "float"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.155,
+    "words": [
+     "contribution",
+     "dollars",
+     "cash",
+     "cards",
+     "switch",
+     "figures",
+     "loops",
+     "port",
+     "onboard",
+     "swap"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.109,
+    "words": [
+     "house",
+     "engine",
+     "president",
+     "salesclerk",
+     "browser",
+     "uppercut",
+     "border",
+     "superstore",
+     "landlord",
+     "upland"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.196,
+    "words": [
+     "getting",
+     "post",
+     "dealt",
+     "send",
+     "acquired",
+     "released",
+     "planned",
+     "vote",
+     "signing",
+     "at"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.155,
+    "words": [
+     "showroom",
+     "backboard",
+     "beamer",
+     "switchboard",
+     "adjuster",
+     "overseer",
+     "adviser",
+     "sequencer",
+     "district",
+     "cockpit"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.006,
+    "words": [
+     "sides",
+     "indictment",
+     "foretold",
+     "rises",
+     "crossover",
+     "flying",
+     "posse",
+     "assurgent",
+     "westward",
+     "imparter"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.015,
+    "words": [
+     "prong",
+     "perp",
+     "conman",
+     "countersuit",
+     "fencepost",
+     "spadework",
+     "floodwall",
+     "reporters",
+     "fuel",
+     "harnesses"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.21,
+    "words": [
+     "eachother",
+     "stacked",
+     "bundle",
+     "allied",
+     "promontory",
+     "fcol",
+     "upcountry",
+     "comparer",
+     "inviting",
+     "refresher"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.083,
+    "words": [
+     "evade",
+     "amateur",
+     "attackers",
+     "pause",
+     "alerts",
+     "restricted",
+     "encore",
+     "downslide",
+     "leap",
+     "nonuser"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.082,
+    "words": [
+     "located",
+     "conquest",
+     "state",
+     "shipment",
+     "armament",
+     "train",
+     "northbound",
+     "protectorate",
+     "draws",
+     "completed"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.238,
+    "words": [
+     "nearby",
+     "pocketbook",
+     "resident",
+     "germany",
+     "zone",
+     "guestbook",
+     "homepage",
+     "aide",
+     "broadcaster",
+     "groceries"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "n_words": 416,
+  "avg_sentiment": 0.09,
+  "share_negative": 0.21,
+  "share_positive": 0.45,
+  "typical_words": [
+   "task",
+   "following",
+   "opportunity",
+   "operating",
+   "modification",
+   "interest",
+   "participated",
+   "presented",
+   "progression",
+   "translation",
+   "forth",
+   "editing",
+   "maneuvering",
+   "context",
+   "contained",
+   "power",
+   "assailment",
+   "fixating",
+   "feature",
+   "solution",
+   "notes",
+   "void",
+   "gameplay",
+   "complier",
+   "obtain"
+  ],
+  "distinctive_common_words": [
+   "operations",
+   "allocation",
+   "calculation",
+   "calculating",
+   "remuneration",
+   "regulation",
+   "calculate",
+   "distribute",
+   "consolidate",
+   "recommitment",
+   "provision",
+   "provisions",
+   "assignation",
+   "incentives",
+   "funding",
+   "computation",
+   "accountancy",
+   "completing",
+   "accumulate",
+   "compute"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 81,
+    "avg": -0.032,
+    "words": [
+     "forth",
+     "emerges",
+     "translation",
+     "direction",
+     "downward",
+     "fixating",
+     "pursuit",
+     "collapsing",
+     "assailment",
+     "crimes"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 52,
+    "avg": 0.188,
+    "words": [
+     "task",
+     "progression",
+     "matching",
+     "referencing",
+     "gather",
+     "trial",
+     "memory",
+     "commons",
+     "meetings",
+     "bridgework"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 41,
+    "avg": 0.12,
+    "words": [
+     "inspire",
+     "recreates",
+     "complier",
+     "power",
+     "cleanup",
+     "inspirers",
+     "solidarity",
+     "reshape",
+     "conflict",
+     "prologue"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 39,
+    "avg": 0.029,
+    "words": [
+     "intermit",
+     "interceder",
+     "visual",
+     "regime",
+     "outclass",
+     "declass",
+     "focused",
+     "translating",
+     "politics",
+     "superiors"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": 0.217,
+    "words": [
+     "obtain",
+     "awarding",
+     "opportunity",
+     "granting",
+     "participated",
+     "solution",
+     "interest",
+     "following",
+     "expand",
+     "negotiated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": 0.091,
+    "words": [
+     "contained",
+     "feature",
+     "clearing",
+     "gameplay",
+     "miswrite",
+     "accompanying",
+     "test",
+     "contributes",
+     "shortchange",
+     "individually"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": 0.059,
+    "words": [
+     "void",
+     "context",
+     "underclass",
+     "subseries",
+     "envelop",
+     "depict",
+     "ejector",
+     "audiences",
+     "revolve",
+     "retrogression"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": 0.063,
+    "words": [
+     "rectify",
+     "reading",
+     "engendering",
+     "automatic",
+     "recant",
+     "recreational",
+     "imposer",
+     "upward",
+     "casing",
+     "contraction"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.156,
+    "words": [
+     "modification",
+     "renovate",
+     "rearrange",
+     "prorate",
+     "maneuvering",
+     "postpone",
+     "handling",
+     "intervene",
+     "presented",
+     "opting"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.096,
+    "words": [
+     "freepost",
+     "signpost",
+     "mocks",
+     "cutting",
+     "wealth",
+     "flag",
+     "invoke",
+     "performances",
+     "freebasing",
+     "embed"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.196,
+    "words": [
+     "operating",
+     "inquiries",
+     "offerings",
+     "authorization",
+     "entrusted",
+     "reservation",
+     "achiever",
+     "cq",
+     "stocktaking",
+     "pr"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.106,
+    "words": [
+     "coursework",
+     "priority",
+     "controlling",
+     "scenarios",
+     "indicated",
+     "visualizing",
+     "memorize",
+     "inverted",
+     "elevates",
+     "jointly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.12,
+    "words": [
+     "momentum",
+     "initial",
+     "notes",
+     "penetration",
+     "introduce",
+     "binomially",
+     "angles",
+     "travel",
+     "echelons",
+     "graduation"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.116,
+    "words": [
+     "editing",
+     "remodel",
+     "completes",
+     "setting",
+     "reduce",
+     "events",
+     "qualifier",
+     "capacity",
+     "presently",
+     "testing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "n_words": 194,
+  "avg_sentiment": -0.07,
+  "share_negative": 0.51,
+  "share_positive": 0.33,
+  "typical_words": [
+   "impiously",
+   "unyielding",
+   "fallible",
+   "uncertainly",
+   "dissuade",
+   "assumable",
+   "boundlessly",
+   "excusably",
+   "untraced",
+   "performable",
+   "unmentioned",
+   "forgettably",
+   "unsuspecting",
+   "effortlessly",
+   "relentlessly",
+   "expressionlessly",
+   "inculpable",
+   "pointedly",
+   "untuned",
+   "verbally",
+   "uninterrupted",
+   "involvingly",
+   "exceptionally",
+   "absolving",
+   "guiltily"
+  ],
+  "distinctive_common_words": [
+   "unfeasibly",
+   "inadmissibly",
+   "impossibly",
+   "undesirably",
+   "unavoidably",
+   "uneasily",
+   "unarguably",
+   "implausibly",
+   "inarguably",
+   "unattainably",
+   "susceptibly",
+   "unpalatably",
+   "impudently",
+   "unbearably",
+   "indefinably",
+   "inaccessibly",
+   "disingenuous",
+   "ineptly",
+   "unsociably",
+   "unfoundedly"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.014,
+    "words": [
+     "evolvable",
+     "approachable",
+     "believability",
+     "lovability",
+     "expressionlessly",
+     "unobservable",
+     "reproachable",
+     "modifiable",
+     "retaliatory",
+     "unanticipated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.024,
+    "words": [
+     "effortlessly",
+     "infuriate",
+     "sentiment",
+     "extraordinary",
+     "besetting",
+     "appalling",
+     "misusage",
+     "insignificant",
+     "serviceable",
+     "intimidation"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.149,
+    "words": [
+     "impiously",
+     "excusably",
+     "exaggerates",
+     "exaggeration",
+     "flagrantly",
+     "inculpable",
+     "omissible",
+     "imperturbable",
+     "meaningfully",
+     "pointedly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.133,
+    "words": [
+     "recklessly",
+     "guiltily",
+     "relentlessly",
+     "selfishly",
+     "forgettably",
+     "professedly",
+     "wastefully",
+     "honorarily",
+     "unsuspecting",
+     "terrifies"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.181,
+    "words": [
+     "misconstrue",
+     "destructive",
+     "dissatisfied",
+     "discouraged",
+     "overrule",
+     "quandaries",
+     "eagerness",
+     "impeccable",
+     "illogical",
+     "erasable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.176,
+    "words": [
+     "untraced",
+     "uncertainly",
+     "inaccurately",
+     "unwitting",
+     "misunderstand",
+     "unappeasable",
+     "misconstrued",
+     "disobey",
+     "unmoving",
+     "gracefully"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.135,
+    "words": [
+     "performable",
+     "involvingly",
+     "suitability",
+     "incorrectness",
+     "dissenting",
+     "absolving",
+     "notwithstanding",
+     "favorableness",
+     "insistence",
+     "maintainable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.018,
+    "words": [
+     "unmagnified",
+     "thrilling",
+     "demented",
+     "extravagance",
+     "indisposed",
+     "dispassion",
+     "misguided",
+     "exalted",
+     "initiatively",
+     "discreetly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.068,
+    "words": [
+     "unyielding",
+     "unmentioned",
+     "advisability",
+     "admirability",
+     "discretionally",
+     "marginally",
+     "meaninglessly",
+     "unethically",
+     "honorability",
+     "uninterrupted"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.102,
+    "words": [
+     "tautly",
+     "overreacts",
+     "limitlessly",
+     "idiomatic",
+     "diligently",
+     "ineffective",
+     "unfairness",
+     "vigilantly",
+     "coincidently",
+     "unaudited"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.03,
+    "words": [
+     "assumable",
+     "boundlessly",
+     "exceptionally",
+     "supposable",
+     "untuned",
+     "splendidness",
+     "uncompleted",
+     "demeaning",
+     "inspirationally",
+     "fallacious"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.106,
+    "words": [
+     "undying",
+     "fallible",
+     "sentiments",
+     "vigorously",
+     "inadvertently",
+     "endorsable",
+     "imputable",
+     "maximally",
+     "exaggerator",
+     "complimenting"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.13,
+    "words": [
+     "distrusted",
+     "guardedly",
+     "unpromising",
+     "prayerfully",
+     "heretically",
+     "mistaking",
+     "bulkily",
+     "disparately",
+     "overstep",
+     "drastic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.184,
+    "words": [
+     "stealthily",
+     "intimidated",
+     "erratic",
+     "psychically",
+     "renounceable",
+     "valorously",
+     "forethought",
+     "unsacred",
+     "insecurity",
+     "deceptive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "n_words": 232,
+  "avg_sentiment": 0.08,
+  "share_negative": 0.13,
+  "share_positive": 0.42,
+  "typical_words": [
+   "formalist",
+   "intemperance",
+   "transformational",
+   "fragmental",
+   "intermittence",
+   "compositely",
+   "excommunicative",
+   "analogically",
+   "stimuli",
+   "contextual",
+   "lexicon",
+   "structurally",
+   "combinative",
+   "applicatory",
+   "cogency",
+   "unorganized",
+   "machinations",
+   "typographical",
+   "associational",
+   "monocular",
+   "interrogational",
+   "illustrational",
+   "humanism",
+   "communitarian",
+   "polycentric"
+  ],
+  "distinctive_common_words": [
+   "effectuality",
+   "macrophysics",
+   "paradigmatic",
+   "classicalism",
+   "subjectivism",
+   "abstractness",
+   "dualism",
+   "coeducation",
+   "inferential",
+   "depilatory",
+   "metrological",
+   "abstraction",
+   "macroscopic",
+   "abstractly",
+   "anomalism",
+   "abstract",
+   "conviviality",
+   "biophysics",
+   "directivity",
+   "constriction"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 41,
+    "avg": 0.079,
+    "words": [
+     "desecrator",
+     "eradicator",
+     "confine",
+     "illustrational",
+     "evaporate",
+     "categorical",
+     "grammarian",
+     "evaporates",
+     "environmental",
+     "blending"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": 0.032,
+    "words": [
+     "stimuli",
+     "interrogational",
+     "recognizance",
+     "industrious",
+     "unorganized",
+     "participative",
+     "typographical",
+     "robotically",
+     "reticent",
+     "confluent"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 28,
+    "avg": 0.122,
+    "words": [
+     "humanism",
+     "formalist",
+     "professionalism",
+     "idealism",
+     "communalism",
+     "universalism",
+     "intellectualist",
+     "despotism",
+     "capitalistically",
+     "existentialism"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": 0.081,
+    "words": [
+     "combinative",
+     "compositely",
+     "terminative",
+     "contextual",
+     "excitation",
+     "formalizer",
+     "construe",
+     "mutuality",
+     "intransitive",
+     "harmonizations"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.09,
+    "words": [
+     "machinations",
+     "misadventure",
+     "analyzed",
+     "associational",
+     "dynastic",
+     "divination",
+     "conforms",
+     "invocative",
+     "stimulus",
+     "distributional"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.107,
+    "words": [
+     "modernism",
+     "artsploitation",
+     "fragmental",
+     "provincialism",
+     "effervesce",
+     "periodicity",
+     "reflectivity",
+     "ethnographical",
+     "fiduciary",
+     "postmillennialism"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.087,
+    "words": [
+     "transformational",
+     "communitarian",
+     "excommunicative",
+     "intemperance",
+     "intermittence",
+     "dualism",
+     "subclinical",
+     "applicatory",
+     "superconductive",
+     "passivism"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.021,
+    "words": [
+     "monocular",
+     "essayist",
+     "isostatic",
+     "parenthetic",
+     "hyperphysical",
+     "telekinesis",
+     "plutocracy",
+     "diffraction",
+     "biographical",
+     "irradiate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.1,
+    "words": [
+     "pretrial",
+     "undergoing",
+     "reduplicate",
+     "materialize",
+     "lexicon",
+     "retexture",
+     "occlusion",
+     "fascinates",
+     "inhibit",
+     "fertilization"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.115,
+    "words": [
+     "autographical",
+     "cartographically",
+     "iconography",
+     "autogenesis",
+     "irradiance",
+     "condensation",
+     "irradiation",
+     "monogenesis",
+     "unstructured",
+     "consecration"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.111,
+    "words": [
+     "triplication",
+     "neuroimaging",
+     "disclamation",
+     "biosocial",
+     "ideography",
+     "dehumidification",
+     "lexicology",
+     "polycentric",
+     "synthetically",
+     "oceanographically"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "n_words": 304,
+  "avg_sentiment": -0.15,
+  "share_negative": 0.57,
+  "share_positive": 0.19,
+  "typical_words": [
+   "bagful",
+   "butchery",
+   "glittery",
+   "stringy",
+   "direful",
+   "dressy",
+   "scraggly",
+   "foamy",
+   "waxy",
+   "predatorily",
+   "satiny",
+   "flowery",
+   "thunderous",
+   "grimed",
+   "creaky",
+   "raggedy",
+   "broody",
+   "antsy",
+   "unheeded",
+   "wreaked",
+   "womanish",
+   "huskily",
+   "bugsy",
+   "warty",
+   "antiquely"
+  ],
+  "distinctive_common_words": [
+   "unruffled",
+   "trashy",
+   "candidly",
+   "gruffly",
+   "scruffy",
+   "unworriedly",
+   "grimy",
+   "meaty",
+   "hideously",
+   "lewdly",
+   "sordidly",
+   "stenchy",
+   "horridly",
+   "snarly",
+   "noxiously",
+   "plushy",
+   "crawly",
+   "grossly",
+   "limply",
+   "beefy"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 54,
+    "avg": -0.093,
+    "words": [
+     "glittery",
+     "ghostlike",
+     "bottlelike",
+     "antiquely",
+     "witchlike",
+     "womanish",
+     "shimmeringly",
+     "dustless",
+     "grimness",
+     "bladelike"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 38,
+    "avg": -0.185,
+    "words": [
+     "deviled",
+     "bugsy",
+     "horrid",
+     "taste",
+     "rattled",
+     "bobble",
+     "witchy",
+     "freakedout",
+     "amply",
+     "goofy"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 28,
+    "avg": -0.264,
+    "words": [
+     "direful",
+     "wrathful",
+     "thunderous",
+     "gristly",
+     "wretched",
+     "affectioned",
+     "tearful",
+     "baneful",
+     "eyeless",
+     "sexiest"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 27,
+    "avg": -0.067,
+    "words": [
+     "softy",
+     "boxy",
+     "thingy",
+     "bendy",
+     "summery",
+     "weighty",
+     "baggy",
+     "chesty",
+     "wheezy",
+     "smoochy"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": -0.154,
+    "words": [
+     "butchery",
+     "flowery",
+     "dressy",
+     "warty",
+     "dorkiest",
+     "ladleful",
+     "killifish",
+     "spongy",
+     "gushiness",
+     "whizzing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.144,
+    "words": [
+     "whaley",
+     "spiny",
+     "pigmy",
+     "kooky",
+     "charly",
+     "whitey",
+     "gaiety",
+     "slippy",
+     "limps",
+     "kingless"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.09,
+    "words": [
+     "fruity",
+     "touchy",
+     "unready",
+     "churchy",
+     "pearly",
+     "hobbled",
+     "schticky",
+     "damnations",
+     "homily",
+     "toughened"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.202,
+    "words": [
+     "rageful",
+     "predatorily",
+     "wittily",
+     "bagful",
+     "hurtless",
+     "actorly",
+     "gentlest",
+     "chillingly",
+     "rapacious",
+     "huskily"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.26,
+    "words": [
+     "broody",
+     "spicy",
+     "rewound",
+     "slutty",
+     "unworn",
+     "rotten",
+     "tarted",
+     "kilted",
+     "drippy",
+     "flaunty"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.088,
+    "words": [
+     "gravelled",
+     "ratty",
+     "drenched",
+     "creamed",
+     "balding",
+     "rudderless",
+     "gingerly",
+     "chickenfeed",
+     "pissesmeoff",
+     "raciness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.149,
+    "words": [
+     "sleepless",
+     "flameless",
+     "ironless",
+     "houseless",
+     "brushless",
+     "drowse",
+     "sinister",
+     "scanty",
+     "germy",
+     "breathless"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.261,
+    "words": [
+     "creaky",
+     "foamy",
+     "waxy",
+     "grouchy",
+     "curdled",
+     "squeakiness",
+     "scraggly",
+     "meatless",
+     "clownish",
+     "stingless"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.239,
+    "words": [
+     "stringy",
+     "vigorish",
+     "bulginess",
+     "wrinkled",
+     "tremulous",
+     "dullards",
+     "loutish",
+     "prone",
+     "halfpenny",
+     "sponged"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.04,
+    "words": [
+     "feudary",
+     "plethora",
+     "ruderal",
+     "twohy",
+     "gearless",
+     "happynewyear",
+     "spotless",
+     "slender",
+     "nerdy",
+     "wavy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "n_words": 719,
+  "avg_sentiment": 0.04,
+  "share_negative": 0.19,
+  "share_positive": 0.35,
+  "typical_words": [
+   "identify",
+   "somebody",
+   "rock",
+   "murderer",
+   "lute",
+   "ice",
+   "toe",
+   "sever",
+   "identified",
+   "toy",
+   "deli",
+   "emergency",
+   "air",
+   "characters",
+   "cat",
+   "flames",
+   "misarrange",
+   "wedge",
+   "teenage",
+   "steve",
+   "rain",
+   "hand",
+   "jacket",
+   "slash",
+   "unnamed"
+  ],
+  "distinctive_common_words": [
+   "nick",
+   "spencer",
+   "nobody",
+   "blazer",
+   "lowe",
+   "rescuer",
+   "emir",
+   "shack",
+   "rue",
+   "footman",
+   "guardsman",
+   "walker",
+   "whoever",
+   "hiker",
+   "nike",
+   "minster",
+   "gunsmith",
+   "brook",
+   "stoker",
+   "carter"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 60,
+    "avg": 0.048,
+    "words": [
+     "francisco",
+     "donald",
+     "cameo",
+     "phillip",
+     "grater",
+     "protester",
+     "commentator",
+     "voice",
+     "militiaman",
+     "caine"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 38,
+    "avg": 0.003,
+    "words": [
+     "murderer",
+     "cat",
+     "rock",
+     "nacho",
+     "skirt",
+     "prisoner",
+     "kathy",
+     "debrauwer",
+     "hem",
+     "steeple"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 35,
+    "avg": 0.138,
+    "words": [
+     "seal",
+     "protagonists",
+     "liquor",
+     "zealand",
+     "rain",
+     "marcus",
+     "amy",
+     "diver",
+     "shelter",
+     "geek"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 34,
+    "avg": -0.016,
+    "words": [
+     "misarrange",
+     "subzero",
+     "colander",
+     "homo",
+     "autumn",
+     "beeper",
+     "ascender",
+     "whodunit",
+     "hullaballoo",
+     "dispel"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 34,
+    "avg": -0.011,
+    "words": [
+     "lute",
+     "honourer",
+     "ox",
+     "erin",
+     "relievers",
+     "fiance",
+     "eee",
+     "derange",
+     "partake",
+     "usurp"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": 0.155,
+    "words": [
+     "planet",
+     "streetscape",
+     "rollerskate",
+     "mars",
+     "sidewalk",
+     "dancefloor",
+     "landmass",
+     "oceanfront",
+     "handclap",
+     "flattop"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": -0.022,
+    "words": [
+     "slash",
+     "screw",
+     "steve",
+     "wedge",
+     "walt",
+     "revolver",
+     "blowgun",
+     "crier",
+     "caps",
+     "trap"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 27,
+    "avg": 0.046,
+    "words": [
+     "harry",
+     "batman",
+     "pellet",
+     "jacket",
+     "spry",
+     "heir",
+     "dub",
+     "dumbwaiter",
+     "foeman",
+     "mug"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": 0.013,
+    "words": [
+     "ice",
+     "drip",
+     "reliever",
+     "teenage",
+     "helter",
+     "footballer",
+     "crisper",
+     "fastballs",
+     "sharks",
+     "yokel"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": 0.043,
+    "words": [
+     "gangs",
+     "thief",
+     "adventurers",
+     "tunes",
+     "rapers",
+     "finale",
+     "flex",
+     "sanders",
+     "awarder",
+     "tod"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": 0.048,
+    "words": [
+     "identify",
+     "char",
+     "rubbers",
+     "backseat",
+     "jane",
+     "alligator",
+     "carcass",
+     "crib",
+     "gere",
+     "anna"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": 0.099,
+    "words": [
+     "blouse",
+     "characters",
+     "sever",
+     "drips",
+     "rats",
+     "wallop",
+     "omega",
+     "injurer",
+     "tutu",
+     "quince"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": -0.028,
+    "words": [
+     "flames",
+     "barry",
+     "richard",
+     "brendan",
+     "seed",
+     "margaritas",
+     "chunk",
+     "sledgehammer",
+     "mayhem",
+     "zap"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.066,
+    "words": [
+     "gai",
+     "ga\u00ef",
+     "gil",
+     "ganja",
+     "joe",
+     "archer",
+     "undercover",
+     "\u00e9lan",
+     "elan",
+     "zings"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": 0.002,
+    "words": [
+     "deli",
+     "mile",
+     "seventeen",
+     "russell",
+     "glove",
+     "mane",
+     "tightened",
+     "harden",
+     "batting",
+     "longboat"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.032,
+    "words": [
+     "ole",
+     "foreigner",
+     "thelife",
+     "kafka",
+     "trojan",
+     "dotted",
+     "cretin",
+     "ochre",
+     "mousetrap",
+     "litter"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": -0.008,
+    "words": [
+     "toe",
+     "meander",
+     "unnamed",
+     "salma",
+     "shredder",
+     "walken",
+     "praiser",
+     "holly",
+     "picket",
+     "skim"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.081,
+    "words": [
+     "howard",
+     "adult",
+     "arm",
+     "lineate",
+     "olivier",
+     "cricket",
+     "arwen",
+     "tern",
+     "crouched",
+     "sail"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.071,
+    "words": [
+     "pet",
+     "pinion",
+     "deluge",
+     "koepp",
+     "deuce",
+     "cates",
+     "mote",
+     "mien",
+     "striped",
+     "hokum"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.061,
+    "words": [
+     "leon",
+     "somebody",
+     "quinn",
+     "raze",
+     "guillen",
+     "invaders",
+     "assaulter",
+     "bogdanovich",
+     "greg",
+     "avary"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.144,
+    "words": [
+     "reeker",
+     "lika",
+     "tsai",
+     "tinder",
+     "ayc",
+     "brogue",
+     "newlife",
+     "diviner",
+     "korean",
+     "daybreak"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.039,
+    "words": [
+     "klein",
+     "shadows",
+     "haute",
+     "kingdom",
+     "parolee",
+     "luther",
+     "spanish",
+     "jeans",
+     "parson",
+     "warsaw"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.146,
+    "words": [
+     "air",
+     "attire",
+     "windshield",
+     "imprint",
+     "trike",
+     "sideband",
+     "augmenter",
+     "alto",
+     "dirge",
+     "casts"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.047,
+    "words": [
+     "typist",
+     "destin",
+     "misgauge",
+     "readapt",
+     "identified",
+     "winter",
+     "denlopp",
+     "sharpshooting",
+     "shatter",
+     "burdener"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.023,
+    "words": [
+     "inferno",
+     "dooms",
+     "emergency",
+     "pants",
+     "outland",
+     "barebone",
+     "pruner",
+     "redline",
+     "partook",
+     "daybed"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.138,
+    "words": [
+     "david",
+     "tim",
+     "vincent",
+     "magi",
+     "toy",
+     "islander",
+     "wesley",
+     "michelle",
+     "bane",
+     "goldmember"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.087,
+    "words": [
+     "faces",
+     "rainbows",
+     "multitude",
+     "grows",
+     "fasting",
+     "wrists",
+     "cracks",
+     "dwelt",
+     "jitter",
+     "supremo"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.145,
+    "words": [
+     "coda",
+     "landfall",
+     "pacific",
+     "scotland",
+     "halo",
+     "ireland",
+     "hand",
+     "adventurer",
+     "slalom",
+     "hex"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.007,
+    "words": [
+     "hugh",
+     "panties",
+     "averts",
+     "yonder",
+     "sibling",
+     "menace",
+     "youngsters",
+     "thresh",
+     "blondes",
+     "scat"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.145,
+    "words": [
+     "origin",
+     "grist",
+     "latitude",
+     "trainspotting",
+     "netherworld",
+     "gasoline",
+     "locale",
+     "parlour",
+     "habitat",
+     "winding"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.056,
+    "words": [
+     "quake",
+     "kremlin",
+     "doomsdayer",
+     "kuras",
+     "blizzard",
+     "swordplay",
+     "turks",
+     "taco",
+     "easel",
+     "henry"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "n_words": 325,
+  "avg_sentiment": 0.05,
+  "share_negative": 0.22,
+  "share_positive": 0.35,
+  "typical_words": [
+   "medical",
+   "scientist",
+   "tissue",
+   "utopist",
+   "materiel",
+   "oration",
+   "constrictor",
+   "progenitor",
+   "myopic",
+   "seminal",
+   "cultist",
+   "infernal",
+   "neoclassic",
+   "vulcanic",
+   "synthetic",
+   "benedictory",
+   "psychiatry",
+   "foundational",
+   "therapist",
+   "penitential",
+   "polyphonic",
+   "amphetamine",
+   "basal",
+   "acid",
+   "tantalizer"
+  ],
+  "distinctive_common_words": [
+   "biochemical",
+   "pathology",
+   "nephrology",
+   "biochemistry",
+   "vesicular",
+   "cytology",
+   "antidiuretic",
+   "bioclimatic",
+   "phrenology",
+   "histology",
+   "biologic",
+   "reticulum",
+   "colloidal",
+   "diatomic",
+   "homeopathic",
+   "biomedical",
+   "alchemistic",
+   "biosynthetic",
+   "pneumatology",
+   "metaphase"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 56,
+    "avg": 0.04,
+    "words": [
+     "oration",
+     "infernal",
+     "foundational",
+     "tantalizer",
+     "jubilatory",
+     "liturgical",
+     "communion",
+     "spiritualist",
+     "radiate",
+     "semitone"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 47,
+    "avg": 0.005,
+    "words": [
+     "utopist",
+     "amphetamine",
+     "myopic",
+     "amphetamines",
+     "predetermine",
+     "dopamine",
+     "edema",
+     "kinesthetic",
+     "metamorphous",
+     "penitential"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": 0.017,
+    "words": [
+     "tissue",
+     "serum",
+     "plaque",
+     "congressionalist",
+     "urology",
+     "mythologist",
+     "cycloid",
+     "plutocrat",
+     "vacuolar",
+     "granular"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 27,
+    "avg": 0.128,
+    "words": [
+     "medical",
+     "scientist",
+     "infirmary",
+     "aspirator",
+     "nasturtium",
+     "radioscopic",
+     "nasturtiums",
+     "stereophonic",
+     "resin",
+     "criminologist"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.009,
+    "words": [
+     "reagent",
+     "embroider",
+     "ethereal",
+     "embroils",
+     "ordain",
+     "prudish",
+     "shrapnel",
+     "fossils",
+     "catholic",
+     "headstone"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.026,
+    "words": [
+     "isomer",
+     "acid",
+     "processional",
+     "tinwork",
+     "umbra",
+     "uranium",
+     "flagellant",
+     "brainwave",
+     "nurturer",
+     "bromides"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.117,
+    "words": [
+     "constrictor",
+     "astrologic",
+     "gastronomy",
+     "metastatic",
+     "antiquity",
+     "ultracentrifuge",
+     "extracellular",
+     "adjudicator",
+     "photomechanical",
+     "biomechanics"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.176,
+    "words": [
+     "genre",
+     "anagram",
+     "promethean",
+     "mythology",
+     "subspecies",
+     "molten",
+     "enticer",
+     "fraternizer",
+     "matrimony",
+     "gallivant"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.008,
+    "words": [
+     "juncture",
+     "granulation",
+     "paraplegic",
+     "dorsal",
+     "therapist",
+     "vivisectionist",
+     "dispersant",
+     "espousal",
+     "respiratory",
+     "alkalize"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.006,
+    "words": [
+     "cultist",
+     "vulcanic",
+     "geneticist",
+     "mimetic",
+     "sensory",
+     "benedictory",
+     "anesthetize",
+     "vitalizes",
+     "aquatically",
+     "lamentations"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.088,
+    "words": [
+     "prodigal",
+     "seminal",
+     "exhilarator",
+     "gestational",
+     "obstructionist",
+     "superluminal",
+     "immortalizer",
+     "postpartum",
+     "impinge",
+     "familial"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.053,
+    "words": [
+     "puncture",
+     "fiber",
+     "retinal",
+     "physique",
+     "vertebra",
+     "amalgam",
+     "flotation",
+     "moisture",
+     "vaudeville",
+     "dominatrix"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.069,
+    "words": [
+     "monofilament",
+     "progenitor",
+     "synthetic",
+     "cyclonal",
+     "neurosurgical",
+     "hypertonic",
+     "intravascular",
+     "electroluminescent",
+     "fluorination",
+     "hippocampus"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.102,
+    "words": [
+     "neoclassic",
+     "symphonic",
+     "neoclassicist",
+     "materiel",
+     "polyphonic",
+     "legionnaire",
+     "psychiatry",
+     "taxonomic",
+     "operetta",
+     "nonmagnetic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.053,
+    "words": [
+     "fusionist",
+     "basal",
+     "photonic",
+     "mortuary",
+     "geological",
+     "sunlight",
+     "metallurgy",
+     "vatican",
+     "emulsifier",
+     "mitochondrial"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "n_words": 242,
+  "avg_sentiment": -0.13,
+  "share_negative": 0.53,
+  "share_positive": 0.23,
+  "typical_words": [
+   "sensuality",
+   "sexiness",
+   "fabulousness",
+   "pleasantnesses",
+   "poetical",
+   "haughtiness",
+   "seductively",
+   "witlessness",
+   "heftiness",
+   "sentimentality",
+   "ruddiness",
+   "aloneness",
+   "sordidness",
+   "calmnesses",
+   "dreadfulness",
+   "fetishistic",
+   "jolliness",
+   "murderousness",
+   "pervertedness",
+   "unsoiled",
+   "unvisited",
+   "disorient",
+   "discontentment",
+   "ungainly",
+   "heartedness"
+  ],
+  "distinctive_common_words": [
+   "unsoundness",
+   "deviousness",
+   "godlikeness",
+   "illusiveness",
+   "amiableness",
+   "naughtiness",
+   "sensuousness",
+   "filthiness",
+   "wimpishness",
+   "effusiveness",
+   "aloofness",
+   "likableness",
+   "snootiness",
+   "pompousness",
+   "pensiveness",
+   "sexiness",
+   "noxiousness",
+   "unkindness",
+   "stubbiness",
+   "whimsicality"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 56,
+    "avg": -0.141,
+    "words": [
+     "sensuality",
+     "poetical",
+     "discontentment",
+     "disorient",
+     "addictive",
+     "heftiness",
+     "pornographically",
+     "intensely",
+     "festively",
+     "unstinting"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 46,
+    "avg": -0.125,
+    "words": [
+     "chasteness",
+     "hurriedness",
+     "festiveness",
+     "fastness",
+     "worshipfully",
+     "traumatized",
+     "courteous",
+     "blissfulness",
+     "seediness",
+     "straightness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 38,
+    "avg": -0.06,
+    "words": [
+     "unsoiled",
+     "ungainly",
+     "fabulousness",
+     "unfulfilled",
+     "healthful",
+     "unheralded",
+     "wistful",
+     "heartedness",
+     "unfishable",
+     "shakeable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": -0.237,
+    "words": [
+     "haughtiness",
+     "pleasantnesses",
+     "sexiness",
+     "sordidness",
+     "sentimentality",
+     "dreadfulness",
+     "bushiness",
+     "irritative",
+     "unvisited",
+     "pleasurableness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 28,
+    "avg": -0.067,
+    "words": [
+     "pervertedness",
+     "femaleness",
+     "erectable",
+     "gentlemanliness",
+     "tricksiness",
+     "uptightness",
+     "shynesses",
+     "shyness",
+     "queerness",
+     "artful"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.154,
+    "words": [
+     "grisliness",
+     "grievousness",
+     "irreligious",
+     "gratuitous",
+     "witlessness",
+     "ruddiness",
+     "fetishistic",
+     "irritability",
+     "liberalistic",
+     "tastefulness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.032,
+    "words": [
+     "exhilarant",
+     "unoriginal",
+     "unstained",
+     "unhesitant",
+     "exuberance",
+     "exquisiteness",
+     "atypically",
+     "outlandishness",
+     "unlikelihood",
+     "obsessiveness"
+    ]
+   },
+   {
+    "kind": "ending",
+    "size": 12,
+    "avg": -0.245,
+    "words": [
+     "needlessness",
+     "pushiness",
+     "stodginess",
+     "comfortableness",
+     "morbidness",
+     "roguishness",
+     "deferent",
+     "nippiness",
+     "namelessness",
+     "unbothered"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "n_words": 312,
+  "avg_sentiment": 0.0,
+  "share_negative": 0.27,
+  "share_positive": 0.26,
+  "typical_words": [
+   "shaker",
+   "bird",
+   "reefer",
+   "screamer",
+   "cocker",
+   "chatterer",
+   "spanker",
+   "king",
+   "fogger",
+   "bogeyman",
+   "raptor",
+   "giggler",
+   "roadman",
+   "pounce",
+   "bargeman",
+   "shedder",
+   "desirer",
+   "gazer",
+   "hitchhiker",
+   "partyer",
+   "yardman",
+   "anchorman",
+   "rooster",
+   "bunny",
+   "cougher"
+  ],
+  "distinctive_common_words": [
+   "woodsman",
+   "birdman",
+   "cobbler",
+   "tugger",
+   "boatman",
+   "hammerer",
+   "ranchman",
+   "haunter",
+   "boater",
+   "hiker",
+   "blazer",
+   "bagger",
+   "rifleman",
+   "walkman",
+   "woodman",
+   "deerstalker",
+   "shackler",
+   "winder",
+   "ferryman",
+   "guardsman"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 52,
+    "avg": -0.002,
+    "words": [
+     "bird",
+     "shedder",
+     "desirer",
+     "bunny",
+     "hallow",
+     "daisy",
+     "slug",
+     "beckoner",
+     "cairn",
+     "iceman"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": -0.065,
+    "words": [
+     "tallow",
+     "eddie",
+     "thunder",
+     "mick",
+     "flurry",
+     "gilmore",
+     "stile",
+     "bullhorn",
+     "gallop",
+     "chaiken"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.127,
+    "words": [
+     "pounce",
+     "guzzler",
+     "goose",
+     "tattler",
+     "hitchhiker",
+     "bogeyman",
+     "macaw",
+     "teetotaler",
+     "flail",
+     "rocky"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.002,
+    "words": [
+     "destroyer",
+     "pender",
+     "grazer",
+     "whisperer",
+     "courtier",
+     "sword",
+     "wick",
+     "gifford",
+     "ted",
+     "strand"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.081,
+    "words": [
+     "king",
+     "sportsman",
+     "hardener",
+     "sheik",
+     "fumbler",
+     "boogie",
+     "bullfighters",
+     "jaywalker",
+     "holler",
+     "charlie"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.071,
+    "words": [
+     "pony",
+     "misspeak",
+     "thistledown",
+     "pussycat",
+     "flunker",
+     "hickey",
+     "poppy",
+     "bellows",
+     "salton",
+     "boatswain"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.072,
+    "words": [
+     "chatterer",
+     "gazer",
+     "mobster",
+     "outfitter",
+     "bricklayer",
+     "patrolman",
+     "coachman",
+     "lounger",
+     "landsman",
+     "paperboy"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.113,
+    "words": [
+     "shaker",
+     "bargeman",
+     "bugler",
+     "boogieman",
+     "garbler",
+     "screamer",
+     "anchorman",
+     "spanker",
+     "yardman",
+     "pryor"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.155,
+    "words": [
+     "songster",
+     "tribesman",
+     "rorschach",
+     "glazer",
+     "goldfinch",
+     "blackbird",
+     "fodder",
+     "squatter",
+     "oilman",
+     "judd"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.082,
+    "words": [
+     "shopper",
+     "mcdowell",
+     "walker",
+     "spencer",
+     "dasher",
+     "eagle",
+     "birdwatcher",
+     "vacationer",
+     "rue",
+     "footlocker"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.088,
+    "words": [
+     "roadman",
+     "moneyman",
+     "partyer",
+     "tucker",
+     "soldier",
+     "paddock",
+     "debuter",
+     "popgun",
+     "jailbird",
+     "tugboat"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.015,
+    "words": [
+     "cocker",
+     "rooster",
+     "giggler",
+     "cougher",
+     "johnny",
+     "pukka",
+     "johnnie",
+     "swank",
+     "plucker",
+     "nicks"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.087,
+    "words": [
+     "reefer",
+     "hellcat",
+     "fogger",
+     "greengrocer",
+     "gopher",
+     "clubfeet",
+     "nightcap",
+     "marshland",
+     "washer",
+     "longhouse"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.006,
+    "words": [
+     "gunfighter",
+     "veteran",
+     "sable",
+     "warden",
+     "jet",
+     "colt",
+     "george",
+     "ransacks",
+     "saber",
+     "jones"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.123,
+    "words": [
+     "ryder",
+     "palmer",
+     "wing",
+     "mccann",
+     "heather",
+     "pressman",
+     "wells",
+     "doles",
+     "ravine",
+     "cabana"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.038,
+    "words": [
+     "rockstar",
+     "named",
+     "lime",
+     "warrior",
+     "wildfire",
+     "boondocks",
+     "rowboat",
+     "margarita",
+     "screamers",
+     "head"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.029,
+    "words": [
+     "heaver",
+     "torpedo",
+     "bidet",
+     "stormbound",
+     "kaige",
+     "tron",
+     "mum",
+     "merman",
+     "stopper",
+     "firebug"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "n_words": 241,
+  "avg_sentiment": 0.01,
+  "share_negative": 0.27,
+  "share_positive": 0.29,
+  "typical_words": [
+   "clean",
+   "murdered",
+   "champion",
+   "prize",
+   "tu",
+   "answered",
+   "another",
+   "d",
+   "three",
+   "nit",
+   "boys",
+   "who",
+   "nub",
+   "ne",
+   "er",
+   "stuff",
+   "kiss",
+   "choices",
+   "my",
+   "ffs",
+   "refer",
+   "perfect",
+   "covered",
+   "seven",
+   "bona"
+  ],
+  "distinctive_common_words": [
+   "deal",
+   "buy",
+   "grabbed",
+   "kk",
+   "key",
+   "offer",
+   "atm",
+   "bought",
+   "total",
+   "wonk",
+   "shoot",
+   "buying",
+   "ty",
+   "gt",
+   "late",
+   "bro",
+   "sold",
+   "fck",
+   "update",
+   "sale"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 33,
+    "avg": -0.032,
+    "words": [
+     "clean",
+     "murdered",
+     "bona",
+     "kiss",
+     "girlfriend",
+     "fro",
+     "hob",
+     "fad",
+     "hoe",
+     "smashing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": 0.092,
+    "words": [
+     "fueled",
+     "three",
+     "wrecks",
+     "sped",
+     "perfect",
+     "wanting",
+     "scream",
+     "burst",
+     "showbiz",
+     "emptied"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": 0.02,
+    "words": [
+     "prize",
+     "tu",
+     "paged",
+     "auld",
+     "commenter",
+     "nbd",
+     "rivals",
+     "fir",
+     "epics",
+     "mark"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 26,
+    "avg": -0.014,
+    "words": [
+     "choices",
+     "thirty",
+     "trip",
+     "m",
+     "le",
+     "rev",
+     "lading",
+     "crammed",
+     "age",
+     "sept"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": -0.017,
+    "words": [
+     "answered",
+     "another",
+     "hurry",
+     "minutes",
+     "timed",
+     "asks",
+     "five",
+     "removed",
+     "missing",
+     "refer"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.011,
+    "words": [
+     "rear",
+     "covered",
+     "stakes",
+     "hunting",
+     "seven",
+     "partner",
+     "ad",
+     "nub",
+     "flip",
+     "across"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.009,
+    "words": [
+     "four",
+     "pairing",
+     "fifth",
+     "eighth",
+     "holdout",
+     "lockup",
+     "breaks",
+     "downrange",
+     "relegated",
+     "reunions"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.053,
+    "words": [
+     "nit",
+     "my",
+     "mew",
+     "ffs",
+     "stuff",
+     "caw",
+     "er",
+     "fwb",
+     "boys",
+     "who"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.05,
+    "words": [
+     "punch",
+     "smashup",
+     "daunt",
+     "brunt",
+     "gamer",
+     "cracked",
+     "kin",
+     "yearn",
+     "tit",
+     "curry"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.035,
+    "words": [
+     "champion",
+     "veer",
+     "struggler",
+     "seer",
+     "payee",
+     "reid",
+     "tackle",
+     "madden",
+     "thieves",
+     "starts"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.011,
+    "words": [
+     "d",
+     "ne",
+     "new",
+     "low",
+     "served",
+     "hook",
+     "surefire",
+     "sweep",
+     "ken",
+     "notified"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.013,
+    "words": [
+     "speck",
+     "quip",
+     "plat",
+     "answerer",
+     "stills",
+     "rename",
+     "spoke",
+     "nba",
+     "misfire",
+     "recommend"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "n_words": 177,
+  "avg_sentiment": -0.05,
+  "share_negative": 0.32,
+  "share_positive": 0.25,
+  "typical_words": [
+   "minutiae",
+   "parasite",
+   "plasticine",
+   "fibrous",
+   "anomie",
+   "xanthium",
+   "adenoid",
+   "antiglare",
+   "fluorine",
+   "protozoan",
+   "chemo",
+   "rhinestone",
+   "turmeric",
+   "fibroid",
+   "flutist",
+   "supercilious",
+   "labyrinthine",
+   "pronuclear",
+   "latrines",
+   "erratum",
+   "ectopic",
+   "benzyl",
+   "bimodal",
+   "cattaneo",
+   "proteus"
+  ],
+  "distinctive_common_words": [
+   "geranium",
+   "gloriole",
+   "biochemical",
+   "metaphase",
+   "hematite",
+   "glorioles",
+   "euphonium",
+   "alkaloid",
+   "hydrosulfide",
+   "chloroplast",
+   "antidiuretic",
+   "malarial",
+   "adenoid",
+   "antipasto",
+   "triglyceride",
+   "lactase",
+   "bronchiole",
+   "serotoxin",
+   "parathyroid",
+   "psoriasis"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 51,
+    "avg": -0.017,
+    "words": [
+     "benzyl",
+     "crust",
+     "trifle",
+     "animaton",
+     "humanoid",
+     "proteus",
+     "citrine",
+     "protuberant",
+     "fossil",
+     "mutilator"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 34,
+    "avg": -0.065,
+    "words": [
+     "chemo",
+     "palpation",
+     "septum",
+     "cattaneo",
+     "pronuclear",
+     "plutonic",
+     "thesauri",
+     "rhinestone",
+     "vagabondism",
+     "almodovar"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.133,
+    "words": [
+     "adenoid",
+     "ectopic",
+     "lesions",
+     "fibroid",
+     "myocardium",
+     "silica",
+     "supercilious",
+     "rockumentary",
+     "sulphuric",
+     "hypophosphate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": -0.051,
+    "words": [
+     "antiglare",
+     "flutist",
+     "sandlerian",
+     "anomie",
+     "bimodal",
+     "mannequin",
+     "amethyst",
+     "melatonin",
+     "floriculturist",
+     "thiamine"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": -0.217,
+    "words": [
+     "parasite",
+     "minutiae",
+     "xanthium",
+     "fibrous",
+     "hominoid",
+     "eczema",
+     "amoeba",
+     "turmeric",
+     "grossularite",
+     "epidermis"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.052,
+    "words": [
+     "protozoan",
+     "bisulphate",
+     "alkaline",
+     "sulphate",
+     "erratum",
+     "spermatozoid",
+     "retinoid",
+     "symposia",
+     "bioscopy",
+     "ectoplasm"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.031,
+    "words": [
+     "plasticine",
+     "poinsettia",
+     "blistery",
+     "cystitis",
+     "creatinine",
+     "floral",
+     "fuchsia",
+     "sarcoma",
+     "pillowcase",
+     "samsonite"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.117,
+    "words": [
+     "glorifier",
+     "scintilla",
+     "fluorine",
+     "uvula",
+     "rhododendron",
+     "lactase",
+     "latrines",
+     "herbal",
+     "labyrinthine",
+     "watercolorist"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "n_words": 257,
+  "avg_sentiment": -0.01,
+  "share_negative": 0.4,
+  "share_positive": 0.4,
+  "typical_words": [
+   "admirations",
+   "admiration",
+   "destroying",
+   "unwritten",
+   "enthused",
+   "gooding",
+   "victimized",
+   "painstaking",
+   "averted",
+   "thoroughly",
+   "powerful",
+   "caused",
+   "envied",
+   "believing",
+   "victimised",
+   "discarded",
+   "motivated",
+   "manageably",
+   "exhausting",
+   "attitude",
+   "undetected",
+   "detailed",
+   "resounding",
+   "remark",
+   "victimizes"
+  ],
+  "distinctive_common_words": [
+   "ineptly",
+   "unjustly",
+   "untrue",
+   "responsibly",
+   "complain",
+   "encouraging",
+   "resentfully",
+   "deceiving",
+   "complaining",
+   "blamefully",
+   "retaliate",
+   "reassurances",
+   "discourage",
+   "disastrously",
+   "complains",
+   "discourages",
+   "blamelessly",
+   "suckered",
+   "disastrous",
+   "impartially"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 46,
+    "avg": 0.093,
+    "words": [
+     "believing",
+     "detailed",
+     "unwritten",
+     "believes",
+     "acknowledges",
+     "according",
+     "motivated",
+     "assured",
+     "inspiring",
+     "whence"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": 0.097,
+    "words": [
+     "admirations",
+     "admiration",
+     "envied",
+     "enthused",
+     "appreciable",
+     "checkable",
+     "unrequited",
+     "resounding",
+     "uncontested",
+     "desiring"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": -0.213,
+    "words": [
+     "missive",
+     "insomuch",
+     "derision",
+     "bastardising",
+     "unguarded",
+     "victimized",
+     "harm",
+     "worriment",
+     "unscripted",
+     "shiftily"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 28,
+    "avg": -0.043,
+    "words": [
+     "emotionally",
+     "victimised",
+     "forced",
+     "undetected",
+     "damaging",
+     "forewarned",
+     "feigned",
+     "fooling",
+     "passable",
+     "mindset"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": -0.123,
+    "words": [
+     "thoroughly",
+     "misapprehend",
+     "unflagging",
+     "plaguing",
+     "unmet",
+     "undeclared",
+     "opposite",
+     "defuses",
+     "immoderately",
+     "being"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.06,
+    "words": [
+     "painstaking",
+     "faithful",
+     "companionship",
+     "incur",
+     "writhe",
+     "grueling",
+     "suretyship",
+     "relies",
+     "smoothly",
+     "abide"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.132,
+    "words": [
+     "criticised",
+     "gooding",
+     "tremendous",
+     "outshine",
+     "attitude",
+     "ranting",
+     "courtesy",
+     "enjoyed",
+     "squabbling",
+     "goodnews"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.073,
+    "words": [
+     "fuming",
+     "outbursts",
+     "goodmorning",
+     "furiously",
+     "snubbing",
+     "delude",
+     "unplumbed",
+     "frequent",
+     "glaring",
+     "neatly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.272,
+    "words": [
+     "victimizes",
+     "victimizing",
+     "victimise",
+     "assaulting",
+     "destroying",
+     "gunmanship",
+     "exhausting",
+     "remark",
+     "defraud",
+     "relive"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.007,
+    "words": [
+     "caused",
+     "stunned",
+     "unset",
+     "darings",
+     "smuggled",
+     "amateurish",
+     "freehanded",
+     "unboxed",
+     "portrayed",
+     "pouting"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.097,
+    "words": [
+     "occurred",
+     "ceased",
+     "reclaimable",
+     "faulting",
+     "warrantable",
+     "honouring",
+     "generally",
+     "requital",
+     "midcourse",
+     "setback"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.046,
+    "words": [
+     "powerful",
+     "overrunning",
+     "unstrung",
+     "adage",
+     "succumbing",
+     "backstory",
+     "rekindles",
+     "refuse",
+     "appreciative",
+     "rejections"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "n_words": 444,
+  "avg_sentiment": 0.1,
+  "share_negative": 0.11,
+  "share_positive": 0.4,
+  "typical_words": [
+   "league",
+   "phone",
+   "spaceship",
+   "cruiser",
+   "rocket",
+   "painted",
+   "councilor",
+   "grandfather",
+   "purse",
+   "doors",
+   "galaxy",
+   "torch",
+   "nightclub",
+   "robe",
+   "trivia",
+   "lap",
+   "backwater",
+   "redbrick",
+   "cloud",
+   "rodeo",
+   "sprayer",
+   "logo",
+   "hooker",
+   "batterer",
+   "baseball"
+  ],
+  "distinctive_common_words": [
+   "astrodome",
+   "minibus",
+   "pavilion",
+   "headquarters",
+   "depot",
+   "drillmaster",
+   "stagecoach",
+   "junkyard",
+   "speedway",
+   "wheelhouse",
+   "minivan",
+   "beachfront",
+   "walmart",
+   "brickyard",
+   "boatyard",
+   "jeep",
+   "shorefront",
+   "concourse",
+   "motorhome",
+   "doorstop"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 34,
+    "avg": 0.06,
+    "words": [
+     "freighter",
+     "rendezvous",
+     "lieutenant",
+     "wharf",
+     "cannon",
+     "van",
+     "enveloper",
+     "downwind",
+     "soldiers",
+     "quay"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 33,
+    "avg": 0.108,
+    "words": [
+     "doors",
+     "agent",
+     "makers",
+     "nightclub",
+     "washington",
+     "punchboard",
+     "gadget",
+     "linux",
+     "bookseller",
+     "bin"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 32,
+    "avg": -0.03,
+    "words": [
+     "batterer",
+     "rocket",
+     "dueler",
+     "cruiser",
+     "kirk",
+     "bart",
+     "bier",
+     "davis",
+     "sharpener",
+     "bomber"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": 0.075,
+    "words": [
+     "flashgun",
+     "redbrick",
+     "torch",
+     "fastener",
+     "male",
+     "flashbulb",
+     "bicycler",
+     "swiper",
+     "mahjong",
+     "mayor"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": 0.012,
+    "words": [
+     "bedroom",
+     "penthouse",
+     "blank",
+     "sink",
+     "teens",
+     "valve",
+     "surf",
+     "movingon",
+     "wrestling",
+     "ingress"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": 0.114,
+    "words": [
+     "barbecue",
+     "mtv",
+     "paul",
+     "gulf",
+     "alabama",
+     "barrage",
+     "fireplace",
+     "arthur",
+     "concert",
+     "portage"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": 0.079,
+    "words": [
+     "racecar",
+     "doom",
+     "sprocket",
+     "supercar",
+     "cartwheel",
+     "plate",
+     "shaft",
+     "assassin",
+     "novak",
+     "hills"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.206,
+    "words": [
+     "baseball",
+     "pennant",
+     "purse",
+     "sportswriter",
+     "wizard",
+     "philadelphia",
+     "pique",
+     "workboat",
+     "island",
+     "snowboarding"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.158,
+    "words": [
+     "legislator",
+     "seating",
+     "hardcover",
+     "mural",
+     "presenter",
+     "inspector",
+     "floats",
+     "salespeople",
+     "doorway",
+     "arcane"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.12,
+    "words": [
+     "republic",
+     "distillery",
+     "siegel",
+     "abode",
+     "ambassador",
+     "tunis",
+     "locomotive",
+     "wright",
+     "oil",
+     "caretakers"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 17,
+    "avg": 0.075,
+    "words": [
+     "robe",
+     "pamela",
+     "archibald",
+     "sentinel",
+     "goldberg",
+     "splay",
+     "underground",
+     "frisbee",
+     "guesthouse",
+     "classman"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.164,
+    "words": [
+     "cyndi",
+     "waterfront",
+     "castles",
+     "inlay",
+     "assort",
+     "food",
+     "shutter",
+     "gubernatorial",
+     "heavyweights",
+     "moore"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.17,
+    "words": [
+     "cloud",
+     "carousel",
+     "toys",
+     "limousine",
+     "atlantic",
+     "blight",
+     "chronicles",
+     "bing",
+     "flashlight",
+     "grandparents"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.156,
+    "words": [
+     "dayroom",
+     "aurora",
+     "torchlight",
+     "councilor",
+     "tube",
+     "corkboard",
+     "laborer",
+     "bedrail",
+     "earthlight",
+     "doorframe"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.109,
+    "words": [
+     "parkway",
+     "tarmac",
+     "tnt",
+     "vulcan",
+     "cavalry",
+     "sandbox",
+     "hatch",
+     "eraser",
+     "inkwell",
+     "karate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.068,
+    "words": [
+     "ranker",
+     "profiteers",
+     "trunk",
+     "marquis",
+     "tanker",
+     "battalion",
+     "boxcar",
+     "vaulted",
+     "morgan",
+     "added"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.165,
+    "words": [
+     "lap",
+     "galaxy",
+     "hovel",
+     "yacht",
+     "lea",
+     "fml",
+     "decliner",
+     "assister",
+     "saga",
+     "polo"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.045,
+    "words": [
+     "bands",
+     "defectors",
+     "empire",
+     "protestors",
+     "arrestor",
+     "cubic",
+     "bowls",
+     "emirate",
+     "kapur",
+     "gigabyte"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.107,
+    "words": [
+     "league",
+     "phone",
+     "smackdown",
+     "slam",
+     "midway",
+     "playstation",
+     "slc",
+     "nationwide",
+     "backlist",
+     "homeowner"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.095,
+    "words": [
+     "suitor",
+     "sprayer",
+     "tripod",
+     "helmet",
+     "councilman",
+     "subway",
+     "warlock",
+     "floodlight",
+     "tosca",
+     "rollers"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.116,
+    "words": [
+     "logo",
+     "painted",
+     "airplane",
+     "sedan",
+     "navigator",
+     "wireframe",
+     "hotplate",
+     "handless",
+     "encamp",
+     "firstworldprobs"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.131,
+    "words": [
+     "breadwinner",
+     "grandfather",
+     "trivia",
+     "gulch",
+     "crammer",
+     "freebee",
+     "minions",
+     "dowse",
+     "claude",
+     "christine"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.188,
+    "words": [
+     "micro",
+     "fingerboard",
+     "micron",
+     "wafer",
+     "spaceship",
+     "stove",
+     "kmart",
+     "quizzer",
+     "sheath",
+     "festival"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "n_words": 394,
+  "avg_sentiment": 0.11,
+  "share_negative": 0.13,
+  "share_positive": 0.44,
+  "typical_words": [
+   "animated",
+   "letters",
+   "demonstrator",
+   "illuminated",
+   "orgies",
+   "theme",
+   "steelwork",
+   "homeworker",
+   "electric",
+   "earth",
+   "bathroom",
+   "collective",
+   "interloper",
+   "clockwork",
+   "warp",
+   "things",
+   "chatter",
+   "cinematic",
+   "focal",
+   "averter",
+   "produced",
+   "colleagues",
+   "encounters",
+   "agitator",
+   "mortifier"
+  ],
+  "distinctive_common_words": [
+   "planetarium",
+   "observatory",
+   "illustrator",
+   "workshop",
+   "panel",
+   "aegis",
+   "spectrometer",
+   "surveyor",
+   "geometer",
+   "blender",
+   "orchestrator",
+   "guideboard",
+   "archivist",
+   "facility",
+   "surveying",
+   "pyramid",
+   "conservatory",
+   "portico",
+   "architecture",
+   "subcommittee"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 47,
+    "avg": 0.155,
+    "words": [
+     "illuminated",
+     "earth",
+     "collective",
+     "defendant",
+     "lighting",
+     "steelwork",
+     "acronym",
+     "elucidator",
+     "bible",
+     "synopsis"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 40,
+    "avg": 0.18,
+    "words": [
+     "traveller",
+     "continental",
+     "orbs",
+     "mortifier",
+     "artists",
+     "ballroom",
+     "telesales",
+     "clasp",
+     "greece",
+     "countryside"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": 0.051,
+    "words": [
+     "agitator",
+     "glamours",
+     "embitter",
+     "reigen",
+     "tempo",
+     "awakening",
+     "demolitionist",
+     "exalter",
+     "ignites",
+     "orlean"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": 0.011,
+    "words": [
+     "combustion",
+     "captivator",
+     "infusion",
+     "separator",
+     "clatter",
+     "dilutes",
+     "orient",
+     "lettering",
+     "artifact",
+     "turbulent"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": 0.163,
+    "words": [
+     "conjoin",
+     "interloper",
+     "assemblage",
+     "produced",
+     "repairment",
+     "carving",
+     "motorize",
+     "prearrange",
+     "patronage",
+     "televise"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 22,
+    "avg": 0.129,
+    "words": [
+     "audio",
+     "homeworker",
+     "filmmakers",
+     "theaters",
+     "appliances",
+     "stateroom",
+     "telecommuter",
+     "businesspeople",
+     "mixer",
+     "codex"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 20,
+    "avg": 0.103,
+    "words": [
+     "letters",
+     "orgies",
+     "evangelist",
+     "elaborator",
+     "vendetta",
+     "exodus",
+     "kubrick",
+     "lear",
+     "insinuator",
+     "envier"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": 0.108,
+    "words": [
+     "chatter",
+     "spectator",
+     "things",
+     "encounters",
+     "colleagues",
+     "cinematic",
+     "type",
+     "cooling",
+     "blog",
+     "warfares"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.062,
+    "words": [
+     "hallway",
+     "stairwell",
+     "pictogram",
+     "showground",
+     "android",
+     "uppermost",
+     "fingerprint",
+     "probe",
+     "bitmap",
+     "salle"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": 0.118,
+    "words": [
+     "radiant",
+     "warp",
+     "radiants",
+     "vacuum",
+     "clatterer",
+     "casting",
+     "paints",
+     "magnet",
+     "planets",
+     "glue"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.094,
+    "words": [
+     "pedestal",
+     "abdicator",
+     "energise",
+     "cantor",
+     "imam",
+     "canal",
+     "punctuator",
+     "degreaser",
+     "audacity",
+     "biography"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.188,
+    "words": [
+     "animated",
+     "floating",
+     "baptized",
+     "individual",
+     "memoire",
+     "walking",
+     "dishwashing",
+     "woodcutting",
+     "liberty",
+     "prestige"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.218,
+    "words": [
+     "outpour",
+     "honoraria",
+     "choir",
+     "bathroom",
+     "wreath",
+     "moon",
+     "peacemakers",
+     "hydro",
+     "lacework",
+     "bartlett"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.125,
+    "words": [
+     "eclipses",
+     "clockwork",
+     "interlay",
+     "backdrop",
+     "debris",
+     "gymnastics",
+     "gamma",
+     "billiards",
+     "ion",
+     "statue"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.088,
+    "words": [
+     "averter",
+     "perforator",
+     "engorge",
+     "dominator",
+     "attics",
+     "phrasemaker",
+     "centermost",
+     "screenwriters",
+     "webserver",
+     "electromotor"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.041,
+    "words": [
+     "brocade",
+     "proliferator",
+     "archrival",
+     "counterseal",
+     "sect",
+     "metalwork",
+     "reactor",
+     "histogram",
+     "resuscitator",
+     "genealogical"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.087,
+    "words": [
+     "demonstrator",
+     "duplicator",
+     "supervisee",
+     "electric",
+     "provocateur",
+     "crownwork",
+     "rehearsal",
+     "depths",
+     "nonprofit",
+     "symbol"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": -0.024,
+    "words": [
+     "focal",
+     "displacer",
+     "parmentier",
+     "entrapper",
+     "rubble",
+     "underfloor",
+     "spin",
+     "aura",
+     "sixtieth",
+     "leafing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": -0.001,
+    "words": [
+     "guerrilla",
+     "erode",
+     "theme",
+     "nightfall",
+     "advent",
+     "gestapo",
+     "foil",
+     "impel",
+     "diocese",
+     "heating"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "n_words": 147,
+  "avg_sentiment": -0.09,
+  "share_negative": 0.54,
+  "share_positive": 0.35,
+  "typical_words": [
+   "fabulously",
+   "sorrowfully",
+   "spectacularly",
+   "tactfully",
+   "sportily",
+   "untowardly",
+   "fitfully",
+   "awfully",
+   "unrightfully",
+   "wishfully",
+   "frighteningly",
+   "lustily",
+   "lustfully",
+   "willfully",
+   "rightly",
+   "godlessly",
+   "straightly",
+   "scarily",
+   "preciously",
+   "thoughtlessly",
+   "graciously",
+   "handily",
+   "soberly",
+   "truthfully",
+   "stridently"
+  ],
+  "distinctive_common_words": [
+   "insanely",
+   "awfully",
+   "hilariously",
+   "shamefully",
+   "brilliantly",
+   "watchfully",
+   "fabulously",
+   "goodly",
+   "wonderfully",
+   "awesomely",
+   "ridiculously",
+   "savagely",
+   "graciously",
+   "artfully",
+   "pitifully",
+   "disgustingly",
+   "charmingly",
+   "excellently",
+   "ungratefully",
+   "dearly"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": -0.273,
+    "words": [
+     "scarily",
+     "thoughtlessly",
+     "haughtily",
+     "headily",
+     "bawdily",
+     "lustfully",
+     "wrongfully",
+     "churlishly",
+     "staggeringly",
+     "tearfully"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 30,
+    "avg": -0.052,
+    "words": [
+     "handily",
+     "tirelessly",
+     "brainlessly",
+     "potently",
+     "severely",
+     "heinously",
+     "jazzily",
+     "allowably",
+     "threateningly",
+     "parentally"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 21,
+    "avg": -0.139,
+    "words": [
+     "lustily",
+     "joylessly",
+     "stridently",
+     "heartlessly",
+     "stingily",
+     "laudably",
+     "treacherously",
+     "amusedly",
+     "mercifully",
+     "unbeatable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.209,
+    "words": [
+     "tactfully",
+     "unrightfully",
+     "embarrassingly",
+     "foolhardily",
+     "untowardly",
+     "unhappily",
+     "outrageously",
+     "innocently",
+     "soberly",
+     "bashfully"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.087,
+    "words": [
+     "wishfully",
+     "fitfully",
+     "willfully",
+     "truthfully",
+     "rightly",
+     "forgetfully",
+     "sportily",
+     "knowingly",
+     "spectacularly",
+     "worriedly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.196,
+    "words": [
+     "fabulously",
+     "awfully",
+     "sorrowfully",
+     "graciously",
+     "frighteningly",
+     "preciously",
+     "strikingly",
+     "disgracefully",
+     "giddily",
+     "suavely"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": 0.376,
+    "words": [
+     "tremendously",
+     "magnificently",
+     "marvelously",
+     "fruitfully",
+     "straightly",
+     "joyfully",
+     "trickly",
+     "admittedly",
+     "dolefully",
+     "smartly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "n_words": 113,
+  "avg_sentiment": 0.12,
+  "share_negative": 0.03,
+  "share_positive": 0.36,
+  "typical_words": [
+   "spatial",
+   "artwork",
+   "surface",
+   "sculpture",
+   "procedural",
+   "environments",
+   "canvas",
+   "internist",
+   "geometrical",
+   "placemat",
+   "confiner",
+   "archaeological",
+   "fractal",
+   "hexahedral",
+   "astronomy",
+   "cinematography",
+   "archaeologist",
+   "paleographer",
+   "geotropic",
+   "scribe",
+   "reflector",
+   "choreograph",
+   "hectogram",
+   "polymer",
+   "incinerator"
+  ],
+  "distinctive_common_words": [
+   "geochemistry",
+   "microscope",
+   "lithography",
+   "microscopy",
+   "spectrometer",
+   "illustrator",
+   "geochemical",
+   "geographer",
+   "chronograph",
+   "heliographer",
+   "geometry",
+   "photometry",
+   "spectrometry",
+   "geometer",
+   "polygonal",
+   "geophysics",
+   "aerographic",
+   "radiometry",
+   "geomagnetic",
+   "photometric"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 31,
+    "avg": 0.099,
+    "words": [
+     "hexahedral",
+     "artwork",
+     "internist",
+     "placemat",
+     "foyer",
+     "seminary",
+     "hexahedron",
+     "mausoleum",
+     "confiner",
+     "scribe"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": 0.117,
+    "words": [
+     "reflector",
+     "condenser",
+     "surface",
+     "incinerator",
+     "saturator",
+     "canvas",
+     "microvolt",
+     "microform",
+     "geotropic",
+     "hectogram"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.137,
+    "words": [
+     "spatial",
+     "environments",
+     "hierarchic",
+     "hierarchically",
+     "geographic",
+     "constructer",
+     "geometrical",
+     "subjects",
+     "constructor",
+     "choreograph"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": 0.099,
+    "words": [
+     "procedural",
+     "autographic",
+     "corpus",
+     "geostatic",
+     "isograph",
+     "startlements",
+     "autocrat",
+     "glossary",
+     "electrograph",
+     "practitioners"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 15,
+    "avg": 0.138,
+    "words": [
+     "holographic",
+     "astronomy",
+     "compound",
+     "typographer",
+     "synthesizer",
+     "depolarizer",
+     "archaeological",
+     "historiographer",
+     "stereography",
+     "molecular"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 12,
+    "avg": 0.12,
+    "words": [
+     "sculpture",
+     "archaeologist",
+     "paleographer",
+     "graphologist",
+     "polymer",
+     "petroleum",
+     "electrochemist",
+     "fractal",
+     "thermometer",
+     "dodecahedron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "n_words": 348,
+  "avg_sentiment": -0.11,
+  "share_negative": 0.53,
+  "share_positive": 0.3,
+  "typical_words": [
+   "indiscernible",
+   "impenetrable",
+   "unconstructed",
+   "unfermented",
+   "indiscoverable",
+   "measurelessly",
+   "indisputably",
+   "unexploited",
+   "enviably",
+   "defensible",
+   "disconcertingly",
+   "exasperatingly",
+   "unelectable",
+   "unsatisfying",
+   "incongruence",
+   "feebleness",
+   "ostentatiously",
+   "inconspicuously",
+   "exorable",
+   "dissociable",
+   "unselective",
+   "legibility",
+   "discreditable",
+   "inextricably",
+   "dissonant"
+  ],
+  "distinctive_common_words": [
+   "inadmissibly",
+   "impossibly",
+   "effusiveness",
+   "indubitably",
+   "inaccessibly",
+   "unfeasibly",
+   "implausibly",
+   "impropriety",
+   "unattainably",
+   "contemptibly",
+   "susceptibly",
+   "unevaluated",
+   "unavoidably",
+   "indefinably",
+   "affableness",
+   "insensibly",
+   "undesirably",
+   "unseemliness",
+   "unambiguous",
+   "indefensibly"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 40,
+    "avg": -0.069,
+    "words": [
+     "unfailing",
+     "unearned",
+     "perfectness",
+     "unconquered",
+     "exonerated",
+     "unaffecting",
+     "obliterated",
+     "insatiate",
+     "blamelessness",
+     "uncrated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 39,
+    "avg": -0.243,
+    "words": [
+     "disconcertingly",
+     "unmixable",
+     "enviably",
+     "defensible",
+     "dissociable",
+     "unblinkingly",
+     "undeniable",
+     "objectionably",
+     "measurelessly",
+     "disaffectedly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 36,
+    "avg": -0.07,
+    "words": [
+     "averseness",
+     "impertinence",
+     "obtrusive",
+     "studiousness",
+     "interreligious",
+     "sensationalist",
+     "amusive",
+     "egotistic",
+     "ungratified",
+     "devastative"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 33,
+    "avg": -0.174,
+    "words": [
+     "insinuative",
+     "inclemency",
+     "disembowelment",
+     "unimaginative",
+     "dichotomy",
+     "disinclined",
+     "diffusively",
+     "changelessness",
+     "infernally",
+     "vagueness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 29,
+    "avg": -0.072,
+    "words": [
+     "approvable",
+     "invigoratingly",
+     "improvable",
+     "disillusioned",
+     "unceasing",
+     "unresisting",
+     "illegality",
+     "unprofitable",
+     "unchallenging",
+     "insubordinate"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 25,
+    "avg": 0.085,
+    "words": [
+     "unutterable",
+     "combative",
+     "disposible",
+     "inestimable",
+     "restorable",
+     "romanticised",
+     "invincibleness",
+     "ingrained",
+     "unquotable",
+     "spiritually"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 24,
+    "avg": -0.204,
+    "words": [
+     "incumbency",
+     "exorable",
+     "uninvolved",
+     "unorthodoxly",
+     "causable",
+     "interfamily",
+     "underrepresented",
+     "indiscrimination",
+     "condescending",
+     "corruptness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 23,
+    "avg": -0.002,
+    "words": [
+     "conferrable",
+     "construable",
+     "notability",
+     "excommunicable",
+     "tenability",
+     "irrecognizable",
+     "inalterability",
+     "inaccessibleness",
+     "absoluteness",
+     "futileness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.103,
+    "words": [
+     "impenetrable",
+     "diminishable",
+     "unelectable",
+     "perceivable",
+     "inextricably",
+     "tolerability",
+     "impregnable",
+     "contemporarily",
+     "dissentious",
+     "uninventive"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 19,
+    "avg": -0.117,
+    "words": [
+     "agressive",
+     "amorously",
+     "palatableness",
+     "conceited",
+     "animosity",
+     "raucously",
+     "contemptibilities",
+     "moralistic",
+     "praiseworthiness",
+     "sentimentalization"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 18,
+    "avg": -0.172,
+    "words": [
+     "indiscernible",
+     "indiscoverable",
+     "unfermented",
+     "unexploited",
+     "unsatisfying",
+     "comprehensibly",
+     "reprehensibly",
+     "insolvable",
+     "proximately",
+     "impractical"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 16,
+    "avg": -0.147,
+    "words": [
+     "inconspicuously",
+     "unambiguously",
+     "disingenuously",
+     "unconstructed",
+     "unselective",
+     "virtuously",
+     "unconscientiously",
+     "declaratively",
+     "uncompetitive",
+     "predicatively"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 14,
+    "avg": -0.14,
+    "words": [
+     "unexacting",
+     "dereliction",
+     "ceaselessness",
+     "despondency",
+     "uselessness",
+     "absentmindedness",
+     "indelicately",
+     "stylistically",
+     "harmoniously",
+     "perverseness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 13,
+    "avg": 0.019,
+    "words": [
+     "indisputably",
+     "delectably",
+     "omnisciently",
+     "characteristically",
+     "illusively",
+     "peaceableness",
+     "courtliness",
+     "likeability",
+     "dishonorable",
+     "nonplussed"
+    ]
+   }
+  ]
+ }
+]

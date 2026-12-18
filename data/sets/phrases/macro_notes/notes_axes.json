@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Everyday nouns and short fragments",
+  "theme": "A neutral grab-bag of short, mostly content-free fragments: nouns, names and bits of phrase.",
+  "why_related": "The biggest pocket mixes titles, names and roles such as \"The Lord\", \"artist\", \"a model\" and \"her husband\". Another is made of articles and prepositions wrapped around a noun, like \"A look at the\", \"the food\" and \"in looking\". Others hold \"the show 's\", \"the living room\" and \"vampires\". Nothing here carries opinion (average sentiment near zero), and the link is mostly that these are short, plain, descriptive snippets.",
+  "message": "With no sentiment words to go on, the model groups short plain descriptive fragments by loose topic and grammar, and they land in the neutral middle."
+ },
+ {
+  "id": 1,
+  "name": "Praise for performances and visuals",
+  "theme": "Positive phrases admiring acting, mystery, visuals and entertainment value.",
+  "why_related": "The largest pocket is strongly positive and built from praise: \"a dangerously seductive performance\", \"engaging mystery\", \"fleetingly amusing improvisations\". A second pocket (\"the timeless spectacle of people\", \"an intricate plot\", \"the scenic appeal\") is also positive and is about spectacle and craft. The link is shared tone (every phrase is admiring) plus a film-craft vocabulary of performance, plot and visuals.",
+  "message": "Positive review language gathers together by tone and by the craft topics critics praise."
+ },
+ {
+  "id": 2,
+  "name": "Negative reviews of weak movies",
+  "theme": "A large region of harsh, mostly negative criticism of movies, comedies and screenplays.",
+  "why_related": "Almost every item is negative. One pocket is long scathing clauses such as \"trivializes the movie with too many nervous gags and pratfalls\" and \"cliché-laden screenplay\". Another is about mediocrity (\"from a mediocre screenplay\", \"one mediocre movie after another\"). A third mixes complaints about gags, screenplays and directors. They sit together because they share negative tone and the words movie, film, screenplay and comedy.",
+  "message": "Negative sentiment is a strong organising force: long insulting clauses cluster even when the specific complaint differs."
+ },
+ {
+  "id": 3,
+  "name": "Clichés, family dysfunction and unease",
+  "theme": "A mildly negative region about clichés, dark family drama and discomfort.",
+  "why_related": "One pocket is about clichés and weak writing, with \"into cliches\" and \"recycling old cliches\". Another is about dark inner states, such as \"the inner struggles\", \"tell of the unspeakable\" and \"for extreme unease\". A smaller one is about family trouble, like \"the dysfunctional family dynamics\". The region is mixed, but what links it is a gloomy, critical mood rather than one topic.",
+  "message": "The model sets cliché complaints beside dark, uneasy subject matter because both feel negative."
+ },
+ {
+  "id": 4,
+  "name": "Stories, plots and characters",
+  "theme": "A neutral region of phrases about stories, plots and characters as things in a film.",
+  "why_related": "The pockets are all about narrative vocabulary: \"The stories\", \"of the plot\" and \"the depicted events\" in one, \"for its characters\" and \"give all three stories\" in another, and imagination words such as \"of childhood imagination\" in a third. Sentiment is near zero because these name the subject without judging it. Most are short fragments with 'the' or 'of' at the edges.",
+  "message": "Topic words like story and character pull fragments together regardless of how the reviewer felt."
+ },
+ {
+  "id": 5,
+  "name": "Themes, emotions and metaphor",
+  "theme": "A neutral region of abstract talk about emotion, metaphor and serious subject matter.",
+  "why_related": "One pocket is about themes and feelings: \"The metaphors\", \"the social observation\", \"the fleeting joys\". Another holds heavy subject matter such as \"the heavy subject matter\" and \"the savagery of combat\". A third is about alienation and relationships (\"of a revealing alienation\"). The link is an abstract, literary register, with no clear positive or negative lean.",
+  "message": "Serious, abstract critic-speak forms its own neutral area, separate from plain plot talk."
+ },
+ {
+  "id": 6,
+  "name": "Abstract mind, heart and sense",
+  "theme": "A large neutral region of abstract fragments about feeling, mind, sense and tradition.",
+  "why_related": "The biggest pocket holds \"the emotions\", \"with sentimentality\" and \"that hold society in place\". Another is hedging and degree words: \"a certain extent\", \"certain sense\", \"deeply\". A third is about the mind and heart: \"to the adult mind\", \"the heart and\". It is a mixed region, tied together by vague, abstract vocabulary more than by one clear meaning.",
+  "message": "Vague abstract words land in one large neutral zone because they say little about a specific thing."
+ },
+ {
+  "id": 7,
+  "name": "Scenes, moviegoing and Hollywood",
+  "theme": "A neutral region about scenes, filmmakers, Hollywood and movie genres.",
+  "why_related": "Pockets are tied by film-industry words. \"of every scene\", \"the writer-director\" and \"numerous scenes\" are about scenes and crew. \"with movie references\" and \"made a movie about\" are about movies themselves. \"Hollywood moments\" and \"of a legal thriller\" mix Hollywood and genre. Sentiment is neutral, so the link is topic: how films are made and watched.",
+  "message": "Words about the film business and its genres cluster by topic, not by opinion."
+ },
+ {
+  "id": 8,
+  "name": "Fun, pleasant and entertaining",
+  "theme": "A positive region of light praise: fun, funny, pleasant and fascinating.",
+  "why_related": "The largest pocket is plainly upbeat: \"A funny , triumphant , and\", \"of genuine excitement\", \"'s entertainingly\". Another is about good-time pleasure (\"the good-time shenanigans\", \"and enjoyably\"). A third is milder (\"mildly pleasant\", \"entertaining enough\") and a bit less positive. Many items are fragments ending in 'and' or starting with an apostrophe-s. The shared link is cheerful, lightweight praise.",
+  "message": "Mild enjoyment words form their own positive pocket, separate from heavier admiration."
+ },
+ {
+  "id": 9,
+  "name": "Comedy, TV and animation",
+  "theme": "A small neutral region of phrases about animation, comedy and TV references.",
+  "why_related": "The main pocket mentions \"the animation\", \"of the scene\" and TV references such as \"have been a sketch on Saturday Night Live\" and \"from Gilligan 's Island\". The second pocket has \"his genre\", \"comedy as\" and \"central romance\". The link is a shared topic of screen genres and TV, with neutral sentiment.",
+  "message": "Genre and television names pull fragments together, and none of them carry sentiment on their own."
+ },
+ {
+  "id": 10,
+  "name": "Protagonists and storytelling",
+  "theme": "A near-neutral region about protagonists, tales and story structure.",
+  "why_related": "Pockets share story vocabulary: \"through the narrative\" and \"at the heart of his story\", \"every other tale\" and \"dramas\", and \"the women 's stories\" and \"as its protagonist\". A small pocket leans negative (\"tragic figure\", \"for the annoying demeanour of its lead character\"), so the region is slightly mixed. The main link is the words story, tale and protagonist.",
+  "message": "The model groups by the story-telling words themselves, with only a faint negative lean from complaints about characters."
+ },
+ {
+  "id": 11,
+  "name": "Films about film and the audience",
+  "theme": "A mildly positive region of phrases about movies, art films and their audiences.",
+  "why_related": "Both biggest pockets are long fragments that talk about films as a subject: \"the culture clash comedies\", \"a moviegoing audience dominated by young males\", and \"itself into the art film\". A smaller one (\"purposefully reductive movie\") is more positive. They share the words film and movie and an analytic, critic tone, so the link is partly the shared words.",
+  "message": "Phrases that talk about movies as a category sit together, with a slight positive tilt."
+ },
+ {
+  "id": 12,
+  "name": "Mild praise with odd words",
+  "theme": "A mildly positive region of short praise words and fragments.",
+  "why_related": "One pocket is \"a woozy quality to\", \"from several funny moments\" and \"the authenticity\". Another is \"to a talented head\" and \"well-rounded\". A third is \"of love\", \"Boasts\" and \"very\". It is a mixed bag of short positive-leaning words, and the link is tone more than topic.",
+  "message": "Short positive words cluster by tone, even when they have little else in common."
+ },
+ {
+  "id": 13,
+  "name": "Function words and 'way'",
+  "theme": "A large neutral grab-bag of function words, short phrases and the word 'way'.",
+  "why_related": "The pockets contain tiny phrases: \"some way\", \"in every way\" and \"to the way\" in one, \"a case of\" in another, and \"at one point\" in a third. There is no real topic. The link is largely grammatical, small connecting phrases with no sentiment (average about zero).",
+  "message": "When fragments carry little meaning, the model groups them by shared small words and grammar."
+ },
+ {
+  "id": 14,
+  "name": "Odd, uneasy and troubled words",
+  "theme": "A mildly negative region of unsettling adjectives, misfortune and decline.",
+  "why_related": "Pockets hold words about trouble: \"alarmingly\", \"somewhat cumbersome\", \"a bit anachronistic\", \"the misfortune\" and \"downfall\". Several are hedged modifiers. The mood is gloomy but not scathing, and the region mixes single words with fragments.",
+  "message": "Words for misfortune and awkwardness group by their gloomy feel."
+ },
+ {
+  "id": 15,
+  "name": "Film, movie and cinema fragments",
+  "theme": "A neutral region that is mostly about the words film, movie and cinema.",
+  "why_related": "This is a structural group. The three biggest pockets are dominated by the exact words: \"the cinema 's\", \"to this film 's\", \"the movie work\", \"in films\", \"of the movie screen\". Meaning is thin and sentiment is near zero, so the link is the shared words film, movie and cinema.",
+  "message": "The model clumps phrases that simply contain 'film' or 'movie', regardless of the opinion in them."
+ },
+ {
+  "id": 16,
+  "name": "Quiet wonder and intriguing art",
+  "theme": "A positive region of thoughtful, appreciative phrases about themes, beauty and craft.",
+  "why_related": "One pocket holds \"modest amusements\", \"intriguing explorations of\" and \"strong themes\". Another is deeper emotional praise, such as \"with such aching beauty and truth\". A smaller one is bolder (\"the startling optimism\"). The shared tone is considered, artful admiration.",
+  "message": "Reflective, art-house praise is separated from plain fun by the model."
+ },
+ {
+  "id": 17,
+  "name": "Praise for the film as a film",
+  "theme": "A strongly positive region where the praise comes in sentences about 'the film'.",
+  "why_related": "The biggest pocket is \"the film entertaining\", \"Cinematic poetry\" and \"The charm of the first movie\". A second is \"contemplative film\" and \"can still turn out a small , personal film with an emotional wallop\". A third is \"A bold and subversive film\". Positive tone plus the word film and movie link them.",
+  "message": "Strong positive tone joins with the film vocabulary, so praise phrases that mention 'film' cluster tightly."
+ },
+ {
+  "id": 18,
+  "name": "Bad writing and horror",
+  "theme": "A small negative region of weak scripts and dire plots.",
+  "why_related": "This is one pocket: \"almost unimaginable horror\", \"'s bad screenwriting\", \"the dopey plot\", and \"loud , too long and too frantic by half\". The link is complaints about writing and plot, and every item is negative.",
+  "message": "Complaints about scripts form their own tight negative pocket."
+ },
+ {
+  "id": 19,
+  "name": "Likeable shows and stunning visuals",
+  "theme": "A positive region of phrases praising performances, comedy and visuals.",
+  "why_related": "Two feeling-based pockets: \"dramatic performance\", \"Some stunning visuals\", \"A pleasant enough comedy\" and \"a work of entertainment\", \"some lovely comedic moments and\". The link is mild-to-strong approval of craft and comedy.",
+  "message": "Approval phrases about acting, comedy and visuals share a pocket because they feel alike."
+ },
+ {
+  "id": 20,
+  "name": "Plot contrivance and tragedy",
+  "theme": "A neutral region about narrative, melodrama and tragedy.",
+  "why_related": "The pockets share narrative words: \"prey to its sob-story\", \"daunting narrative\", \"toward melodrama\" in one, and \"fragmentary narrative\", \"its plot contrivances\", \"the feel of poetic tragedy\" in the other. Some items are critical, some descriptive, so the net is near zero.",
+  "message": "Plot-structure vocabulary groups by topic even when the verdict is mixed."
+ },
+ {
+  "id": 21,
+  "name": "Clichés and boring drama",
+  "theme": "A fairly negative region about clichés, dull drama and padded scripts.",
+  "why_related": "Pockets include \"every suspenseful cliché\" and \"all bluster and cliché\", plus a long rant about a thrown-together talent show and another about too many characters and slow pacing (\"Too leisurely paced and\"). All are negative. The link is critical tone and the shared word cliché.",
+  "message": "The model keeps cliché complaints close because they share tone and wording."
+ },
+ {
+  "id": 22,
+  "name": "Angry, irritating bad movies",
+  "theme": "A negative region of long, bitter reviews of annoying or offensive films.",
+  "why_related": "One pocket holds scathing clauses like \"self-conscious and gratingly irritating films\" and the \"worst revenge-of-the-nerds clichés\". The other is \"of a movie , largely devoid of charm\". They share an angry tone and long sentence form.",
+  "message": "Long bitter clauses cluster together by emotional force."
+ },
+ {
+  "id": 23,
+  "name": "Films, screenplays and ideas",
+  "theme": "A near-neutral region of fragments about films, screenplays and their ideas.",
+  "why_related": "The biggest pockets share the words film, movie and screenplay: \"the film 's interests\", \"a screenplay that forces them\", \"The film 's few ideas\". The last one leans mildly negative. The link is mostly the shared words rather than meaning.",
+  "message": "Fragments that mention film or screenplay group by word more than by opinion."
+ },
+ {
+  "id": 24,
+  "name": "Cool, decent and awesome",
+  "theme": "A small positive region of casual approval words.",
+  "why_related": "One pocket of casual praise: \"some pretty cool\", \"pretty decent\", \"does best\", \"well-made and\", \"some awesome\". The link is informal positive tone.",
+  "message": "Casual praise words cluster by feel rather than topic."
+ },
+ {
+  "id": 25,
+  "name": "Passion, bravery and sincerity",
+  "theme": "A mildly positive region about passion, courage and honest effort.",
+  "why_related": "One pocket is \"something vital about the\", \"an ultimate desire\", \"in the middle of hopeful\". Another is \"the bravery and dedication\", \"noble endeavor\" and \"achingly honest\". A third is \"clear passion for\" and \"a meaty subject\". The link is admiring talk of heart and effort.",
+  "message": "Words about sincerity and effort form a gentle positive area."
+ },
+ {
+  "id": 26,
+  "name": "Short phrases with 'the' and 'of'",
+  "theme": "A large neutral miscellany of short function-word fragments.",
+  "why_related": "Pockets are tiny items like \"of another\", \"to the work\", \"a whole\" and \"the performance\", \"most immediate and\", plus \"career\" and \"for the title\". Nothing links them but grammar and brevity. This is a region with no real topic.",
+  "message": "With no content words, the model parks short fragments by their grammar in a neutral zone."
+ },
+ {
+  "id": 27,
+  "name": "Overly sentimental, dull and flawed",
+  "theme": "A negative region of short critical phrases: dull, mess, flaws, sentimental.",
+  "why_related": "One pocket is \"dull moment\", \"overly sentimental\", \"even less surprises\"; the other is \"A bit of an unwieldy mess\", \"severe flaws\", \"obnoxiously\". The link is short, blunt criticism.",
+  "message": "Blunt negative adjectives cluster by tone."
+ },
+ {
+  "id": 28,
+  "name": "Exhilarating cinema experiences",
+  "theme": "A positive region of phrases praising cinematography and the movie experience.",
+  "why_related": "A single pocket: \"cinematography and exhilarating\", \"the ultimate movie experience\", \"those rare , exhilarating cinematic\", \"this movie worth seeing\". Positive tone and the word movie link them.",
+  "message": "Enthusiastic praise tied to 'movie' and 'cinematic' forms a tight positive pocket."
+ },
+ {
+  "id": 29,
+  "name": "Labored, banal farce and hokum",
+  "theme": "A small, negative region of long, bitter phrases about banal or labored comedy.",
+  "why_related": "A single pocket of long items such as \"get bogged down in earnest dramaturgy\" and \"of narrative banality\", plus a long line about a mistaken identity farce turned into \"unfunny hokum\". It is one scathing quotation repeated in several slices, so the region is partly a repeat.",
+  "message": "Long scornful clauses about comedy cluster together, and near-duplicate phrases magnify the effect."
+ }
+]

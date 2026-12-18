@@ -1,0 +1,10 @@
+{
+ "SST-2 position (logistic)": 0.8154859967051071,
+ "SST-2 words: weighted mean": 0.7100494233937397,
+ "SST-5 position (logistic)": 0.4316742081447964,
+ "SST-5 words: weighted mean": 0.3429864253393665,
+ "n_test": {
+  "SST-2": 1821,
+  "SST-5": 2210
+ }
+}

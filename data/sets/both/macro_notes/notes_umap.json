@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Culture, religion, art and place",
+  "theme": "Broad society words: culture, religion, art, women, compass directions, Europe, New York, weather.",
+  "why_related": "\"cultures\", \"culture and race\" and \"cultural mix\" are one topic, and \"worship\", \"church\" and \"catholic\" a second, which is positive (0.198). \"an artistry\" and \"a work of art\" are art words (0.184), \"feminism\" and \"women 's self-actualization\" another, and \"southeast\", \"north\" and \"west\" a pure direction group. \"europe\", \"spain\" and \"france\" and \"manhattan\" and \"americans\" are places and nationalities. Single words and phrases mix freely. The unifying idea is broad world-and-society vocabulary, so this is a loose region with mildly positive sentiment (0.04).",
+  "message": "The model keeps big social and geographic concepts together whether they are single words or phrases, and religion and art read as warmer than place names."
+ },
+ {
+  "id": 1,
+  "name": "Light, colour, photography and production",
+  "theme": "The look of a film: photography, lighting, colour, production design and the screen.",
+  "why_related": "\"photograph\", \"photos\" and \"photographic\" are one pocket, \"lighting\", \"illuminated\" and \"brighter\" are the warmest (0.222), and \"colour\", \"colors\" and \"colorful\" a third (0.13). \"production\" and \"the entire production\" and \"screen\" and \"what is on the screen\" are film-making words, and \"the brilliant surfing photography\" is one long review sentence cut into pieces. The shared idea is visual appearance, and the positive share is high (0.37), because visual qualities are mostly praised.",
+  "message": "The model groups visual-craft vocabulary together, and since reviewers mostly praise how a film looks, the region leans positive."
+ },
+ {
+  "id": 2,
+  "name": "Directors, Hollywood and spy films",
+  "theme": "The people and industry behind films: directors, filmmakers, Hollywood, Spielberg and spy movies.",
+  "why_related": "\"a talented director\" and \"film director\" are one pocket, \"an imaginative filmmaker\" and \"first-time filmmakers\" a close relative (0.179), and \"Hollywood concoction\" and \"a Hollywood production\" share the word Hollywood. \"of Steven Spielberg 's\" is a name pocket and clearly positive (0.268). \"spy-movie\", \"vs. spy film\" and \"Spy Kids sequel\" form a genre pocket, and the Chris Cooper and Bourne pocket is one long repeated sentence. The common thread is makers of film, with spy movies as an outlier. Sentiment is near neutral (0.04).",
+  "message": "The model gathers words for who makes films, with famous names carrying their own warmth."
+ },
+ {
+  "id": 3,
+  "name": "Rare s-, e- and v- words",
+  "theme": "Mostly uncommon single words grouped by spelling: supplicant, stomach, circle, stodgy, ensue, venal.",
+  "why_related": "This is a spelling region, not a meaning one. \"circularly\", \"circle\" and \"circling\" share a root, \"stomach\", \"guts\" and \"intestinally\" are body words, \"stagy\", \"stodge\" and \"stodgy\" start with the same letters, and \"emptier\", \"emotive\" and \"embellish\" share an e-m start. \"ensue\", \"enthralling\" and \"enthral\" share en- and are the one positive pocket (0.132). \"venality\", \"venal\" and \"venerate\" share ven-. Words like \"supplicate\" and \"trepidation\" are rare enough that the model leans on their pieces. Sentiment is slightly negative (-0.06).",
+  "message": "For rare words the model falls back on spelling, so words land together by how they start, and the sentiment is only weakly meaningful."
+ },
+ {
+  "id": 4,
+  "name": "Honesty, ambition, stupidity and experience",
+  "theme": "Abstract human qualities and states: honesty, memory, ambition, stupidity, life, anger, experience.",
+  "why_related": "\"remembering\", \"forgetting\" and \"be forgettable\" are one pocket (-0.072), \"ambitiousness\" and \"An ambitious and\" another, and \"stupid\", \"dumb\" and \"dumbest\" are the most negative (-0.293). \"unpleasantness\", \"angering\" and \"frustrations\" are unpleasant feelings (-0.157), and \"life\", \"lives\" and \"living\" and \"an experience\" and \"experiences\" are neutral-to-warm life words. The distinctive items \"thoughtfulness\" and \"insight and honesty\" show a virtue side. Everything is an abstract noun about people and feelings, with an even split of positive and negative (0.3 and 0.28), so average sentiment is neutral (-0.01).",
+  "message": "Abstract character and feeling words sit together as one area, and the model keeps their positive and negative ends side by side."
+ },
+ {
+  "id": 5,
+  "name": "Objects, vehicles, pets and talk",
+  "theme": "Concrete everyday things: power, rooms, talking, vehicles, dogs and phones.",
+  "why_related": "\"the powerful\" and \"power\" are an abstract pocket, \"bookroom\", \"storeroom\" and \"showroom\" share the word room, \"vehicle\", \"road\" and \"automobile\" are transport, \"dog\", \"canine\" and \"pup\" animals, and \"phone\", \"cellphone\" and \"mobile\" devices. \"talking\", \"a talk\" and \"conversation\" are speech words. The distinctive items \"sport\", \"wall\", \"game\", \"car\" and \"machine\" show it is a catch-all of everyday nouns. Each pocket is a clean topic, but the pockets are unrelated to one another. Sentiment is neutral (0.04).",
+  "message": "Everyday object words cluster by topic into small clean pockets, but the region as a whole is a catch-all with no single theme."
+ },
+ {
+  "id": 6,
+  "name": "World cinema and documentaries",
+  "theme": "Phrases about where a film comes from and what kind it is: documentaries, Iranian, Japanese, French and Indian films, and vampires.",
+  "why_related": "\"documentary\" and \"entertaining documentary\" is the biggest pocket (0.143). \"Iranian drama\" and \"the Kurdish refugees\" are linked by country, \"the Japanese anime\" and \"Japanese film\" by country, and \"A French film\" and \"French coming-of-age film\" by country. \"Monsoon Wedding\" and \"Indian wedding\" are a title and its subject. \"vampire tale\" and \"The Vampire Chronicles\" is a genre outlier and negative (-0.123). Nationality is the main link, so this region is mostly a topic region with mildly positive sentiment (0.05).",
+  "message": "Country of origin is a strong organising signal for film phrases, and documentaries and foreign films reach this region as one world-cinema area."
+ },
+ {
+  "id": 7,
+  "name": "Comedy, romance, scripts and TV",
+  "theme": "Genre and format phrases: comedy, romantic comedy, comics, scripts, TV episodes and Disney.",
+  "why_related": "\"comedy full of gentle humor\" and \"A comedy-drama\" are the biggest pocket (746), linked by the word comedy, and \"romantic comedy\" is a second (0.111). \"the comic possibilities\" and \"comic book\" are a third (0.199), \"undeveloped script\" and \"the script 's flaws\" a negative fourth (-0.063), \"TV episodes\" and \"the television series\" a format pocket, and \"the classic Disney adaptation\" a brand pocket. The links are genre and format words rather than opinion. Sentiment is near neutral (0.03).",
+  "message": "Comedy words dominate by sheer number, and format words like script, TV and Disney join them through the shared idea of light entertainment."
+ },
+ {
+  "id": 8,
+  "name": "Prefix words: un-, dis-, re-, pre-",
+  "theme": "Rare words grouped almost entirely by their spelling prefix: re-, un-, dis-, pre-, non-, con-.",
+  "why_related": "This is a spelling region and is mixed in meaning. \"retrace\", \"reattempt\" and \"retying\" share re-, \"untuned\", \"untying\" and \"unhampered\" share un-, \"disinherit\", \"dissuade\" and \"dislodge\" share dis-, and \"pretention\" and \"preannounce\" share pre-, \"nonacademic\" and \"nonliving\" non-. The dis- pocket is strongly negative (-0.469) because the model has learned that negating prefixes sound negative. The region has the highest negative share on the map (0.44) and average -0.13.",
+  "message": "The model organises rare words by prefix, and prefixes that negate or undo (dis-, un-) pull sentiment negative even when the root word is neutral."
+ },
+ {
+  "id": 9,
+  "name": "Entertainment, excitement and dullness",
+  "theme": "How a film feels to watch: entertaining, exciting, fascinating, dull, plus audiences and fans.",
+  "why_related": "\"entertaining\" and \"surprisingly entertaining\" lead the region, \"exciting and satisfying\" and \"excitement\" form the warmest pocket (0.328), and \"is fascinating\" and \"how interesting\" another (0.299). \"the audience for\", \"engage an audience\" and \"fans\" and \"fandom\" are about the watchers, and \"pure entertainment\" and \"engrossing entertainment\" repeat the topic. \"dull\", \"dullness\" and \"Deadeningly dull\" is the one strongly negative pocket (-0.422). So the positive and the opposite sit together. Overall one of the warmest regions (0.12, positive share 0.46).",
+  "message": "The model groups the pleasure side of film-going together and keeps its direct opposite, dull, in the same region as a contrast."
+ },
+ {
+  "id": 10,
+  "name": "Prison, politics, school and offence",
+  "theme": "Institutions and harm: academia, politics, prison, protection, vulgarity and obsession.",
+  "why_related": "\"imprisonment\", \"convict\" and \"incarcerated\" are one pocket (-0.308), \"vulgarity\" and \"offensiveness\" another (-0.353), and \"punishment\" and \"oppressiveness\" are the distinctive negatives. \"academia\", \"college\" and \"student\" and \"political\", \"election\" and \"democratic\" are neutral-to-warm institution words (0.109 and 0.052). \"secure\" and \"protection\" are a safety pocket, and \"obsession\" and \"sexual obsession\" a darker one. The link is social systems and control, with a clear split between punishing words (negative) and learning or governance words (positive). Average is slightly negative (-0.07).",
+  "message": "The model groups words about authority and institutions, and the punishing ones (prison, vulgarity) carry strong negative sentiment of their own."
+ },
+ {
+  "id": 11,
+  "name": "Genres, characters and romance",
+  "theme": "Genre and story-element phrases: characters, thrillers, drama, romance, horror and ghosts.",
+  "why_related": "\"characters\" and \"at the expense of character\" are the biggest pocket (693). \"an engrossing thriller\" and \"a thriller\" (303), \"a captivating drama\" and \"a drama\" (245), and \"horror films\" and \"a horror movie 's\" (191) are genre-name pockets. \"romance and\" and \"romantics\" is warm (0.164), and \"haunting\", \"ghost\" and \"haunted\" are a supernatural pocket. Distinctive items such as \"a suspenseful horror movie or a weepy melodrama\" show reviewers listing genres together. This is topic-driven and balanced, with sentiment near zero (0.02).",
+  "message": "Genre names pull phrases together strongly, and the region is neutral because every genre can be praised or panned."
+ },
+ {
+  "id": 12,
+  "name": "Generic film, theater and Oscars",
+  "theme": "Plain film words and industry talk: \"film\", \"films\", theaters, screenplays, Oscars, sequels, and praise for serious films.",
+  "why_related": "The biggest pockets are mostly structural: \"The film\", \"many films\" and \"a film that is\" (541) share the word film, and \"the theater with\" and \"a theater\" (338) share the word theater. \"a mediocre screenplay\" and \"Oscar nomination\" and \"a franchise sequel\" are industry topics. One real meaning pocket stands out: \"an ambitious , serious film\" and \"an extraordinary film\" is warm (0.215), because it is praise for serious cinema. Overall neutral (0.0).",
+  "message": "Many phrases here land together just because they contain the word film or theater, so most of the region is wording, not opinion."
+ },
+ {
+  "id": 13,
+  "name": "Over- words, strength and levels",
+  "theme": "Word-form and abstract words: over- words, strong and weak, connection, levels, places.",
+  "why_related": "\"overtired\", \"overeaten\" and \"overexert\" are a spelling cluster of over- words and are strongly negative (-0.402), because the model reads excess as bad. \"strong\", \"stronger\" and \"weak and strong\" are a meaning pocket (0.096), \"connection\" and \"connected\" another, and \"levels\" and \"on a certain level\" a third. \"themselves\" and \"ourselves\" are pronoun words, and \"place\" and \"places\" are a place pocket. The region is mixed, with the over- cluster as the only clear spelling link. Sentiment is neutral (0.01).",
+  "message": "The model reads the prefix over- as excess and negative, and otherwise this is a general abstract-word region."
+ },
+ {
+  "id": 14,
+  "name": "Sea, wood, clothes, hair and food",
+  "theme": "Single everyday nouns: boats and the sea, wood, clothing, hair, farm food and taste.",
+  "why_related": "\"seas\", \"boat\" and \"shore\" are one pocket (0.12), \"wood\", \"lumber\" and \"timber\" another (0.138), \"garment\", \"clothing\" and \"attire\" a third, \"hair\", \"hairstyle\" and \"haircut\" a fourth, and \"corn\", \"milk\" and \"pork\" food words. \"tasting\", \"taste\" and \"flavour\" are a sense pocket. The distinctive items \"mud\", \"mudfish\" and \"wood\" show this is physical nature and household vocabulary. Each pocket is clean in meaning but they link only as physical things. Sentiment is neutral (0.01).",
+  "message": "Concrete physical nouns form clean topic pockets, and with no opinion in them the region is neutral."
+ },
+ {
+  "id": 15,
+  "name": "Dialogue, heart, charm and fantasy",
+  "theme": "Writing and emotion phrases: dialogue, heart, talent, tears, fantasy, charm.",
+  "why_related": "\"dialogue\" and \"the flat dialogue\" is a writing pocket (-0.05), \"heart\" and \"The heart\" (0.217) and \"is full of charm\" (0.206) are warm, and \"talent\" is a third. \"wept\", \"tears\" and \"weepies\" are a crying pocket, and \"fantasy and adventure\" and \"The dramatic\" are genre words. Distinctive items such as \"some clever writing and sprightly acting\" and \"wooden dialogue\" show writing and acting praise and blame meeting. The link is the emotional and written side of a film. The positive share is high (0.4) and average is mildly positive (0.07).",
+  "message": "The model groups what makes a story feel alive, with heart and charm warm and dialogue the one pocket reviewers criticise."
+ },
+ {
+  "id": 16,
+  "name": "Emotion, history, morals and family",
+  "theme": "Serious human themes: emotions, history, morality, youth, the 20th century and family.",
+  "why_related": "\"emotions\" and \"the emotional\" (243), \"history\" and \"complicated history\", \"moral\" and \"moralizing\", \"adolescent\" and \"youth\", \"the 20th century\" and \"families\" and \"a dysfunctional family\" are all topic pockets on serious life themes. Distinctive items like \"unearth the quaking essence of passion , grief and fear\" are one repeated reviewer sentence. The shared idea is human drama and its settings. All pockets are mildly positive to neutral and the average is 0.05.",
+  "message": "The model groups the weighty subjects of drama (emotion, history, family) by meaning, with little sentiment of their own."
+ },
+ {
+  "id": 17,
+  "name": "Psychology, anti- words and biology",
+  "theme": "Clinical and technical words: neurosis, psychiatry, anti- words, allegory, fetus and biology.",
+  "why_related": "\"neurologic\", \"neurosis\" and \"neurotics\" (-0.144) and \"psychoneurotic\" and \"psychotherapeutic\" (-0.076) are the mind and medicine pockets, \"fetus\" and \"unborn\" a medical one, and \"bio\" and \"biologist\" a science one. \"antiroyalist\", \"antireligious\" and \"antipoverty\" are a spelling cluster of anti- words (-0.096), linked by prefix rather than meaning. \"categorisation\" and \"allegory\" are the odd pocket (0.087). The region is mostly technical vocabulary with neutral sentiment (-0.01).",
+  "message": "Technical and clinical words form their own region, with sentiment only where the word sounds like a problem (neurosis, anti-)."
+ },
+ {
+  "id": 18,
+  "name": "Cast, performances, music and poetry",
+  "theme": "Praise for the artistic parts of a film: cast, performances, actors, music and poetry.",
+  "why_related": "\"The cast\" and \"The cast is spot on\" is one pocket, \"performances are strong\" and \"exceptional performances\" is the warmest (0.421), and \"other actors\" and \"name actors\" a third. \"music\" and \"The music makes\" (0.217) and \"poetry\" and \"mesmerizing poetry\" (0.169) are the arts side. The \"robert\", \"laurence\" and \"doug\" pocket is plain first names, grouped by kind of word. Mostly a topic region, and one of the warmest on the map (0.12, positive share 0.39).",
+  "message": "The model gathers acting and arts praise into the happiest region of the map, with first names tucked in by word type."
+ },
+ {
+  "id": 19,
+  "name": "Hedges, difficulty and thinking",
+  "theme": "Grammar and thinking words: difficult and easy, not exactly, thinking, reasons, believing, detail.",
+  "why_related": "\"does n't exactly\" and \"is n't necessarily\" are hedged negatives (-0.113), \"difficult\", \"hard\" and \"harder\" are a pocket, and \"thinking\", \"thoughts\" and \"think of\" another (-0.066). \"reason\" and \"a compelling reason\", \"believing\" and \"belief\", and \"detail\" and \"detailed\" are mind and argument words. The distinctive items \"than enough\", \"almost\" and \"too easy\" show the grammar side. The region is mixed, linked by reasoning and qualifier words, and slightly negative (-0.02).",
+  "message": "Words for thinking and hedging sit together, and hedged negatives like \"does n't exactly\" give the region its small negative tilt."
+ },
+ {
+  "id": 20,
+  "name": "Plot, story, clich\u00e9s and endings",
+  "theme": "Story-structure criticism: plot, story, clich\u00e9s, Bond movies, endings and predictability.",
+  "why_related": "\"story\" and \"stories about\" (330) are neutral (0.032), but \"plot\" and \"a plot\" are negative (-0.107), \"clich\u00e9s and\" very negative (-0.245), \"is predictable\" negative (-0.22), and \"ending\" and \"a disastrous ending\" negative (-0.14). \"Bond movie\" is a repeated franchise pocket (-0.058). The link is that these are the structural parts of a story, which are mentioned most when they fail. Distinctive items like \"The plot is nothing but boilerplate clich\u00e9s from start to finish\" show it. Negative share is high (0.39), average -0.07.",
+  "message": "The model understands that plot, clich\u00e9s and endings are things reviewers name when criticising, so the whole region leans negative."
+ },
+ {
+  "id": 21,
+  "name": "Running time, years and slowness",
+  "theme": "Time and size words: minutes, years, slow and fast, plus material, moving and depth.",
+  "why_related": "\"90 minutes\", \"88 minutes\" and \"more than 90 minutes\" are number-and-minute phrases (-0.125), \"the years\" and \"several years\" a years pocket, and \"slow\", \"slower\" and \"fast\" a pace pocket (-0.013). \"moving\" and \"is moving\" (0.084), \"depth\" and \"the depths\" (0.071) and \"material\" are warm quality words. The time pockets are linked by form, the quality pockets by meaning. Overall neutral (0.0), mixed.",
+  "message": "Time words are grouped by their number-and-minute form, and length complaints push those pockets negative."
+ },
+ {
+  "id": 22,
+  "name": "Named stars, IMAX and Woody Allen",
+  "theme": "A mixed region of specific names and venues: Schwarzenegger, IMAX, Bruckheimer, Haynes, Spike Lee, Woody Allen.",
+  "why_related": "\"Schwarzenegger\" and \"imax\" are single-name pockets, \"Jerry Bruckheimer and directed by Joel Schumacher\" is a long sentence that is clearly negative (-0.104), and \"Haynes ' style apes films\" and \"What Lee does so marvelously compelling\" are phrases around one name each. \"Woody Allen 's latest\" repeats. These are held together by proper names repeated in many cut pieces, not by meaning. It is a mixed region with near-neutral sentiment (0.05).",
+  "message": "Famous names and venues cluster by name alone, so this region is a collection of repeated sentences rather than a theme."
+ },
+ {
+  "id": 23,
+  "name": "Mess, cutting, tight and loose",
+  "theme": "Physical-feeling words: mess, cut, loosen and tighten, shoes and feet, sides, filling.",
+  "why_related": "\"an unwieldy mess\" and \"a complete mess\" are a clear negative pocket (-0.145), \"loosening\" and \"tightness\" (-0.184) are tension words, \"cut\" and \"cuts\" a cutting pocket, \"shoe\" and \"toes\" a foot pocket, \"the other side\" a place pocket, and \"filling\" and \"fill\" a spelling and meaning pocket. Distinctive items \"loosening\", \"tighter\" and \"stiff\" make it a tension and form region. Most pockets share only physical imagery, so it is mixed. Sentiment is negative (-0.07), driven by the mess and tension pockets.",
+  "message": "The model groups physical-state words, and the mess and tension ones give the region its negative tilt."
+ },
+ {
+  "id": 24,
+  "name": "Flaws, respect, advantages and meaning",
+  "theme": "Quality-judgement words: flawed, respectful, inconsistent, convincing, problems, benefit.",
+  "why_related": "\"respectful\" and \"honouring\" (0.181) and \"advantageous\" and \"benefit\" (0.152) are positive pockets, and \"skillfully\" and \"artfully\" a second positive one (0.115). \"inconsistent\" and \"erroneously\" (-0.169) and \"problems\" and \"issues\" (-0.153) are the negative ones, and \"convincingness\" and \"meaninglessness\" is the mixed middle. Words ending -ness and -ly appear often, so spelling plays a part. All judge how good something is, and shares are high on both sides (0.32 and 0.38), so the average is neutral (0.02).",
+  "message": "The model places judgement words on both sides of good and bad in one region, so the sentiment cancels out."
+ },
+ {
+  "id": 25,
+  "name": "Rare words by first letters",
+  "theme": "Rare and odd words grouped by spelling: haw, hoot, scabby, fetter, frothy, gobble.",
+  "why_related": "This is a spelling region with little meaning link. \"haw\", \"hak\", \"nigh\" and \"hap\" are very short words, \"hoot\", \"homing\" and \"homily\" start with ho-, \"scabby\", \"scatty\" and \"scorch\" with sc-, \"fetter\", \"feckless\" and \"cajole\" with f-, \"frothy\", \"frumpy\" and \"froth\" with fr-, and \"gobbler\" and \"gobbledygook\" with go-. Sounds and letters matter more than meaning, so the unpleasant-sounding groups (\"scabby\", \"frumpy\") are negative (-0.244, -0.131). Negative share is the second highest on the map (0.41), average -0.09.",
+  "message": "For unusual words the model groups by first letters and sound, and unpleasant-sounding spellings pick up negative sentiment."
+ },
+ {
+  "id": 26,
+  "name": "War, monster and crime films, portraits",
+  "theme": "Genre phrases and directors: war movies, monster movies, crime drama, portraits, Blair Witch and Godard.",
+  "why_related": "\"war movie\" and \"other recent war movies\" are one pocket (0.07), \"a monster movie\" another (-0.087), \"crime dramas\" and \"character drama over crime-film complications\" a third (-0.049), and \"a nuanced portrait\" and \"An engrossing portrait\" a warm one (0.237). \"The Blair Witch Project\" and the Godard pocket are single-name pockets, both negative. The link is mainly genre names, with a few repeated names. Sentiment is neutral (-0.01).",
+  "message": "Genre names group phrases by topic, and portraits stand out as a rare strongly positive genre word."
+ },
+ {
+  "id": 27,
+  "name": "Seagal, dragons, skating and hip-hop",
+  "theme": "A mixed region of niche subjects: Seagal action films, dragons, skating, hip-hop, rap, Mostly Martha.",
+  "why_related": "\"Seagal 's action pictures\" and \"every major stunt Seagal 's character\" are one name repeated (-0.224). \"dragon\" and \"every previous dragon drama\" is a word pocket, \"skate\", \"skateboards\" and \"a Tony Hawk skating\" a sport pocket, \"hip-hop culture\" and \"rap\" and \"rappers\" a music pocket, and \"Mostly Martha\" a title pocket (0.193). These are small niche subjects with no common thread beyond being youth-culture or action topics. Sentiment is neutral (0.03).",
+  "message": "Small niche subjects collect together in a mixed region, held by repeated names and titles."
+ },
+ {
+  "id": 28,
+  "name": "Humor, laughs, charm and slapstick",
+  "theme": "Comedy reactions: humor, funny, laughs, gags, slapstick, charm.",
+  "why_related": "\"humor in the foibles of human\" and \"the humor wry\" are one pocket (0.128), \"is really funny\" and \"surprisingly funny\" the warmest (0.282), and \"the laughs are\" and \"few laughs\" a third (0.189). \"Charming and witty\" is strongly positive (0.368). \"gross-out gags\" and \"sight gags\" (-0.175) and \"the slapstick antics\" (-0.211) are the negative pockets, since gags and slapstick are often named when they fall flat. The link is how funny a film is, from praise to complaint. Positive share is the highest on the map (0.45) and average 0.09.",
+  "message": "The model keeps comedy reactions together, and plain words like funny and charming read as praise while gags and slapstick read as complaint."
+ },
+ {
+  "id": 29,
+  "name": "Kahlo, opera, Irish and Italian films",
+  "theme": "A mixed region of names and national film topics: Kahlo, Kurosawa, opera, Irish films, Italian films, Kung Pow.",
+  "why_related": "\"kaos\", \"kahlo\", \"khouri\" and \"kurosawa\" are names that start with k, grouped by spelling. \"the Kahlo movie Frida fans\" is a repeated phrase, \"opera lovers\" and \"an opera movie\" a topic pocket (0.106), \"Behan 's work and of Irish movies\" an Irish pocket, \"Italian for Beginners\" an Italian pocket, and \"Kung Pow\" a martial-arts pocket. Foreign and art-house film names are the common thread, with the repeated Kahlo phrase doing a lot of work. Mixed region, sentiment near neutral (0.04).",
+  "message": "Names of foreign and art films cluster by spelling and repeated phrases as much as by meaning, so this is a mixed region."
+ }
+]

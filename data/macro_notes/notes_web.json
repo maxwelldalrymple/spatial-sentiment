@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Rivals, heroes and loners",
+  "theme": "People in conflict and in company: enemies, champions, birth and death, and the adverbs that describe them.",
+  "why_related": "The biggest pockets (foe, beaten, wreck; stronger, weakener; courtly, modesty) are about opponents, strength and character. Smaller ones are -ly adverbs (flashily, chattily, sightlessly) that sit here because they describe manner of acting. Sentiment averages near zero because heroes and cruelties share the same area.",
+  "message": "A loose region held together by human drama: who fights, who wins, who is alone. Opposites sit side by side because they appear in the same stories."
+ },
+ {
+  "id": 1,
+  "name": "Rough, scruffy and scraggly",
+  "theme": "Words for untidy, crumpled, scratchy or unpleasant textures and manners, slightly negative overall.",
+  "why_related": "Several pockets (crumple, scraggily, frumpish; scabby, schlep, sleazy; creasy, fibrous) share sound and tone: the sc-, scr-, fr- and cr- openings, plus a scruffy feel. The link is partly spelling, since the model reads these word starts, and partly shared meaning of messiness. Odd members like groovy or luge are there on sound more than sense.",
+  "message": "Sound shape and meaning blur together here: harsh consonant clusters end up near words that feel harsh, giving a mildly negative region."
+ },
+ {
+  "id": 2,
+  "name": "Cloth, clothes and surfaces",
+  "theme": "Things worn or made of material: fabrics, garments, body parts they cover, and coatings.",
+  "why_related": "One pocket holds clothing and body parts (sleeve, anklet, elbow, scalp), another garments and footwear (legging, sweatshirt, sole, headwear), another fabric and weather items (pants, fabric, trousers, sleepwear). A further pocket of surfaces and devices (cellphone, surface, carriage) sits close. They are linked by one practical idea: what covers or touches the body or an object.",
+  "message": "A concrete, everyday region with near-neutral sentiment. Physical object words cluster tightly by use rather than by feeling."
+ },
+ {
+  "id": 3,
+  "name": "Body, medicine and -ly manners",
+  "theme": "Medical and bodily vocabulary mixed with long adverbs and abstract nouns of manner.",
+  "why_related": "Medical pockets (membranous, cerebral, adrenal, sphincter, cystic) link by body and illness. Others are -ly adverbs and -ness nouns (succulently, feebly, stridently, contentedly, disorderly). The adverbs share a word ending rather than a topic, so that link is spelling, while the anatomy words are meaning.",
+  "message": "A mix of two forces: topic (the body and disease) and word shape (long -ly forms). Negative tilt comes mainly from the medical side."
+ },
+ {
+  "id": 4,
+  "name": "Balance, calm and chemistry",
+  "theme": "Words about balance, tranquillity and chemical or biological substance.",
+  "why_related": "The tranquil family (tranquility, tranquilize, tranquilness) is a spelling clump of one stem and is clearly positive. The balance family (balance, unbalanced, rebalance) is another stem clump. Chemistry words (chlorine, oxygen, dehydration) and science terms (microbe, ophthalmology) share a technical, Latin-Greek feel. Calm and balance also fit together in meaning.",
+  "message": "Small and tidy: word families sharing a stem dominate, with science vocabulary nearby. Stems matter as much as meaning here."
+ },
+ {
+  "id": 5,
+  "name": "Re- words: again and undoing",
+  "theme": "The re- prefix family: redoing, repeating, reversing and restoring.",
+  "why_related": "Pockets built on re- (reconstitution, retranslate, reevaluation, reappoint, reexamine) dominate, with a few that undo (decouple, unmerge, retract). The pull is mainly the shared prefix the model reads, and also the shared idea of doing something again. Some members (conjugation, declarative) are only loosely related and sit here by sound.",
+  "message": "A prefix family forms its own district. The model treats re- as a strong signal, so spelling and meaning reinforce each other."
+ },
+ {
+  "id": 6,
+  "name": "Shapes, faces and sounds",
+  "theme": "A large mixed region of shapes, heads, burning and sound, much of it compound or descriptive words.",
+  "why_related": "Pockets include -like and -ed shape words (lacelike, screwlike, ledged), twisting and fraying (twisting, stringy, frayed), craterous or lumpish forms, burning and light (burnt, gloss), and sound words (sound, melody, prattle). Distinctive words are -head and -foot compounds (roundhead, flathead, flatfoot). The link is physical form and sensation, with compounds pulled together by shared word pieces.",
+  "message": "A catch-all for how things look, sound and feel. Sentiment is exactly neutral because it describes rather than judges."
+ },
+ {
+  "id": 7,
+  "name": "Emotions and feelings in -ful/-ly",
+  "theme": "Strong feelings and their adverb and noun forms: anguish, joy, cruelty, charm.",
+  "why_related": "The big pocket (suspenseful, anguishing, lovingness, killed) is emotion words in derived forms. Others are lament words (lameness, lament, lamenting), moral and religious positives (righteous, prayerful, beloved), fierce moods (raging, maniacally) and praise (clever, thanks, magnificently). Opposite feelings are mixed because they share the same endings (-ness, -fully) and topic of emotion.",
+  "message": "Emotion vocabulary groups by being about emotion, not by being positive or negative. This is why joy and sorrow sit as neighbours with nearly neutral average."
+ },
+ {
+  "id": 8,
+  "name": "Society, work and organisation",
+  "theme": "Institutions and roles: services, governance, schools, studies, and doing things together.",
+  "why_related": "Pockets on operating and studying (operate, studies, together, wrote), possessing and persons (possession, persons, dwelling), talk and show (command, show, symbolist), and collective words (cooperating, commons). Distinctive words (governance, sociology, agencies, lobbying) show the theme: how groups are organised. Related by social and institutional meaning.",
+  "message": "A clear topical region of people acting in groups, with a positive lean because organised cooperation is described in favourable terms."
+ },
+ {
+  "id": 9,
+  "name": "Boats, shores and outdoors",
+  "theme": "Water, boats and outdoor places, plus sport and movement.",
+  "why_related": "The boat family (boat, sailboat, motorboat, houseboat) and ferry, sloop and shipyard words link by shared topic and compound spelling. Landing, strait and coastward add shore words. Woods, quarry, swampland and gravels extend to land. A sport and dance pocket and a pocket of soundtrack and chase words fit as leisure and activity.",
+  "message": "A strongly topical region: the sea and outdoors, with leisure attached. Positive tone fits a world of recreation."
+ },
+ {
+  "id": 10,
+  "name": "Un- and in- impossible things",
+  "theme": "Words denying possibility or state: unavoidable, impossible, undefeatable, inconceivable.",
+  "why_related": "Almost every pocket is built on un- or in- (unavoidably, impracticable, unattainable, inconceivably, undividable). The link is mainly spelling, the shared negating prefix, backed by the shared idea of cannot or not able. The negative tone (63 percent negative words) comes from the meaning of not and impossible.",
+  "message": "A clean example of a prefix creating both a spelling cluster and a negative tone. The model reads negation pieces strongly."
+ },
+ {
+  "id": 11,
+  "name": "Words about words",
+  "theme": "A mixed region touching speech, wording, removal, tightness and perception.",
+  "why_related": "Pockets include talking (verbally, speller, simpering), tightness and form (looseness, tightly, resonant), perception (olfaction, adoringly, adjoin), removal (discarding, erased, recycled, depopulate), and mild stern manners (leniently, disciplinarily). Words like word, wording and byword sit at the centre. The link between pockets is weak: -ly adverbs and Latin-style long words.",
+  "message": "Hard to pin down. It holds language-about-language and a collection of long -ly and -ion words with little shared meaning."
+ },
+ {
+  "id": 12,
+  "name": "Dis-, in- and ir- negatives",
+  "theme": "Negative and undoing words with Latin prefixes: dis-, in-, ir-, mis-.",
+  "why_related": "Pockets of disaffectedly, disprovable, indiscoverable, incommensurably, irrecoverably, misremember and reproachfully all carry a negating or reversing prefix. Others (consumptive, presumptuous, repetitious) share endings. The link is mostly spelling: Latin prefixes read as one piece. Meaning backs it up, since these words describe failure, doubt or reproach.",
+  "message": "A sister to the un-/in- region, built from different prefixes. Negative words cluster by form as much as by feeling."
+ },
+ {
+  "id": 13,
+  "name": "Names, country folk and animals",
+  "theme": "Personal names, men and trades, farm and animal words, and rough action nouns.",
+  "why_related": "One pocket is first names (maggie, carol, sarah), another surnames (mclaughlin, gilmore, kirk), another -man words and nationalities (frenchman, dutchman, spearman). Farm and bird words (hen, bullock, woodpecker, barnyard) and rough physical words (fist, muscleman, galloping) fill the rest. Names cluster because the model sees them as people-names, not as meanings.",
+  "message": "A region about people and rural life. Proper names form tight groups simply by being names."
+ },
+ {
+  "id": 14,
+  "name": "Severity, doubt and conflict",
+  "theme": "Strong, intense or uncertain states: criminal, severe, futile, formidable, insecure, trusting.",
+  "why_related": "Pockets such as criminally, formidable, attacked, against, treasonous, futile and punished concern conflict and difficulty. Others (purposelessly, theistically, gainfully, trustingness, insecureness) are -ly and -ness forms of attitudes. Abusers, assaults and lonely mix victims and wrongdoers. They share a theme of pressure and intensity, with a long adverb shape.",
+  "message": "Intensity words gather, whichever side they favour. Share of positive and negative is almost even, so tone is mixed rather than neutral."
+ },
+ {
+  "id": 15,
+  "name": "Creatures, flavour and affection",
+  "theme": "Animal-like and sensory words: doggish, beastlike, flavour, butchery, cuteness, motherly.",
+  "why_related": "Pockets include doggish and wolfishly (animal manner), fleshly and bloodily (body and blood), flavorful, cayenne, delicious (taste), and motherly and soulless (-ly and -less manners). Cute, plushy and chewy words are distinctive. Related by animal and bodily appetite, with several pockets linked more by suffix than sense.",
+  "message": "An odd but coherent bundle of physical, animal and taste words. Spelling and meaning both play a part, and tone stays near neutral."
+ },
+ {
+  "id": 16,
+  "name": "The sync- family",
+  "theme": "Words built on sync-: synchronise, syncopation, synchronicity, plus conform words.",
+  "why_related": "The main clump (21 words) is a pure spelling family from the stem sync-, all positive. A small side clump is conform- words (conformity, conform, conformance). The link is shared spelling and a loose idea of things lining up together.",
+  "message": "Tiny and purely stem-based. When a word family is big enough it becomes its own region."
+ },
+ {
+  "id": 17,
+  "name": "Food, plants and smoke",
+  "theme": "Foods, plants, flavours and smoke: creamy, mushroom, garlic, sugar, herbs.",
+  "why_related": "Pockets of garlicky and smokey (flavours), creamy and fizzy (texture), pot, alcohol, cola (drinks), caramel, popcorn and herb (treats), and smoked and sugar. Distinctive words are plants (gooseberry, cauliflower, cornflower, eggplant). The common idea is things grown, cooked or consumed. A few words (wormy, trawler, honky) sit here by sound.",
+  "message": "Food and plants form a natural everyday district, with neutral feeling. Meaning does most of the work."
+ },
+ {
+  "id": 18,
+  "name": "Reasons, rules and learning",
+  "theme": "Argument, explanation, law and learning: dispute, explain, ruling, progress, choose.",
+  "why_related": "Pockets on explanation (dispute, applicable, regarding, effectively), legal confinement and admission (imprisonment, surrendering), earning and learning (earned, ruling, studied), progress and choosing (progress, result, gained) and use (usage, applied, enhanced). Distinctive words (legitimacy, validity, enforce, provisions) are formal, legal and reasoning. They link as the language of justification and process.",
+  "message": "A formal, abstract register: how people argue, decide and enforce. Positive lean comes from words of progress and learning."
+ },
+ {
+  "id": 19,
+  "name": "Un- states and conditions",
+  "theme": "Words with un- describing things not done, not yet or not a state: unhardened, unfrozen, unsterile.",
+  "why_related": "Many pockets rely on un- (unhardened, unfettered, unfrozen, unroofed, uncrushed) and dis- or in- words (disunited, incontinently). Others are vivid adjectives like voluptuous, opulent, apoplectic and convulsively. The strongest link is the un- spelling; the physical un- words describe states of material, while the others share intense or excessive tone.",
+  "message": "The un- prefix again acts as glue, but here for physical and descriptive states rather than impossibility. Slightly negative."
+ },
+ {
+  "id": 20,
+  "name": "Evasive, unworthy and inadequate",
+  "theme": "Guarded, lacking or hard-to-grasp qualities: evasive, unworthy, tenuous, inexact, implausible.",
+  "why_related": "The first pockets are un- and in- words (unremittingly, unverified, injudicious, inexactness). Another is tenuously, intrusively, denounce (hard or hostile manner). There are also pockets of inventive, recover, revive and qualifiable, commensurate, commend, whose meaning is more positive. The link in the first set is spelling; the rest are loose pairs of meaning.",
+  "message": "A mixed boundary region between negation words and neutral abstract words. Not a single idea."
+ },
+ {
+  "id": 21,
+  "name": "The vital- family",
+  "theme": "Words built on vital-: vitalize, vitality, vitalised, vitalizing.",
+  "why_related": "A single 19-word spelling clump from one stem, all positive. Nothing else joined it, so the link is shared word piece and shared meaning of life and energy.",
+  "message": "A tiny word family so tight that it stands alone. Positive tone follows the meaning of vitality."
+ },
+ {
+  "id": 22,
+  "name": "Measures, size and computing",
+  "theme": "Length, width, input and calculation: shortest, lengthy, widen, enlarge, format.",
+  "why_related": "Pockets of widening and narrowing (widen, narrower, wideness), lengthening (lengthily, shortest, longest), coding and segmentation (coding, segmentation, lexicographic, specifier), and selling, titling and groups. Distinctive words are calculating, typesetting, digitize, computation. Shared idea: size, measure and numbers. Some words (writhed, outwit) are only here by form.",
+  "message": "A small region about measuring and processing. Fits a technical, mostly neutral set."
+ },
+ {
+  "id": 23,
+  "name": "Amor, chide and romanticise",
+  "theme": "Small spelling families: amor-, chi-, and -romanticise.",
+  "why_related": "Three tidy spelling clumps: amoral/amorous/amor, chide/chime/chive/chivalrous, and the romanticise/romanticize family. Only the romanticise group is clearly about one idea, and it is strongly positive. The amor- and chi- groups are linked by letters, not by meaning (amoral and amortize differ in sense).",
+  "message": "Mostly a spelling effect. It shows how the model puts words with the same opening letters together even when meaning differs."
+ },
+ {
+  "id": 24,
+  "name": "Sickness, tact and odd leftovers",
+  "theme": "A scattered region of illness, wounds, restraint, and miscellaneous words.",
+  "why_related": "Pockets are wounds and medicine (wound, medically, ailing, medicine), restraint and manner (tactful, terseness, taciturnly, guilefully, torturous), and mixed words (galore, sextet, orgasmic, mortem). Distinctive words (sickens, sickish, varicose, itchy) are bodily unease. The links are loose: body and illness for some, a letter-sound resemblance for others.",
+  "message": "The least coherent region. It is held together by weak connections, with a mildly negative sense from sickness."
+ },
+ {
+  "id": 25,
+  "name": "Function, change and capability",
+  "theme": "Abstract words of ability, change, adjustment and process: capability, changing, edits, allocation.",
+  "why_related": "Pockets of capability and time (capability, due, temporal, changing), finishing and aims (finish, edits, objective, attainable), adjusting and programmed (adjustment, allocation, computerized), and operations and contents (operations, observe, relational, account). Distinctive words (abstraction, implement, conceptual) are technical and managerial. Shared idea: how things work and get altered.",
+  "message": "The language of systems and processes, leaning positive because it speaks of ability and achievement."
+ },
+ {
+  "id": 26,
+  "name": "Visuals, devices and layers",
+  "theme": "Images, devices and things placed on or in layers: graphics, visual, layer, handset, switchboard.",
+  "why_related": "Pockets include worn items (hand, pocket, wears), photography (photographic, spotlight), flow and transmission (flow, volumes), movement and outline (traverse, boundaries, descends), mesh and layers, and roadwork and climbing. Distinctive words are compounds ending in -board and -line (switchboard, sightline, landline). Linked by images and equipment, with compounds pulled together by shared endings.",
+  "message": "Pictures, hardware and positions. A neutral, concrete-technical region."
+ },
+ {
+  "id": 27,
+  "name": "Doubt, trust and ruin",
+  "theme": "Worry, trust and spoiled things: horribly, ruination, doubters, weird, trusting.",
+  "why_related": "Pockets of strange (weirdly, bizarre, oddly), ruin (ruinously, ruination, ruinated: one stem), doubt and faith (violable, doubters, faithfully, hopelessness), cautious trust (reassuring, cautiously) and esteem (trusting, trust, satisfaction). Distinctive words (doubtfully, skeptically, pitifully, reassuringly) all describe certainty or its lack. Related by theme of confidence.",
+  "message": "Trust and doubt sit close even though they are opposite, because they describe the same dimension: how sure we are."
+ },
+ {
+  "id": 28,
+  "name": "Shape, filling and microscopy",
+  "theme": "Form and fill: shape, stretched, curved, filled, thin, plus scientific prefixes micro-, mono-, multi-.",
+  "why_related": "Pockets of shape and brightening (shape, filled, translucent, thinner), pressure and stretching (pressure, stretching, weld), lenses and layers (multilayered, lens, boldface), and mono-/bi- words (monotony, bilateral, monogenetic). Distinctive words are micro- and mono- terms (microscope, monolayer). Link: physical form, plus the prefixes the model reads.",
+  "message": "Mix of shape meaning and technical prefix families. Neutral overall."
+ },
+ {
+  "id": 29,
+  "name": "Makers, places and business",
+  "theme": "Places of making and trade: film, machine, office, studio, trading, showroom.",
+  "why_related": "Pockets of makers and crafts (maker, crafted, studio), games and activities (paced, game, suite), machines and movement (machine, slider, climb), film and indoors (footage, illustrated, mailroom), and trade (establishment, goods, clients). Distinctive words (salesroom, headquarters, workshop, showroom) are -room and -maker compounds. Related by work, business and production.",
+  "message": "Where things get made and sold. Positive lean fits words about creating and trading."
+ }
+]

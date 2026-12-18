@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Plants, bodies and things",
+  "theme": "Mostly concrete nouns: plants and food, body parts, drugs, jewellery, small objects and the odd proper name.",
+  "why_related": "The micro clumps here are all meaning-based and each is a mixed bag: a plant and food pocket (vegetable, elderflower, bread), a body and medical pocket (spine, thorax, drug), an object pocket (orb, beads, needle) and a food-and-culture pocket (quesadilla, cocktail). They sit together because they are all everyday physical things you can point at. The links are loose, since several pockets also hold odd rare words and names.",
+  "message": "Concrete, touchable nouns share one broad neighbourhood in this model, but it is a loose one with little internal order, as expected in a fuzzy PCA cloud."
+ },
+ {
+  "id": 1,
+  "name": "Un- words and -ly adverbs",
+  "theme": "A large region of un- words and -ly adverbs, leaning negative, where a word's form matters more than what it means.",
+  "why_related": "The big pockets mix un- words (untended, untried, unshrinking, uncomfortable), manner adverbs (harshly, quietly, nastily, speedily) and -ness or -ful nouns (lovingness, roomful). The link is mostly spelling: the model reads the un- piece and the -ly ending, so words that mean very different things land together. The tone leans negative partly because un- and unpleasant -ly words dominate.",
+  "message": "Prefix and suffix pieces pull words together as strongly as meaning does, so negation-by-spelling and adverb-by-ending form their own neighbourhood."
+ },
+ {
+  "id": 2,
+  "name": "Unwanted, subdued and unsettled",
+  "theme": "Words for being held back, worn down or left undone, with a mildly negative lean.",
+  "why_related": "Pockets such as the un- family (unfetter, unsent, unasked, untie), the drooping and falling words (stooping, drooping, staggers, thudding) and the injury and decline words (injury, demise, overripe, inflame) share a sense of things going slack, unfinished or damaged. The un- pocket is a spelling link; the drooping and decay pockets are a meaning link. The region is large and loose, so some pockets (styled, shaped, slop, vocal) fit only weakly.",
+  "message": "Un- spelling and a feeling of weakness or loss overlap here, so negation as a word piece and low mood as an idea end up as neighbours."
+ },
+ {
+  "id": 3,
+  "name": "Naming, art and -ation nouns",
+  "theme": "Abstract nouns about naming, describing and looking: art, language, terms, examination and people-agent nouns.",
+  "why_related": "Pockets include -ist and -or person words (educationist, perpetuator, incarcerator), examining words (perusal, peruse, gaze), language and art words (language, art, typeset, keyword) and -ation process nouns (consecration, canonization). The link is partly meaning (describing and looking at things) and partly suffix: -ation, -ist and -or endings pull words together. Some pockets, like the violence and chaos one, fit by tone rather than topic.",
+  "message": "The model groups formal, Latinate abstract nouns by their endings as much as by subject, so a vocabulary of long words clusters by shape."
+ },
+ {
+  "id": 4,
+  "name": "Abstract in- and -ness words",
+  "theme": "Long abstract words with in-, un- and -ness pieces, neutral overall.",
+  "why_related": "The pockets are made of un-/in- adjectives (uncompelling, unimpaired, unoffending), -ness and -ity nouns (endlessness, perversity, supremeness, abundance) and verbs of pressing or instilling (impassion, instill, invigorated). What links them is mainly the in-/un- prefix and the heavy Latin-style endings, with a mild shared theme of quality or degree. This is a diffuse region with no single topic.",
+  "message": "Long Latinate words about qualities cluster by word shape, so the map separates 'how a word is built' before 'what it is about'."
+ },
+ {
+  "id": 5,
+  "name": "Re- words and -ability nouns",
+  "theme": "Words built with re-, de- and -ability or -ment endings: undoing, redoing, rating and delimiting.",
+  "why_related": "Pockets include re- words (reinvade, reduplication, redecoration, reinforced), un- words about undoing (unmerge, uncoil, unburden, dismantle), and -ment, -ity nouns (powerment, rectitude, delimitation). The links are mostly spelling: the model reads the re- and un- pieces and treats them as neighbours. A thinner meaning thread is doing something again or reversing it, and being decisive (determined, escalate, dominance).",
+  "message": "Re- and un- are near opposites in meaning, yet sit side by side, because both are prefixes that signal an action done on top of another action."
+ },
+ {
+  "id": 6,
+  "name": "Long abstract -ity and -ive words",
+  "theme": "Long Latinate words about abstract qualities and doctrines, close to neutral in tone.",
+  "why_related": "The pockets mix -ism and -ity words (theatricality, amoralism, feministic), -ive and -able adjectives (demonstrative, expressionistic, remunerable, redemptive) and in-/non- words (nonunion, impenetrate, inexactness). These words share word shape (long, formal, suffix-heavy) far more than a topic. The theme leaning to argument, law and expression (exculpate, debated, coherent) is weak.",
+  "message": "Formal academic vocabulary forms a loose neighbourhood by shape, a reminder that the model reads sub-word pieces more than topics."
+ },
+ {
+  "id": 7,
+  "name": "Slang, blows and rough words",
+  "theme": "Short, rough, informal words: slang, hits, spills and breaks, leaning negative.",
+  "why_related": "Pockets include violent or messy action words (chopped, plummets, bursting, thundering, spew), slang and old forms (thee, lordship, twerp, scuse), and physical-pain or state words (fractured, riddled, ache, wetted, fogged, drugged). Their link is mainly tone and register: informal, blunt and often unpleasant. The pockets are small and varied, so the region reads as 'rough language' rather than one subject.",
+  "message": "Register matters: informal, harsh and slangy words sit apart from polite vocabulary, and they skew negative."
+ },
+ {
+  "id": 8,
+  "name": "Body, feeling and -ness states",
+  "theme": "Words for bodily and emotional states: pain, sensuality, illness and cold, in long -ness and -ic forms.",
+  "why_related": "Pockets include feeling-and-sense words (poignance, trepidation, wetness, steaminess, coldness), medical and illness words (hemophiliac, diabetic, rheumatic, hypoglycemia) and heavy abstract -ism words (patriarchal, despotic, asceticism). The meaning link is physical and emotional experience, often uncomfortable; the shared endings -ness, -ic and -ism add a spelling link on top.",
+  "message": "Bodily and emotional states cluster together, and the model puts them next to long suffixed forms, so experience and word shape overlap."
+ },
+ {
+  "id": 9,
+  "name": "Chat words and short reactions",
+  "theme": "Casual chat: comments, reactions, short feelings and informal talk.",
+  "why_related": "Pockets include comment and chat words (comment, commenting, previous, above, s), reaction words (laugh, chuckle, smirk, argh, shutup) and feelings (saddest, crappy, wishful). Their link is where the words come from: they read like forum comments and messages, so tone and style bring them together. Small, mixed and nearly neutral on average, it is one of the looser regions.",
+  "message": "Words used in online chat form their own neighbourhood, so the model picks up register and context as well as dictionary meaning."
+ },
+ {
+  "id": 10,
+  "name": "Ending, over- and re- verbs",
+  "theme": "Words about ending, going too far and starting again: over-, re- and verbs of stopping or breaking.",
+  "why_related": "The pockets include over- and re- words (overlarge, overflow, reinstated, reassume), ending and finishing words (ending, endless, aftermath, parting, quit), and force or violence verbs (murdering, penetrated, infiltrated, chopping). The over- and re- links are spelling; the ending-and-stopping theme is meaning. Distinctive words such as rollback, reset and ditch show the starting-over thread.",
+  "message": "Beginning and ending are close neighbours: words for stopping, resetting and going too far share a corner, helped by shared prefixes."
+ },
+ {
+  "id": 11,
+  "name": "Animals, food and odd nouns",
+  "theme": "Concrete nouns: animals, fish, food and everyday objects, plus oddly named things.",
+  "why_related": "The pockets include a fish word family (parrotfish, shellfish, dogfish, crayfish), animals and food (crocodile, cheese, marmot, goulash, tamale), and objects and body words (bone, pearl, costume, thigh). The fish pocket is a clear -fish spelling link; the rest links by being creatures, food or things. Some pockets (entree, blabber, gray) hold loose or unrelated words.",
+  "message": "Concrete creature and food nouns form a neighbourhood, and compound words like -fish are tied together by a shared word piece."
+ },
+ {
+  "id": 12,
+  "name": "Work, order and calculation",
+  "theme": "A positive region of work, rules and machines: industry, authority, computing and organisation.",
+  "why_related": "Pockets include industry and management words (machines, organized, workforce, administer, government), law and authority words (jurisdiction, authority, boundaries, succession) and notation and tools (numeral, graphics, programme, assembled). These share one strong idea: systems that people build and run. Positive sentiment is high (0.16) and only 8 percent of words are negative.",
+  "message": "Words about organised systems, law and computing share a tidy, positive neighbourhood: the model treats structure and administration as a single idea."
+ },
+ {
+  "id": 13,
+  "name": "Places, movement and contribution",
+  "theme": "Words about places, going and getting: destinations, regions, giving and receiving.",
+  "why_related": "Pockets include places and travel (foreign, national, suburbs, frontier, london, china, ships), going and starting words (departs, collected, destination, begin), and giving words (demanded, rewarded, contributed, accept). The links are meaning: movement between places and exchange of things. Distinctive common words like address, region, sale and grants point to places and transactions. A few pockets (sideways, dance, apocalypse) are looser.",
+  "message": "Travel, place names and exchange (giving, getting) sit together, so the model treats movement of people and goods as one theme."
+ },
+ {
+  "id": 14,
+  "name": "Tasks, progress and opportunity",
+  "theme": "Words for doing and progressing: tasks, steps, operations, opportunity and taking part.",
+  "why_related": "Pockets include task and process words (task, progression, matching, trial, gather), opportunity and reward words (obtain, awarding, opportunity, participated, solution) and operation words (operations, calculation, regulation, distribute). The link is meaning: getting something done step by step. A big pocket of direction words (forth, emerges, downward, pursuit) is less tied. Mildly positive overall.",
+  "message": "Getting things done (tasks, steps, outcomes) is a coherent neighbourhood, and it is a mildly positive one."
+ },
+ {
+  "id": 15,
+  "name": "Impossible and un- adjectives",
+  "theme": "Words about what cannot be done or should not be: in-, un- and mis- words and -ly adverbs of doubt or blame.",
+  "why_related": "The pockets include -able adjectives (approachable, lovability, reproachable), faulty or wrong-doing words (misconstrue, misunderstand, inaccurately, recklessly, wastefully) and un- words (untraced, uncertainly, unwitting). Most of the link is spelling: un-, in-, mis- and -able, -ly pieces. The meaning thread, about doubt, error and blame, explains the negative lean (51 percent negative).",
+  "message": "Negating prefixes and the sense of impossibility or error cluster tightly, and the model reads them as the same family."
+ },
+ {
+  "id": 16,
+  "name": "Isms, formal and abstract",
+  "theme": "Abstract academic words ending in -ism, -al and -ity: theories, forms and systems.",
+  "why_related": "The pockets include -ism words (humanism, professionalism, idealism, universalism, modernism), -al and -ive forms (categorical, contextual, transformational) and -ation words (excitation, stimuli, formalizer). They link mostly through the shared endings and a formal, academic register, with a mild thread of theory, form and structure. A small region with a positive lean.",
+  "message": "Academic isms are held together by suffix and register; the model marks formal vocabulary as its own area."
+ },
+ {
+  "id": 17,
+  "name": "Harsh -y and -ful descriptions",
+  "theme": "Descriptive -y and -ly words that mostly sound unpleasant, such as scruffy, horrid and wretched.",
+  "why_related": "The pockets include -ish and -y adjectives (glittery, boxy, bendy, weighty, summery), strong negative mood words (direful, wrathful, wretched, horrid, tearful) and physical-look words (warty, spiny, gristly, flowery). The link is largely the -y/-ful/-like ending, combined with a coarse, unflattering tone (57 percent negative). Distinctive words such as trashy, grimy and hideously support that.",
+  "message": "Words that describe appearance and manner with a -y ending sit together, and they skew harsh, so the model links a word's shape to its tone."
+ },
+ {
+  "id": 18,
+  "name": "Names, objects and everyday nouns",
+  "theme": "A mixed region of personal names, everyday objects, places and nouns, close to neutral.",
+  "why_related": "Pockets include first names and surnames (francisco, donald, phillip, kathy, steve), objects (rock, skirt, colander, revolver), and places and space words (planet, mars, sidewalk, landmass). The names pocket is a clear type link. The rest are loose collections of nouns. Distinctive common words such as nick, spencer and nobody show how many names sit here.",
+  "message": "Names are a word type the model keeps near each other, and everyday nouns surround them without a clear theme. This is one of the vaguest regions."
+ },
+ {
+  "id": 19,
+  "name": "Medicine, science and biology",
+  "theme": "Technical words from medicine, chemistry and biology, mostly neutral.",
+  "why_related": "Pockets include medical terms (medical, scientist, infirmary, tissue, serum, urology), drugs and chemistry (amphetamine, dopamine, acid, reagent, uranium), and lab words (extracellular, ultracentrifuge, metastatic). The link is meaning: the vocabulary of lab and clinic. Distinctive words like pathology, histology and biochemical support it. A few pockets (oration, liturgical, infernal) are looser.",
+  "message": "Scientific and medical vocabulary forms a coherent neighbourhood, with Greek and Latin roots helping hold it together."
+ },
+ {
+  "id": 20,
+  "name": "Quality nouns in -ness",
+  "theme": "Abstract -ness nouns for character and appearance, with a mild negative tilt.",
+  "why_related": "Nearly every pocket is -ness or -ity: sensuality, haughtiness, sexiness, sordidness, chasteness, courteousness and exuberance. The link is mostly the shared ending; the meaning thread is manners, looks and moral character. Sentiment is mildly negative (-0.13), driven by pocket 4 (haughtiness, sordidness, dreadfulness), but it is not clear whether that is meaning or the words that happen to take -ness.",
+  "message": "Words made with -ness cluster by suffix: describing a quality gets its own corner of the map, regardless of whether the quality is good or bad."
+ },
+ {
+  "id": 21,
+  "name": "-er people, birds and creatures",
+  "theme": "Agent nouns ending in -er and -man, plus birds and animals and some names.",
+  "why_related": "The pockets include -er doers (chatterer, whisperer, grazer, guzzler, hitchhiker), -man trades (sportsman, bricklayer, patrolman, coachman) and creatures (bird, bunny, slug, goose, macaw). The link is mainly the suffix: -er and -man mark someone who does something. The animals fit because many bird and animal nouns end in -er too. Near neutral sentiment.",
+  "message": "The suffix -er (and -man) gathers people and creatures by what they do, a clear case of word-ending outranking topic."
+ },
+ {
+  "id": 22,
+  "name": "Numbers, buying and short words",
+  "theme": "Short informal words: numbers, deals, buying and chat shorthand.",
+  "why_related": "Pockets include numbers (three, four, five, seven, thirty), buying and offers (prize, choices, stakes, rear) and short chat bits (tu, nbd, kk, m). What links them is mostly form and context: short, common tokens, often from transactional or casual text. Distinctive words like deal, buy, offer, bought and atm point to buying. A small, mixed region.",
+  "message": "Counting and buying words share a small neighbourhood with texting shorthand, so the map tracks usage style as well as meaning."
+ },
+ {
+  "id": 23,
+  "name": "Obscure science and biology",
+  "theme": "Rare scientific and medical words, with a mild negative tilt.",
+  "why_related": "The pockets include chemistry and mineral terms (benzyl, silica, amethyst, bisulphate, alkaline), body and disease terms (adenoid, myocardium, eczema, lesions, cystitis) and rare words (parasite, minutiae, plasticine). The link is meaning, with Greek and Latin roots helping. A small region, and many of the words are rare, which makes them sit loosely.",
+  "message": "Rare technical words form a small peripheral area, and illness-related terms bring a slightly negative tone."
+ },
+ {
+  "id": 24,
+  "name": "Judging, harm and admiring",
+  "theme": "Words about judging people and acts: admiration and blame, harm and thoroughness.",
+  "why_related": "Pockets include admiring words (admiration, enthused, envied, faithful, tremendous), blaming and harming words (victimized, derision, damaging, harm, plaguing) and belief words (believing, acknowledges, motivated). The shared idea is the evaluation of people and actions. The two tones are split: admiration pockets are positive, harm pockets are strongly negative, so the overall score looks neutral.",
+  "message": "Praise and blame share a neighbourhood, so the model groups words by the act of judging, not by good or bad feeling."
+ },
+ {
+  "id": 25,
+  "name": "Vehicles, buildings and machines",
+  "theme": "Concrete positive nouns: vehicles, buildings, devices and parts.",
+  "why_related": "The pockets include vehicles (freighter, rocket, cruiser, van, supercar), buildings and rooms (bedroom, penthouse, nightclub, fireplace) and devices and parts (flashgun, sprocket, shaft, valve, gadget). The distinctive words (minibus, depot, stagecoach, junkyard, speedway) support a meaning link: made things people travel in, live in or operate. Sentiment is mildly positive (0.10).",
+  "message": "Human-made structures and machines share a neighbourhood, with a gentle positive lean."
+ },
+ {
+  "id": 26,
+  "name": "Light, art and instruments",
+  "theme": "Words about light, art, performance and instruments: lighting, letters, observation and craft.",
+  "why_related": "Pockets include light and sky words (illuminated, earth, lighting, orbs, electric), makers and artists (illustrator, artists, filmmakers, carving, assemblage) and tools and venues (planetarium, observatory, workshop, theaters, audio). The link is meaning: seeing, making and displaying things. Sentiment is positive (0.11).",
+  "message": "Making, lighting and observing things sit together, so the model treats craft and display as related activities."
+ },
+ {
+  "id": 27,
+  "name": "Adverbs of feeling and manner",
+  "theme": "Short -ly adverbs of feeling and manner, mixing praise and blame in one pool.",
+  "why_related": "The pockets are nearly all -ly words: scarily, thoughtlessly, heartlessly, joylessly (negative), tremendously, magnificently, joyfully (positive), and wishfully, willfully, truthfully (neutral). The link is clearly spelling: the -ly ending. Inside the region the model separates by tone, with the strongest positive pocket (0.38) and the strongest negative (-0.27) close together.",
+  "message": "The -ly ending gathers adverbs together, and within them the model orders them by how good or bad the manner feels."
+ },
+ {
+  "id": 28,
+  "name": "Art, surfaces and scientific tools",
+  "theme": "A small positive region of art, surfaces, shapes and measuring devices.",
+  "why_related": "Pockets include art and space words (artwork, sculpture, canvas, spatial, environments), measuring instruments (microscope, spectrometer, reflector, condenser) and -graphic and -ologist words (holographic, geographic, archaeologist, graphologist). The link is meaning (looking at and describing surfaces and shapes) strengthened by shared Greek roots like -graph. Only 3 percent of words are negative.",
+  "message": "Art and instruments of measurement cluster together, and the Greek -graph and -meter pieces make the link both meaning and spelling."
+ },
+ {
+  "id": 29,
+  "name": "Un-, in- and -ably adjectives",
+  "theme": "Negated adjectives and adverbs: un-, in-, dis- words about what can't be done, said or proved.",
+  "why_related": "The pockets include un- adjectives (unfailing, unconquered, unresisting, unaffecting), dis-/in- words (disconcertingly, disinclined, insinuative, inclemency) and -able words (approvable, improvable, enviably, defensible). The link is spelling: the negating prefixes un-, in-, dis- and the -able and -ly pieces. A meaning thread of difficulty or limit exists but is weak. Leaning negative (53 percent negative).",
+  "message": "Negating prefixes group words the model reads as 'not X', so negativity here is partly a spelling effect and not only the meaning of the words."
+ }
+]

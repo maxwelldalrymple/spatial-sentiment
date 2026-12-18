@@ -1,0 +1,6842 @@
+[
+ {
+  "id": 0,
+  "n_items": 4105,
+  "avg_sentiment": 0.09,
+  "share_negative": 0.15,
+  "share_positive": 0.36,
+  "typical_items": [
+   "the emotion",
+   "the emotions",
+   "The emotions",
+   "the passion",
+   "passion",
+   "creativity",
+   "a life",
+   "satisfactions",
+   "accomplishment",
+   "creativeness",
+   "of passion",
+   "detail",
+   "in life",
+   "The fascination",
+   "emotion",
+   "of genuine excitement",
+   "intimateness",
+   "enjoyment",
+   "understanding",
+   "with a sense of pure wonderment and excitement",
+   "satisfaction",
+   "a purpose",
+   "life",
+   "A guilty pleasure",
+   "of pure wonderment and excitement"
+  ],
+  "distinctive_items": [
+   "accomplishment",
+   "satisfactions",
+   "in life",
+   "The emotions",
+   "the emotions",
+   "satisfaction",
+   "intimateness",
+   "passion",
+   "creativity",
+   "creativeness",
+   "emotion",
+   "a purpose",
+   "a life",
+   "of genuine excitement",
+   "understanding",
+   "the passion",
+   "life",
+   "detail",
+   "passion and attitude",
+   "of life and love"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 376,
+    "avg": 0.069,
+    "items": [
+     "the years",
+     "in years",
+     "timeframe",
+     "years",
+     "into a time period",
+     "of the year",
+     "of the Year",
+     "about time",
+     "years and years",
+     "time"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 360,
+    "avg": 0.159,
+    "items": [
+     "of love and companionship",
+     "with an intimate feeling , a saga of the ups and downs",
+     "the affection",
+     "exuberance and passion",
+     "the passion",
+     "with an intimate feeling , a saga of the ups and downs of friendships",
+     "an intimate feeling , a saga of the ups and downs of friendships",
+     "passion",
+     "on intimate relationships",
+     "Enduring love"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 234,
+    "avg": 0.215,
+    "items": [
+     "award",
+     "prize",
+     "prizes",
+     "honors",
+     "reward",
+     "awarder",
+     "awarders",
+     "contest",
+     "awards",
+     "rewarder"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 180,
+    "avg": 0.027,
+    "items": [
+     "In some ways",
+     "In many ways",
+     "some things",
+     "in every way",
+     "everything",
+     "to the way",
+     "few things",
+     "in a way",
+     "stuff",
+     "The way"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 175,
+    "avg": 0.052,
+    "items": [
+     "certainties",
+     "confusions",
+     "a clearer view",
+     "confusion",
+     "decision",
+     "confusional",
+     "choice",
+     "decisions",
+     "choices",
+     "particularity"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 156,
+    "avg": 0.283,
+    "items": [
+     "the lively intelligence",
+     "intellectualistic",
+     "the intelligence",
+     "intelligence",
+     "intellectualness",
+     "the intelligence of everyone",
+     "intelligences",
+     "smartness",
+     "smartnesses",
+     "a certain level of intelligence"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 141,
+    "avg": 0.088,
+    "items": [
+     "charitablenesses",
+     "charity",
+     "attention",
+     "fortune",
+     "loss",
+     "greater attention",
+     "attentions",
+     "poorness",
+     "philanthropy",
+     "notoriety"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 137,
+    "avg": 0.174,
+    "items": [
+     "accomplishment",
+     "in life",
+     "life",
+     "a life",
+     "on life",
+     "living their lives",
+     "in the life",
+     "about the life",
+     "regarding life",
+     "to his best work"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 111,
+    "avg": 0.047,
+    "items": [
+     "emotionality",
+     "the emotion",
+     "emotion",
+     "emotions",
+     "emotionalize",
+     "the emotions",
+     "The emotions",
+     "of emotion",
+     "an emotional level",
+     "powerful emotions"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 107,
+    "avg": -0.058,
+    "items": [
+     "the self-esteem",
+     "shamefulnesses",
+     "shamefulness",
+     "the struggle for self-esteem",
+     "shamelessnesses",
+     "hopelessness",
+     "shamelessness",
+     "vainness",
+     "in the face of life 's harshness",
+     "unpleasantness"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "n_items": 3295,
+  "avg_sentiment": 0.01,
+  "share_negative": 0.27,
+  "share_positive": 0.27,
+  "typical_items": [
+   "for a film that has nothing endearing about",
+   "at times overwrought comedy\\/drama that offers little insight into",
+   "The quirky drama touches the heart and",
+   "and well-realized drama that presents a fascinating glimpse of",
+   "a screenplay that glosses over",
+   "absorbing drama that reveals the",
+   "a screenplay that forces them",
+   "movie 's reality and stifling its",
+   "and convoluted action-comedy that does n't allow an earnest moment to pass without",
+   "very witty take on change , risk and romance , and the film uses humour to make its points about",
+   "a romantic comedy with outrageous tendencies , may be a mess in a lot of",
+   "change , risk and romance , and the film uses humour to make its points about",
+   "film 's welcome breeziness and some unbelievably hilarious moments -- most portraying the idiocy of the film industry -- make it mostly worth the",
+   "to be had from films crammed with movie references , but the fun wears thin -- then out",
+   "the fiction of the movie for",
+   "the film knows what 's unique and quirky about",
+   "A light , engaging comedy that fumbles away almost all of its",
+   "the film , sporting a breezy spontaneity and realistically drawn characterizations , develops into a significant character study that",
+   "warm human drama that remains vividly in",
+   "and subtly , the film , sporting a breezy spontaneity and realistically drawn characterizations , develops into a significant character study that is both",
+   "A well paced and satisfying little drama that deserved better than",
+   "a movie that tells stories that",
+   "story to suit the sensibilities of",
+   "a ) strained comedy that jettisons all opportunities for",
+   "The plot is plastered with one Hollywood cliche after another , most of which involve precocious kids getting the better of"
+  ],
+  "distinctive_items": [
+   "other films that actually tell a story worth caring about",
+   "turns into a dire drama partway through",
+   "terrible , banal dialogue ; convenient , hole-ridden plotting ; superficial characters and",
+   "A small gem of a movie that defies classification and is as thought-provoking as it",
+   "gets onto the screen just about as much of the novella as one could reasonably expect , and",
+   "is nowhere near as refined as all the classic dramas it borrows from",
+   "despite its overt self-awareness , parts of the movie still manage to break past the artifice and thoroughly engage you",
+   "The film has a laundry list of minor shortcomings , but",
+   "This is the sort of burly action flick where one coincidence pummels another , narrative necessity is a drunken roundhouse , and",
+   "The storytelling may be ordinary , but",
+   "the movies are about",
+   "The movie addresses a hungry need for PG-rated , nonthreatening family movies , but",
+   "turns into an engrossing thriller almost in spite of itself",
+   "flat-out amusing , sometimes endearing and often fabulous , with a solid cast , noteworthy characters , delicious dialogue and",
+   "what the film is really getting at",
+   "a film well worth seeing , talking and singing heads and all",
+   "A wildly erratic drama with sequences that make you",
+   "what the movies are about",
+   "The problems and characters it reveals are universal and involving , and",
+   "A mixed bag of a comedy that ca n't really be described as out"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 251,
+    "avg": 0.007,
+    "items": [
+     "better characters , some genuine quirkiness and",
+     "think much of its characters , its protagonist , or of",
+     "intriguing characters and",
+     "the characters and",
+     "does n't think much of its characters , its protagonist , or of us",
+     "'s a plethora of characters in",
+     "quirky characters and",
+     "The problematic characters and",
+     "characters are complex , laden with plenty of baggage and",
+     "the characters in the"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 241,
+    "avg": 0.057,
+    "items": [
+     "The film has an",
+     "films , featuring an",
+     "'s film is an",
+     "'s film is a",
+     "a film 's",
+     "film about",
+     "the film together with a",
+     "Hardly a film that comes along every",
+     "a film -- but",
+     "but still a film with all the"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 228,
+    "avg": 0.018,
+    "items": [
+     "story to suit the sensibilities of",
+     "tells a story as",
+     "a tale and",
+     "examination of the stories we",
+     "The story wraps back around on itself in the kind of",
+     "the artificial structure of the story and",
+     "the artificial structure of the story and the",
+     "narrative puzzle that interweaves individual stories , and",
+     "story is well told , and the",
+     "tale has been told and retold ; the"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 203,
+    "avg": 0.057,
+    "items": [
+     "undeniably moving film to experience , and",
+     "film 's ill-considered notion that",
+     "about the film , which very simply sets out to",
+     "film whose very subject is , quite pointedly , about",
+     "film itself is about something very interesting and odd that",
+     "An ambitious , serious film that manages to",
+     "movie 's reality and stifling its",
+     "allowing the film to paradoxically feel familiar and",
+     "film is confusing on one level or",
+     "film offers just enough insight to keep it from"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 185,
+    "avg": 0.043,
+    "items": [
+     "encourage young and",
+     "child 's desire to",
+     "kids often appear to",
+     "Children and",
+     "juvenile and",
+     "insight into one of the toughest ages a kid can go through",
+     "kids and",
+     "laughs and insight into one of the toughest ages a kid can go through",
+     "enjoys intentionally introducing your kids to",
+     "very enjoyable children 's"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 174,
+    "avg": 0.075,
+    "items": [
+     "to create an underplayed melodrama about family dynamics and",
+     "to create an underplayed melodrama about family dynamics and dysfunction that",
+     "melodrama about family dynamics and",
+     "an underplayed melodrama about family dynamics and dysfunction that harks back to",
+     "underplayed melodrama about family dynamics and dysfunction that",
+     "create an underplayed melodrama about family dynamics and dysfunction that",
+     "average coming-of-age tale elevated by the wholesome twist of a pesky mother interfering during her son 's",
+     "in conflict , inextricably entwined through family history , each seeing himself in the other , neither",
+     "an intriguing story of maternal instincts and",
+     "conflict as revealed through the eyes of some children who remain curious about each"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 120,
+    "avg": 0.158,
+    "items": [
+     "laughs at the expense of",
+     "the ` laughing with",
+     "few laughs but",
+     "There are laughs aplenty , and",
+     "of laughs that everyone can",
+     "laughing at the",
+     "of laughs -- sometimes a chuckle , sometimes a guffaw and",
+     "laughing at them",
+     "of laughs in this",
+     "It 's never laugh-out-loud funny , but"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 117,
+    "avg": 0.027,
+    "items": [
+     "comedy that frequently veers into",
+     "a comedy full of gentle humor that",
+     "comedy as we know it would n't exist without",
+     "A deviant topical comedy which is funny from",
+     "a comedy with",
+     "dark and quirky comedy , but",
+     "fresh , entertaining comedy that looks at",
+     "A light , engaging comedy that fumbles away almost all of its",
+     "A thoroughly entertaining comedy that",
+     "thoroughly entertaining comedy that"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 106,
+    "avg": 0.021,
+    "items": [
+     "the audience for",
+     "the audience , like",
+     "an audience to focus on",
+     "audience to focus on",
+     "the audience than",
+     "audiences to the edge of",
+     "audience among",
+     "an enthusiastic audience among",
+     "the audience was put through",
+     "the audience or"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 104,
+    "avg": -0.22,
+    "items": [
+     "the plot are relegated to",
+     "clever plot contrivances are as sharp as",
+     "to describe the plot and its",
+     "plot is very clever , but",
+     "its plots and characters to a few rather than dozens ... or if it were subtler ... or if it",
+     "The plot grows thin soon , and",
+     "It 's not a bad plot ; but",
+     "the plot and",
+     "at least three dull plots into one",
+     "out a tight plot with an"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "n_items": 5179,
+  "avg_sentiment": 0.02,
+  "share_negative": 0.22,
+  "share_positive": 0.28,
+  "typical_items": [
+   "wood",
+   "material",
+   "creature",
+   "wall",
+   "sound",
+   "knife",
+   "clothing",
+   "mud",
+   "liner",
+   "flesh",
+   "mortem",
+   "bird",
+   "fire",
+   "engine",
+   "bedsore",
+   "belt",
+   "skeleton",
+   "woodwork",
+   "cloth",
+   "soup",
+   "outfit",
+   "house",
+   "ships",
+   "bottom",
+   "board"
+  ],
+  "distinctive_items": [
+   "wood",
+   "material",
+   "clothing",
+   "knife",
+   "creature",
+   "wall",
+   "belt",
+   "mud",
+   "bird",
+   "board",
+   "toe",
+   "boat",
+   "shoe",
+   "sneaker",
+   "liner",
+   "engine",
+   "cloth",
+   "woodwork",
+   "roof",
+   "computer"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 273,
+    "avg": 0.04,
+    "items": [
+     "journalist",
+     "journalism",
+     "newsmaker",
+     "news",
+     "reporter",
+     "reporters",
+     "newsgathering",
+     "newsagent",
+     "journalists",
+     "tabloids"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 228,
+    "avg": 0.001,
+    "items": [
+     "toe",
+     "foot",
+     "shoe",
+     "feet",
+     "toes",
+     "the feet",
+     "ear",
+     "skeleton",
+     "legs",
+     "thighbone"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 202,
+    "avg": 0.088,
+    "items": [
+     "clothing",
+     "airplane",
+     "outfit",
+     "flyer",
+     "aircraftman",
+     "aircraft",
+     "plane",
+     "attire",
+     "airliner",
+     "flight"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 194,
+    "avg": -0.082,
+    "items": [
+     "thieves",
+     "stealings",
+     "our homes",
+     "theft",
+     "the trappings",
+     "The trappings",
+     "slavery",
+     "home",
+     "trap",
+     "thief"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 180,
+    "avg": 0.073,
+    "items": [
+     "material",
+     "materiality",
+     "to material",
+     "materialism",
+     "to the material",
+     "materialist",
+     "materialization",
+     "materials",
+     "secondhand material",
+     "the kind of material"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 180,
+    "avg": 0.031,
+    "items": [
+     "phones",
+     "cellphone",
+     "megaphone",
+     "CELL PHONE",
+     "telecom",
+     "devices",
+     "smartphone",
+     "iphone",
+     "speaker",
+     "dial"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 175,
+    "avg": 0.086,
+    "items": [
+     "sawhorse",
+     "horse",
+     "wood",
+     "horses",
+     "woodchuck",
+     "hobbyhorse",
+     "horseradish",
+     "woodcutter",
+     "warhorse",
+     "woodchopper"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 169,
+    "avg": -0.005,
+    "items": [
+     "movement",
+     "senselessness",
+     "to go through the motions",
+     "itself and retreats",
+     "going through the motions",
+     "movements",
+     "selflessness",
+     "mindlessness",
+     "retreatment",
+     "in motion"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 161,
+    "avg": -0.073,
+    "items": [
+     "dripper",
+     "washer",
+     "iron",
+     "rust",
+     "outwash",
+     "rustle",
+     "metalware",
+     "pipe",
+     "leak",
+     "washout"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 142,
+    "avg": -0.029,
+    "items": [
+     "headboard",
+     "bedding",
+     "board",
+     "wallboard",
+     "boards",
+     "bedraggle",
+     "bedclothes",
+     "sackcloth",
+     "blackboard",
+     "bed"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "n_items": 3897,
+  "avg_sentiment": -0.06,
+  "share_negative": 0.35,
+  "share_positive": 0.26,
+  "typical_items": [
+   "constriction",
+   "rescission",
+   "dissuasion",
+   "abstention",
+   "repercussion",
+   "repartee",
+   "nonrevenue",
+   "consignation",
+   "disinterment",
+   "dissidence",
+   "rectitude",
+   "entrustment",
+   "misrule",
+   "invigoration",
+   "conceits",
+   "reconstitution",
+   "impertinency",
+   "consonance",
+   "nonattainment",
+   "preemption",
+   "indignation",
+   "diffidence",
+   "byword",
+   "dissuader",
+   "desolation"
+  ],
+  "distinctive_items": [
+   "constriction",
+   "consignation",
+   "disinterment",
+   "rescission",
+   "rectitude",
+   "abstention",
+   "reconstitution",
+   "repartee",
+   "nonrevenue",
+   "nonattainment",
+   "repercussion",
+   "disconcertment",
+   "preemption",
+   "concoction",
+   "dissuasion",
+   "nonpermanent",
+   "absolution",
+   "dissidence",
+   "nonattendance",
+   "desolation"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 304,
+    "avg": 0.033,
+    "items": [
+     "reconstitution",
+     "reattempt",
+     "rectitude",
+     "reproach",
+     "retrial",
+     "reutilize",
+     "reattach",
+     "retranslate",
+     "reprehension",
+     "recantation"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 233,
+    "avg": 0.088,
+    "items": [
+     "goods",
+     "finance",
+     "asset",
+     "the market",
+     "buyer",
+     "assets",
+     "cash",
+     "a market",
+     "market",
+     "sale"
+    ]
+   },
+   {
+    "kind": "spelling",
+    "size": 182,
+    "avg": -0.434,
+    "items": [
+     "disinterest",
+     "dissuader",
+     "dissuasion",
+     "diffidence",
+     "dispensatory",
+     "disinterment",
+     "disrepute",
+     "dispensational",
+     "displease",
+     "dissidence"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 174,
+    "avg": -0.206,
+    "items": [
+     "abstention",
+     "insolation",
+     "insanitary",
+     "invigoration",
+     "deferent",
+     "absolution",
+     "inexpediency",
+     "insipidity",
+     "insipidness",
+     "denunciator"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 172,
+    "avg": 0.099,
+    "items": [
+     "on a certain level",
+     "levelness",
+     "on many levels",
+     "on so many levels",
+     "criteria",
+     "the level",
+     "certain level",
+     "characterisation",
+     "to a higher level",
+     "levels"
+    ]
+   },
+   {
+    "kind": "spelling",
+    "size": 155,
+    "avg": -0.347,
+    "items": [
+     "overexert",
+     "overtiredness",
+     "overtire",
+     "overeater",
+     "overtrade",
+     "overarch",
+     "overabundant",
+     "overexertion",
+     "overdraft",
+     "overbite"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 150,
+    "avg": 0.075,
+    "items": [
+     "limitedness",
+     "limitation",
+     "to an admittedly limited extent",
+     "an admittedly limited extent",
+     "limitations",
+     "extent",
+     "admittedly limited extent",
+     "reasoning",
+     "logic",
+     "restriction"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 141,
+    "avg": -0.276,
+    "items": [
+     "ungentle",
+     "unsoundness",
+     "unsent",
+     "unconcern",
+     "unsterile",
+     "unfound",
+     "unsettlement",
+     "unruliness",
+     "unshod",
+     "unpunctual"
+    ]
+   },
+   {
+    "kind": "spelling",
+    "size": 128,
+    "avg": 0.002,
+    "items": [
+     "pretention",
+     "pretence",
+     "preemption",
+     "preannounce",
+     "prefabrication",
+     "pre",
+     "preconcert",
+     "predilection",
+     "precession",
+     "preshow"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 127,
+    "avg": -0.025,
+    "items": [
+     "interspatial",
+     "interlocution",
+     "intercession",
+     "interloper",
+     "intermittence",
+     "interspecies",
+     "intersession",
+     "interlope",
+     "intermixture",
+     "interlocutory"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "n_items": 2090,
+  "avg_sentiment": 0.03,
+  "share_negative": 0.17,
+  "share_positive": 0.23,
+  "typical_items": [
+   "in enough clever and",
+   "the sensational and",
+   "compelling and",
+   "to watch , an interesting and",
+   "encountering the",
+   "life and",
+   "in entertaining itself",
+   "sensational and",
+   "lives and",
+   "to think of it",
+   "entertainment and",
+   "revealing the",
+   "to watch , and it 's a worthy entry in",
+   "Everything about The",
+   "clever moments and",
+   "entertaining enough , but",
+   "An experience so engrossing it",
+   "a reminder of the",
+   "yet compelling to",
+   "and compelling , engrossing and",
+   "'s successes , with",
+   "relate to , it",
+   "a clever and",
+   "than a few moments that are insightful enough to",
+   "moments and"
+  ],
+  "distinctive_items": [
+   "to think of it",
+   "life and",
+   "entertaining enough , but",
+   "compelling and",
+   "lives and",
+   "in entertaining itself",
+   "this way and",
+   "entertainment and",
+   "than it",
+   "at this and its",
+   "An experience so engrossing it",
+   "all about",
+   "Only about",
+   "of the idea itself",
+   "while entertaining them",
+   "to watch -- but",
+   "sensational and",
+   "clever moments and",
+   "By the end of it all",
+   "seems to care about"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 259,
+    "avg": 0.179,
+    "items": [
+     "entertaining enough , but",
+     "more interested in entertaining itself",
+     "entertaining itself than in",
+     "in entertaining itself",
+     "or entertaining as Analyze This , but it",
+     "mildly entertaining , especially if you find comfort in",
+     "almost all of its accumulated enjoyment with",
+     "be entertained by the",
+     "entertain or",
+     "entertainment and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 155,
+    "avg": -0.077,
+    "items": [
+     "to think of it",
+     "Think of it",
+     "think of",
+     "bad , that it 's almost worth seeing because it",
+     "thinking about how",
+     "do n't want to think too much about what 's going on",
+     "bad , that it 's almost worth seeing because it 's",
+     "want to think too much about what 's going on",
+     "what you know when deciding to see it",
+     "think too much about what 's going on"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 127,
+    "avg": 0.023,
+    "items": [
+     "to themselves",
+     "ourselves",
+     "themselves and",
+     "'s successes , with",
+     "of themselves",
+     "themselves",
+     "opportunity and",
+     "about themselves",
+     "yourselves",
+     "worthy and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 119,
+    "avg": 0.058,
+    "items": [
+     "illuminating study of",
+     "has merit and",
+     "of merit as this one come along",
+     "urgency and",
+     "a rewarding one",
+     "merit it",
+     "rewarding one",
+     "respect for the",
+     "and unexpectedly insightful examination of",
+     "to pass up , and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 117,
+    "avg": -0.003,
+    "items": [
+     "All but",
+     "it other than",
+     "than it",
+     "another",
+     "but each",
+     "that",
+     "all",
+     "but",
+     "all as",
+     "either"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 105,
+    "avg": 0.088,
+    "items": [
+     "An ambitious and",
+     "too enigmatic and overly ambitious to",
+     "ambition and",
+     "ambitious and",
+     "immensely ambitious , different than",
+     "bigger and more ambitious than the",
+     "immensely ambitious , different than anything that 's been done before and",
+     "immensely ambitious , different than anything that 's been done before and amazingly successful in",
+     "immensely ambitious , different than anything that 's been done before",
+     "may be a bit too enigmatic and overly ambitious to"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 102,
+    "avg": 0.031,
+    "items": [
+     "off and",
+     "holding it",
+     "approaching the",
+     "take off",
+     "hold over",
+     "bring off",
+     "compensate for the",
+     "way to turn the",
+     "off their",
+     "fit in and gain the"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 93,
+    "avg": 0.113,
+    "items": [
+     "tale probes the ambiguous welcome extended by Iran to the Afghani refugees who streamed across its borders , desperate for work and",
+     "engrossing Iranian film about",
+     "Iranian film about two itinerant teachers and some lost and desolate people they encounter in a place where war has savaged the lives and liberties of the",
+     "tale probes the ambiguous welcome extended by Iran to the Afghani refugees who streamed across its",
+     "or gripping film from Iran -- or , indeed , by",
+     "soul-stirring documentary about the Israeli\\/Palestinian conflict as revealed through the eyes of some",
+     "the Israeli\\/Palestinian conflict as revealed through the eyes of some children who remain curious about each other against",
+     "and heart-affecting film about the desperate attempts of Vietnamese refugees living in U.S. relocation camps to keep their hopes alive in",
+     "the Israeli\\/Palestinian conflict as revealed through the eyes of some",
+     "about the Israeli\\/Palestinian conflict as revealed through the eyes of some children who remain curious about each other against all"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 83,
+    "avg": 0.093,
+    "items": [
+     "lives and",
+     "life and",
+     "alive and",
+     "life or",
+     "an open mind and",
+     "'s once promising career and the",
+     "Life or Something Like It is very much in the",
+     "conscious of the effort it",
+     "of one of life 's",
+     "work aspired to"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 73,
+    "avg": -0.083,
+    "items": [
+     "Pokemon 4Ever practically assures that the pocket monster movie franchise is nearly ready to keel over",
+     "through , the characters in Swimfan seem motivated by nothing short of",
+     "film is insightful about Kissinger 's",
+     "unnecessary and clumsy last scene , ` Swimfan ' left me",
+     "characters in Swimfan seem motivated by",
+     "Swimfan , like Fatal Attraction , eventually goes overboard with",
+     "and clumsy last scene , ` Swimfan ' left me",
+     "film , one is left with the inescapable conclusion that Hitchens ' obsession with Kissinger is , at",
+     "Swimfan ) falls victim to sloppy plotting , an insultingly unbelievable final act and a villainess who",
+     "Supposedly , Pokemon ca n't be killed , but Pokemon 4Ever practically assures that the pocket monster movie franchise is nearly ready to keel over"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "n_items": 3960,
+  "avg_sentiment": 0.04,
+  "share_negative": 0.22,
+  "share_positive": 0.29,
+  "typical_items": [
+   "One of the best of a growing strain of daring films",
+   "a film worth watching",
+   "the filmmaking",
+   "the kind of film",
+   "the film to be made",
+   "a different kind of film",
+   "A film",
+   "A film that is",
+   "a film that is",
+   "'s the type of film",
+   "film to watch",
+   "with an astoundingly rich film",
+   "the filmmaking may be a bit disjointed",
+   "films",
+   "the perfect kind of film",
+   "disquieting and thought-provoking film",
+   "many film",
+   "an extraordinary film",
+   "The film",
+   "The film 's few ideas",
+   "has a film",
+   "important film",
+   "film is , aptly enough , a challenge",
+   "a movie has",
+   "the film , and at times"
+  ],
+  "distinctive_items": [
+   "One of the best of a growing strain of daring films",
+   "a film worth watching",
+   "the kind of film",
+   "a different kind of film",
+   "at least three films",
+   "the film to be made",
+   "the filmmaking",
+   "the filmmaking may be a bit disjointed",
+   "a worthwhile addition to a distinguished film legacy",
+   "film to watch",
+   "for at least three films",
+   "intended to be a different kind of film",
+   "the perfect kind of film",
+   "certain movies",
+   "a way that few movies have ever approached",
+   "to be had from films crammed with movie references",
+   "a worthwhile topic for a film",
+   "A moving and important film",
+   "many film",
+   "of other films"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 317,
+    "avg": 0.049,
+    "items": [
+     "The film",
+     "films",
+     "other films",
+     "of other films",
+     "certain movies",
+     "many film",
+     "many movies",
+     "the movies",
+     "at least three films",
+     "film , and the movie"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 194,
+    "avg": 0.082,
+    "items": [
+     "An enigmatic film",
+     "film emerges with yet another remarkable yet shockingly little-known perspective",
+     "A film without surprise",
+     "a startling film",
+     "A moving and important film",
+     "The film 's few ideas",
+     "with an astoundingly rich film",
+     "the film 's bizarre developments",
+     "important film",
+     "film is , aptly enough , a challenge"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 169,
+    "avg": 0.051,
+    "items": [
+     "screen",
+     "the screen at times",
+     "screens",
+     "to screen",
+     "what is on the screen",
+     "the big-screen experience",
+     "big-screen experience",
+     "of the screen at times",
+     "The immersive powers of the giant screen",
+     "what works on screen"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 168,
+    "avg": -0.042,
+    "items": [
+     "the theater feeling",
+     "a theater",
+     "the theater world",
+     "theater",
+     "doing in the theater",
+     "theater feeling",
+     "in the theater world",
+     "walk into the theater",
+     "a spectacular piece of theater",
+     "sneak out of the theater"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 160,
+    "avg": 0.132,
+    "items": [
+     "One of the best of a growing strain of daring films",
+     "the filmmaking",
+     "uncompromising film",
+     "film experiences",
+     "the perfect kind of film",
+     "solid filmmaking",
+     "afflicting films",
+     "a worthwhile addition to a distinguished film legacy",
+     "most ingenious film",
+     "a worthwhile topic for a film"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 159,
+    "avg": -0.009,
+    "items": [
+     "film footage",
+     "a straight-to-video movie",
+     "straight-to-video movie",
+     "footage",
+     "videos",
+     "The footage",
+     "the video store",
+     "to the video store",
+     "home video",
+     "might inspire a trip to the video store -- in search of a better movie experience"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 157,
+    "avg": 0.188,
+    "items": [
+     "entertaining documentary",
+     "a documentary to be utterly entranced by its subject and still show",
+     "documentary",
+     "Less-than-compelling documentary",
+     "effective documentary",
+     "A fine documentary",
+     "TV documentary",
+     "is the best kind of documentary",
+     "A worthwhile documentary",
+     "quite revelatory documentary"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 149,
+    "avg": 0.051,
+    "items": [
+     "in convoluted melodrama",
+     "convoluted melodrama",
+     "the making of melodrama",
+     "of melodrama",
+     "melodramas",
+     "toward melodrama",
+     "underplayed melodrama",
+     "mired in convoluted melodrama",
+     "melodrama",
+     "the melodramatic aspects"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 145,
+    "avg": 0.048,
+    "items": [
+     "Hollywood concoction",
+     "a Hollywood production",
+     "Hollywood production",
+     "hollywood",
+     "simplistic as a Hollywood production",
+     "Hollywood counterparts",
+     "sharp , overmanipulative Hollywood practices",
+     "pure Hollywood",
+     "Hollywood practices",
+     "present Hollywood"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 139,
+    "avg": -0.007,
+    "items": [
+     "Saturday morning cartoons",
+     "animated TV series",
+     "TV episodes",
+     "cartoon",
+     "cartoons",
+     "original cartoon",
+     "The cartoon that is n't really good enough to be on afternoon TV",
+     "from its other animated TV series",
+     "its other animated TV series",
+     "the first cartoon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "n_items": 2441,
+  "avg_sentiment": 0.07,
+  "share_negative": 0.17,
+  "share_positive": 0.33,
+  "typical_items": [
+   "thrilling moments and a couple of good performances , but the",
+   "sensational denouements , and",
+   "it taps into genuine artistic befuddlement , and at the",
+   "a world of artistic abandon and",
+   "An indispensable peek at the art and",
+   "the emotions and",
+   "and sympathy into a story about",
+   "playful and haunting , an in-depth portrait of an",
+   "performances ... while demonstrating vividly that the beauty and power of",
+   "as more of a poetic than a strict reality , creating an intriguing species of artifice that gives The",
+   "aesthetically and",
+   "a travesty of the genre and",
+   "and the delicate performances by",
+   "engrossing and grim portrait of",
+   "and loss and time and art with",
+   "a vivid imagination and an impressive style that",
+   "the genre and even as",
+   "the dramatic conviction that underlies the",
+   "entertainment but an uncompromising attempt by one artist to think about another",
+   "the elaborateness of the artist 's",
+   "'s charisma and",
+   "a quietly introspective portrait of",
+   "of its epic scope , but because of the startling intimacy it achieves despite",
+   "The somber pacing and",
+   "of heartfelt performances , it"
+  ],
+  "distinctive_items": [
+   "a world of artistic abandon and",
+   "a travesty of the genre and",
+   "the lively intelligence of the artists and",
+   "but an uncompromising attempt by one artist to think about another",
+   "could be , by its art and heart , a necessary one",
+   "the effort to share his impressions of life and loss and time and art with us",
+   "aesthetically and",
+   "pointed personalities , courage , tragedy and",
+   "an uncompromising attempt by one artist to think about another",
+   "Transcends its agenda to deliver awe-inspiring , at times sublime , visuals and",
+   "no denying the talent of the creative forces behind it",
+   "is sentimental but feels free to offend , is analytical and then surrenders to the illogic of its characters , is about grief and",
+   "'s dark and tragic , and",
+   "it could be , by its art and heart , a necessary one",
+   "all the emotions and",
+   "the performances and",
+   "shows how deeply felt emotions can draw people together across the walls that might otherwise separate them",
+   "effort to share his impressions of life and loss and time and art with us",
+   "a surfeit of weighty revelations , flowery dialogue , and nostalgia for the past and",
+   "I guess , about artifice and acting and"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 386,
+    "avg": 0.06,
+    "items": [
+     "a deeply humanistic artist who , in spite of all that he 's witnessed , remains surprisingly idealistic , and retains an extraordinary faith in the ability of images to communicate the truth of the",
+     "the elaborateness of the artist 's",
+     "a world of artistic abandon and",
+     "An indispensable peek at the art and",
+     "playful and haunting , an in-depth portrait of an",
+     "an uncompromising attempt by one artist to think about another",
+     "it taps into genuine artistic befuddlement , and at the",
+     "engrossing and grim portrait of",
+     "but an uncompromising attempt by one artist to think about another",
+     "that works both as a detailed personal portrait and as a rather frightening examination of"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 216,
+    "avg": -0.0,
+    "items": [
+     "night and",
+     "some outrageously creative action in The Transporter ... ( b ) ut by the",
+     "to light on the",
+     "of warmth to",
+     "'s climactic shootout -- and",
+     "with spikes of",
+     "road ... But",
+     "the breathtaking landscapes and villainous varmints there to distract you",
+     "out gunning to",
+     "it and another night of"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 119,
+    "avg": 0.077,
+    "items": [
+     "the emotions and",
+     "emotions into the",
+     "conflicted emotions that carries it",
+     "overwrought emotion of",
+     "our emotions into",
+     "anchor the emotional connections that",
+     "all the emotions and",
+     "your emotions , taking them to",
+     "the emotions and life experiences he 's",
+     "emotionally and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 118,
+    "avg": 0.085,
+    "items": [
+     "scenery , it 's about as exciting as",
+     "scenery , vibe and",
+     "scenery , vibe and all",
+     "teeming and often unsettling landscape , and",
+     "lush scenery of",
+     "faux-urban vibe and",
+     "on the chills and heavy on the atmospheric weirdness , and there are moments of",
+     "tumultuous surroundings of Los Angeles , where feelings of",
+     "city 's",
+     "chilling and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 113,
+    "avg": 0.304,
+    "items": [
+     "performances and",
+     "the performances and",
+     "performances are amiable and",
+     "several fine performances , it",
+     "performances are amiable and committed , and the",
+     "Performances all around",
+     "performances that come with it",
+     "performances , but what 's missing from this",
+     "the performances that come with it",
+     "The performances are amiable and committed , and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 112,
+    "avg": 0.026,
+    "items": [
+     "a dramatic actor -- just not in this",
+     "the acting is fresh and unselfconscious , and",
+     "of the lead actors a lot and they manage to squeeze a",
+     "acting is just fine , but there 's",
+     "acting and",
+     "There are weird resonances between actor and role here , and",
+     "see three splendid actors turn a",
+     "impeccable acting ... and",
+     "The acting , for the most part , is terrific , although the actors must struggle with",
+     "actor and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 97,
+    "avg": 0.082,
+    "items": [
+     "who casting and",
+     "the cast , a sense of",
+     "The cast is spot on",
+     "The cast is spot on and",
+     "cast is one of",
+     "of the cast is as",
+     "the cast comes across as",
+     "the cast members , who seem bound and",
+     "With a cast that includes some",
+     "the cast , a"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 91,
+    "avg": 0.057,
+    "items": [
+     "the assembled talent and",
+     "no denying the talent of the creative forces behind it",
+     "with a questioning heart and",
+     "courage in the face of",
+     "from the awkwardness that results from adhering to the",
+     "of these events but the",
+     "heart and",
+     "it has all the heart of",
+     "to recapturing the brilliance of his",
+     "its courageousness , and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 90,
+    "avg": 0.055,
+    "items": [
+     "the genre and another",
+     "the genre and even as",
+     "a travesty of the genre and",
+     "the genre as",
+     "his genre and",
+     "lacks the utter authority of a genre gem , there 's a",
+     "work in this genre since the",
+     "a genre that",
+     "the genre 's definitive , if",
+     "a retooled genre piece , the tale of a guy and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 89,
+    "avg": 0.052,
+    "items": [
+     "in conflict , inextricably entwined through",
+     "conflict and",
+     "conflict that came to",
+     "interesting to witness the conflict from",
+     "the dramatic conviction that underlies the",
+     "that The Road to Perdition leads to a",
+     "conflict as",
+     "conflict , just like",
+     "all , Road to Perdition is more in love with strangeness than",
+     "reflective and"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "n_items": 3680,
+  "avg_sentiment": 0.09,
+  "share_negative": 0.17,
+  "share_positive": 0.38,
+  "typical_items": [
+   "artistic brilliance",
+   "art",
+   "aestheticism",
+   "The music",
+   "depiction",
+   "a masterful piece of artistry",
+   "poetry",
+   "poeticize",
+   "a compelling journey",
+   "likeness",
+   "the performances",
+   "poetic imagery",
+   "dramatic performance",
+   "of fascinating performances",
+   "artwork",
+   "The mesmerizing performances",
+   "an artistry",
+   "depictions",
+   "a work of art",
+   "the cool presence",
+   "artistry",
+   "vivid , convincing performances",
+   "a sincere performance",
+   "in a fairly irresistible package full of privileged moments and memorable performances",
+   "music"
+  ],
+  "distinctive_items": [
+   "artistic brilliance",
+   "a masterful piece of artistry",
+   "The music",
+   "art",
+   "aestheticism",
+   "an artistry",
+   "poetry",
+   "poetic imagery",
+   "artwork",
+   "the performances",
+   "The mesmerizing performances",
+   "music",
+   "poeticize",
+   "performance art",
+   "artistry",
+   "a work of art",
+   "of fascinating performances",
+   "artists",
+   "a meditation",
+   "A meditation"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 305,
+    "avg": 0.136,
+    "items": [
+     "the Catholic",
+     "church",
+     "catholicism",
+     "congregation",
+     "churchlike",
+     "clergy",
+     "seminary",
+     "priest",
+     "pastor",
+     "toward sainthood"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 268,
+    "avg": 0.142,
+    "items": [
+     "artwork",
+     "an artistry",
+     "a work of art",
+     "art",
+     "what art",
+     "the condition of art",
+     "the artist 's conceptions",
+     "a masterful piece of artistry",
+     "artistry",
+     "'s paintings and in the process"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 235,
+    "avg": 0.365,
+    "items": [
+     "exceptional performances",
+     "performances",
+     "several fine performances",
+     "the performances",
+     "several strong performances",
+     "some phenomenal performances",
+     "remarkable performances",
+     "give full performances",
+     "of fascinating performances",
+     "fine performances"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 201,
+    "avg": 0.103,
+    "items": [
+     "cities",
+     "urbanity",
+     "the city",
+     "city",
+     "a City",
+     "urbaneness",
+     "urbanism",
+     "urban life",
+     "suburbia",
+     "urbanite"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 161,
+    "avg": 0.152,
+    "items": [
+     "sports",
+     "sport",
+     "baseball",
+     "athletes",
+     "basketball",
+     "athletics",
+     "a unique sport",
+     "the athleticism",
+     "sportsmen",
+     "hockey"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 150,
+    "avg": 0.086,
+    "items": [
+     "color",
+     "southeastward",
+     "colors",
+     "northerner",
+     "northeastward",
+     "southeaster",
+     "southwestward",
+     "ring",
+     "northside",
+     "rainbow"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 135,
+    "avg": -0.009,
+    "items": [
+     "furiousness",
+     "painfulness",
+     "discomforts",
+     "outbursts",
+     "extreme unease",
+     "unsettledness",
+     "pain",
+     "for extreme unease",
+     "the unexplainable pain",
+     "unease"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 117,
+    "avg": -0.117,
+    "items": [
+     "disaster",
+     "a lot of emotional resonance",
+     "grimness",
+     "Of Disaster",
+     "an undeniably worthy and devastating experience",
+     "on the anguish",
+     "on both the profoundly devastating events",
+     "most intense psychological mysteries",
+     "weepies",
+     "an important crisis"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 109,
+    "avg": 0.194,
+    "items": [
+     "music",
+     "dancing and music",
+     "The music",
+     "music , dance",
+     "of dancing and fabulous music",
+     "about music",
+     "there 's the music",
+     "musicality",
+     "lively songs",
+     "energetic music"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 99,
+    "avg": 0.137,
+    "items": [
+     "A meditation",
+     "a meditation",
+     "an interesting meditation",
+     "a compelling journey",
+     "a funny and weird meditation",
+     "spirit and sense",
+     "with the fullness of spirit and sense",
+     "A moving story of determination and the human spirit",
+     "meditation",
+     "promising meditation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "n_items": 1445,
+  "avg_sentiment": 0.08,
+  "share_negative": 0.2,
+  "share_positive": 0.38,
+  "typical_items": [
+   "The acting",
+   "well-acted , and finely directed",
+   "with some fine acting",
+   "Chilling , well-acted , and finely directed",
+   "of good acting",
+   "extraordinarily well-acted",
+   "solid acting",
+   "acting",
+   "action , good acting",
+   "Fine acting",
+   "impeccable acting",
+   "simple , but gritty and well-acted",
+   "casts attractive and talented actors and uses a magnificent",
+   "good acting",
+   "the casting",
+   "is also beautifully acted",
+   "some very good acting",
+   "Well cast and well directed - a powerful",
+   "the nerve-raked acting",
+   "sincere acting",
+   "and talented actors and uses a magnificent",
+   "that substitute for acting",
+   "casting , often resurrecting performers who rarely work in movies now ... and drawing flavorful performances from bland",
+   "decent acting",
+   "to mesmerize , astonish and entertain"
+  ],
+  "distinctive_items": [
+   "The acting",
+   "well-acted , and finely directed",
+   "with some fine acting",
+   "of good acting",
+   "Chilling , well-acted , and finely directed",
+   "solid acting",
+   "the cast is impressive",
+   "extraordinarily well-acted",
+   "good acting",
+   "some very good acting",
+   "simple , but gritty and well-acted",
+   "acting",
+   "Fine acting",
+   "The actors are appealing",
+   "impeccable acting",
+   "the casting",
+   "is also beautifully acted",
+   "decent acting",
+   "sincere acting",
+   "the nerve-raked acting"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 139,
+    "avg": 0.023,
+    "items": [
+     "The acting",
+     "acting",
+     "of good acting",
+     "good acting",
+     "The actors are appealing",
+     "some very good acting",
+     "action , good acting",
+     "writing and acting",
+     "'s credit , the acting is",
+     "that substitute for acting"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 125,
+    "avg": 0.06,
+    "items": [
+     "colorful",
+     "black",
+     "dark green",
+     "gray",
+     "white",
+     "yellow",
+     "grey",
+     "uncolored",
+     "reddish",
+     "Black and White"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 117,
+    "avg": 0.119,
+    "items": [
+     "Warm and exotic",
+     "warm",
+     "warmish",
+     "bright",
+     "warmer",
+     "chilly",
+     "brighter",
+     "warmest",
+     "A chilly",
+     "warm and well-told"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 78,
+    "avg": 0.147,
+    "items": [
+     "the film 's comic",
+     "The enormous comic potential",
+     "comic",
+     "the stand-up comic",
+     "the comic",
+     "of Hollywood 's comic-book",
+     "the actors ' perfect comic timing and sweet",
+     "the best of Hollywood 's comic-book",
+     "with cartoonish violence and comic-strip",
+     "modestly comic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 78,
+    "avg": -0.038,
+    "items": [
+     "JFK was long , intricate , star-studded and visually flashy , Interview with the Assassin draws",
+     "throughout ... but the movie has a tougher time balancing its violence with Kafka-inspired",
+     "'s assassination and revealing nothing about the pathology it pretends to investigate",
+     "ca n't rescue Adrian Lyne 's Unfaithful from its sleazy moralizing",
+     "Matrix ' - style massacres erupt throughout ... but the movie has a tougher time balancing its violence with Kafka-inspired",
+     "Interview With the Assassin is structured less as a documentary and more as a found",
+     "the Assassin is structured less as a documentary and more as a found relic , and as such the film has a difficult time shaking",
+     "covering all the drama in Frida 's life and more time spent",
+     "Interview with the Assassin draws",
+     "Total Recall and Blade Runner ) , although its plot may prove too convoluted for fun-seeking"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 71,
+    "avg": 0.116,
+    "items": [
+     "casts attractive and talented actors and uses a magnificent",
+     "the cast is impressive",
+     "casting , often resurrecting performers who rarely work in movies now ... and drawing flavorful performances from bland",
+     "The cast is top-notch",
+     "Having had the good sense to cast actors who are , generally speaking , adored by the movie-going public",
+     "Well cast and well directed - a powerful",
+     "casting to its great credit , as well as one terrific",
+     "irony is that this film 's cast is uniformly superb",
+     "and talented actors and uses a magnificent",
+     "cast is top-notch"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 62,
+    "avg": 0.159,
+    "items": [
+     "'s a brave attempt to tap into the heartbeat of the world , a salute to the universal language of rhythm and a zippy sampling of sounds",
+     "a stirring",
+     "a brave attempt to tap into the heartbeat of the world , a salute to the universal language of rhythm and a zippy sampling of sounds",
+     "brave attempt to tap into the heartbeat of the world , a salute to the universal language of rhythm and a zippy sampling of sounds",
+     "tap into the heartbeat of the world , a salute to the universal language of rhythm and a zippy sampling of sounds",
+     "stirring",
+     "is truly stirring",
+     "stirred",
+     "seem to get a coherent rhythm going",
+     "the heartbeat of the world , a salute to the universal language of rhythm and a zippy sampling of sounds"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 58,
+    "avg": 0.187,
+    "items": [
+     "leads",
+     "well-acted , and finely directed",
+     "extraordinarily well-acted",
+     "lead",
+     "the lead",
+     "The two leads",
+     "The two leads , nearly perfect in their roles , bring a heart and reality that buoy",
+     "a typical romantic lead",
+     "acted",
+     "in the lead"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 56,
+    "avg": 0.035,
+    "items": [
+     "an opportunity to triumphantly sermonize",
+     "to triumphantly sermonize",
+     "sermonize",
+     "have an opportunity to triumphantly sermonize",
+     "might have an opportunity to triumphantly sermonize",
+     "preaching",
+     "might have an opportunity to triumphantly sermonize , and too few that allow us to wonder",
+     "of preaching to the converted",
+     "in which the hero might have an opportunity to triumphantly sermonize",
+     "too many scenarios in which the hero might have an opportunity to triumphantly sermonize"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 55,
+    "avg": 0.183,
+    "items": [
+     "performance that is nothing short of mesmerizing",
+     "to mesmerize , astonish and entertain",
+     "The performances are amiable and committed",
+     "performances elicit",
+     "played with performances that are all understated and touching",
+     "performances are so well tuned",
+     "performing",
+     "pain , the performances are so stylized as to be",
+     "mesmerizing",
+     "increasingly mesmerizing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "n_items": 4149,
+  "avg_sentiment": 0.05,
+  "share_negative": 0.22,
+  "share_positive": 0.33,
+  "typical_items": [
+   "The quirky drama",
+   "a powerful drama with enough sardonic wit",
+   "heightened , well-shaped dramas",
+   "a powerful drama",
+   "a harrowing drama",
+   "a flat , unconvincing drama",
+   "A compelling coming-of-age drama",
+   "a captivating drama",
+   "wordplay and clever plot contrivances",
+   "the dramatic potential of this true story",
+   "a magnificent drama",
+   "the storytelling",
+   "The storytelling",
+   "a muddled drama",
+   "characters and a storyline",
+   "a sensitive , extraordinarily well-acted drama",
+   "A smart , provocative drama",
+   "in the dramatic potential of this true story",
+   "a meaty plot and well-developed characters",
+   "intricately structured and well-realized drama",
+   "wrapped up in the visuals and eccentricities of many of the characters",
+   "storytelling",
+   "A forceful drama",
+   "enthralling drama",
+   "a level of high drama"
+  ],
+  "distinctive_items": [
+   "heightened , well-shaped dramas",
+   "The quirky drama",
+   "the dramatic potential of this true story",
+   "characters and a storyline",
+   "wordplay and clever plot contrivances",
+   "a powerful drama with enough sardonic wit",
+   "the characters ' individual stories",
+   "to construct a story with even a trace of dramatic interest",
+   "in the dramatic potential of this true story",
+   "a harrowing drama",
+   "A compelling coming-of-age drama",
+   "a meaty plot and well-developed characters",
+   "a flat , unconvincing drama",
+   "A stylish but steady , and ultimately very satisfying , piece of character-driven storytelling",
+   "a captivating drama",
+   "a powerful drama",
+   "intricately structured and well-realized drama",
+   "the messiness of true stories",
+   "a sensitive , extraordinarily well-acted drama",
+   "engaging characters"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 598,
+    "avg": 0.027,
+    "items": [
+     "at the expense of character",
+     "wrapped up in the visuals and eccentricities of many of the characters",
+     "characters and a storyline",
+     "a meaty plot and well-developed characters",
+     "in the visuals and eccentricities of many of the characters",
+     "few characters and ideas",
+     "a character study",
+     "characters",
+     "real characters and compelling plots",
+     "realistic characters"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 258,
+    "avg": 0.154,
+    "items": [
+     "humor , characterization",
+     "the humor aspects",
+     "humor in the foibles of human behavior",
+     "humor aspects",
+     "humors",
+     "sources of humor",
+     "a substitute for humor",
+     "The humor and humanity",
+     "the humor and humanity",
+     "finds humor"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 255,
+    "avg": 0.071,
+    "items": [
+     "The stories",
+     "the messiness of true stories",
+     "story and structure",
+     "construct a real story",
+     "the dramatic potential of this true story",
+     "about the story",
+     "to the messiness of true stories",
+     "construct a real story this time",
+     "tells stories",
+     "individual stories"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 199,
+    "avg": 0.118,
+    "items": [
+     "mothers , daughters and their relationships",
+     "families",
+     "of the relationship between mothers",
+     "a fascinating study of the relationship between mothers",
+     "of families",
+     "about family",
+     "contained family conflict",
+     "of family life",
+     "a big family and its trials and tribulations",
+     "explores the difficult relationship between a father and son"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 194,
+    "avg": 0.004,
+    "items": [
+     "passion , grief and fear",
+     "'s compelling anatomy of grief and the difficult process",
+     "unearth the quaking essence of passion , grief and fear",
+     "compelling anatomy of grief and the difficult process",
+     "the character to unearth the quaking essence of passion , grief and fear",
+     "captures the debilitating grief",
+     "the debilitating grief",
+     "a grief",
+     "of the character to unearth the quaking essence of passion , grief and fear",
+     "ability to convey grief and hope"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 164,
+    "avg": 0.067,
+    "items": [
+     "engage an audience",
+     "audience",
+     "'s geared toward an audience",
+     "The audience",
+     "give the audience",
+     "favour the audience",
+     "audiences",
+     "of an audience",
+     "an audience",
+     "towards the audience"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 155,
+    "avg": -0.103,
+    "items": [
+     "of plot",
+     "plot",
+     "an intricate plot",
+     "giving us a plot",
+     "The plot is straight off the shelf",
+     "a plot",
+     "clever plot contrivances",
+     "compelling plots",
+     "intricate plot",
+     "the plot"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 150,
+    "avg": 0.134,
+    "items": [
+     "an engrossing entertainment",
+     "engrossing entertainment",
+     "to viewers looking for nothing but energetic entertainment",
+     "pure entertainment",
+     "understandable to viewers looking for nothing but energetic entertainment",
+     "a work of entertainment",
+     "entertainment",
+     "satisfying entertainment",
+     "An entertainment",
+     "find better entertainment"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 146,
+    "avg": 0.049,
+    "items": [
+     "a captivating drama",
+     "a drama",
+     "A drama",
+     "enthralling drama",
+     "a sensitive , extraordinarily well-acted drama",
+     "A forceful drama",
+     "a powerful drama",
+     "intricately structured and well-realized drama",
+     "a flat , unconvincing drama",
+     "dramas"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 141,
+    "avg": 0.119,
+    "items": [
+     "children",
+     "kids",
+     "younger kids",
+     "children and parents",
+     "kiddos",
+     "parents",
+     "youngsters",
+     "Many a parent and their teen ( or preteen ) kid",
+     "schoolchild",
+     "engage children"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "n_items": 1548,
+  "avg_sentiment": -0.06,
+  "share_negative": 0.36,
+  "share_positive": 0.2,
+  "typical_items": [
+   "wring",
+   "beat",
+   "crushing",
+   "hurtling",
+   "wracking",
+   "hurting",
+   "heaving",
+   "writhing",
+   "pounding",
+   "toothed",
+   "scolding",
+   "chopping",
+   "breaking",
+   "thrown",
+   "graveled",
+   "ducking",
+   "pinching",
+   "waxed",
+   "tensioned",
+   "spitted",
+   "wrangling",
+   "screaming",
+   "tugging",
+   "muttering",
+   "burgeoning"
+  ],
+  "distinctive_items": [
+   "wring",
+   "spitted",
+   "waxed",
+   "graveled",
+   "cupped",
+   "pinching",
+   "crushing",
+   "thrown",
+   "chopping",
+   "beat",
+   "wetted",
+   "wracking",
+   "pounding",
+   "toothed",
+   "ducking",
+   "heaving",
+   "bedded",
+   "hurtling",
+   "hurting",
+   "wigged"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 194,
+    "avg": -0.037,
+    "items": [
+     "pinching",
+     "cut",
+     "fingering",
+     "cutting",
+     "thrown",
+     "cupped",
+     "fingerling",
+     "tying",
+     "grasp",
+     "his grasp"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 170,
+    "avg": 0.056,
+    "items": [
+     "greatly moving",
+     "moving",
+     "into focus",
+     "focused",
+     "focus",
+     "surviving",
+     "undeniably moving",
+     "crushing",
+     "hurting",
+     "conquering"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 149,
+    "avg": -0.119,
+    "items": [
+     "mottled",
+     "mottle",
+     "whizzing",
+     "moping",
+     "mown",
+     "waddle",
+     "mooched",
+     "wracking",
+     "mooted",
+     "fricking"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 132,
+    "avg": -0.111,
+    "items": [
+     "fleeing",
+     "escape",
+     "out screaming",
+     "screaming",
+     "captured",
+     "fled",
+     "a little fleeing",
+     "obvious escape",
+     "no obvious escape",
+     "with no obvious escape"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 108,
+    "avg": -0.078,
+    "items": [
+     "shaking",
+     "touching",
+     "understated and touching",
+     "shake",
+     "as a touching",
+     "beat",
+     "pounding",
+     "shaken",
+     "trembles",
+     "the Touched"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 107,
+    "avg": -0.081,
+    "items": [
+     "graveled",
+     "waxed",
+     "gravelled",
+     "wetted",
+     "gravelling",
+     "wetting",
+     "scooping",
+     "wigged",
+     "graveling",
+     "dried"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 72,
+    "avg": -0.156,
+    "items": [
+     "tote",
+     "toil",
+     "toils",
+     "totter",
+     "toot",
+     "toots",
+     "thieved",
+     "hewn",
+     "tots",
+     "fud"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 61,
+    "avg": 0.048,
+    "items": [
+     "shooting",
+     "gunning",
+     "the shooting",
+     "brightening",
+     "glinting",
+     "shines",
+     "illuminated",
+     "looks when the bullets stop flying",
+     "gunned",
+     "brightens"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 53,
+    "avg": -0.014,
+    "items": [
+     "to embrace",
+     "embracing",
+     "embrace",
+     "embraces",
+     "embraced",
+     "hugging",
+     "confronts",
+     "provoked",
+     "consistent embracing",
+     "be embraced"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 52,
+    "avg": -0.114,
+    "items": [
+     "filling",
+     "fill",
+     "the filling",
+     "fills",
+     "filled",
+     "creamy filling",
+     "not too filling",
+     "funnelled",
+     "funneled",
+     "waning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "n_items": 1185,
+  "avg_sentiment": 0.04,
+  "share_negative": 0.22,
+  "share_positive": 0.31,
+  "typical_items": [
+   "powerfully",
+   "senselessly",
+   "practically",
+   "awfully",
+   "murderously",
+   "pleasingly",
+   "artlessly",
+   "enormously",
+   "excellently",
+   "thoughtlessly",
+   "quite",
+   "mercilessly",
+   "crushingly",
+   "brainlessly",
+   "elaborately",
+   "brilliantly",
+   "spectacularly",
+   "goodly",
+   "remarkably",
+   "grossly",
+   "soundly",
+   "tirelessly",
+   "understandably",
+   "fantastically",
+   "quite so"
+  ],
+  "distinctive_items": [
+   "powerfully",
+   "goodly",
+   "awfully",
+   "practically",
+   "excellently",
+   "brilliantly",
+   "fantastically",
+   "enormously",
+   "devoutly",
+   "spectacularly",
+   "coolly",
+   "quite",
+   "grossly",
+   "wonderfully",
+   "quite so",
+   "hardly",
+   "understandably",
+   "fabulously",
+   "invariably",
+   "murderously"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 269,
+    "avg": 0.025,
+    "items": [
+     "Not only",
+     "not just",
+     "hardly",
+     "is so",
+     "not",
+     "otherwise",
+     "are so",
+     "kinda",
+     "necessarily",
+     "barely"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 113,
+    "avg": 0.075,
+    "items": [
+     "artistically",
+     "stylishly",
+     "theologically",
+     "pastorally",
+     "mystically",
+     "religiously",
+     "stylistically",
+     "devoutly",
+     "worshipfully",
+     "classically"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 105,
+    "avg": 0.402,
+    "items": [
+     "spectacularly",
+     "fabulously",
+     "marvelously",
+     "magnificently",
+     "wonderfully",
+     "exquisitely",
+     "stunningly",
+     "splendidly",
+     "impressively",
+     "spectacularly well"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 98,
+    "avg": -0.128,
+    "items": [
+     "artlessly",
+     "tirelessly",
+     "godlessly",
+     "toothlessly",
+     "senselessly",
+     "wordlessly",
+     "heartlessly",
+     "lawlessly",
+     "brainlessly",
+     "formlessly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 96,
+    "avg": -0.084,
+    "items": [
+     "does n't exactly",
+     "does n't even",
+     "does n't really",
+     "is n't exactly",
+     "does n't quite",
+     "that does n't",
+     "sometimes it does n't",
+     "is n't necessarily",
+     "is n't",
+     "than it does n't"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 91,
+    "avg": -0.105,
+    "items": [
+     "unpleasantly",
+     "sadistically",
+     "despairingly",
+     "grossly",
+     "unattractively",
+     "beauteously",
+     "arrogantly",
+     "hideously",
+     "disgustedly",
+     "shamelessly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 61,
+    "avg": 0.024,
+    "items": [
+     "governmentally",
+     "constitutionally",
+     "congressionally",
+     "legislatively",
+     "presidentially",
+     "civically",
+     "senatorially",
+     "judicially",
+     "dictatorially",
+     "democratically"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 55,
+    "avg": -0.009,
+    "items": [
+     "frequently",
+     "seldom",
+     "as often",
+     "ever",
+     "rarely",
+     "Too often",
+     "only occasionally",
+     "is often",
+     "oftentimes",
+     "more often than not"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 54,
+    "avg": 0.133,
+    "items": [
+     "allowably",
+     "acceptably",
+     "questionably",
+     "creditably",
+     "understandably",
+     "answerably",
+     "dependably",
+     "presentably",
+     "accountably",
+     "kissably"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 53,
+    "avg": -0.003,
+    "items": [
+     "lightheartedly",
+     "kindheartedly",
+     "hardheartedly",
+     "wholeheartedly",
+     "tenderheartedly",
+     "warmheartedly",
+     "crushingly",
+     "goodheartedly",
+     "brokenheartedly",
+     "coldheartedly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "n_items": 2515,
+  "avg_sentiment": 0.05,
+  "share_negative": 0.17,
+  "share_positive": 0.27,
+  "typical_items": [
+   "The comic performances",
+   "to the actors ' perfect comic timing and sweet , genuine chemistry",
+   "wondrous of all Hollywood fantasies -- and the apex of Steven Spielberg",
+   "of Tom Hanks",
+   "movie -- if only Benigni",
+   "of a scene in a future Quentin Tarantino",
+   "Anderson 's movie",
+   "film noir , Spielberg",
+   "to Martin Scorsese",
+   "the actors ' perfect comic timing",
+   "Steven Spielberg",
+   "masses with star power , a pop-induced score and sentimental moments that have become a Spielberg",
+   "remarkably engaging despite being noticeably derivative of Goodfellas and at least a half dozen other trouble-in-the-ghetto flicks",
+   "'s something of the ultimate Scorsese film",
+   "spielberg",
+   "tarantino",
+   "was made with careful attention to detail and is well-acted by James Spader and Maggie Gyllenhaal",
+   "a kind of nostalgic spy-movie charm",
+   "being noticeably derivative of Goodfellas and at least a half dozen other trouble-in-the-ghetto flicks",
+   "A rehash of every gangster movie",
+   "a quirky and poignant Japanese film",
+   "with the Waldo Salt Screenwriting award",
+   "the film with their charisma , and both exhibit sharp comic timing",
+   "to see Rob Schneider in a young woman 's clothes",
+   "A potentially good comic premise and excellent cast"
+  ],
+  "distinctive_items": [
+   "The comic performances",
+   "to the actors ' perfect comic timing and sweet , genuine chemistry",
+   "the actors ' perfect comic timing",
+   "A potentially good comic premise and excellent cast",
+   "was made with careful attention to detail and is well-acted by James Spader and Maggie Gyllenhaal",
+   "Anderson 's movie",
+   "Steven Spielberg",
+   "by Ralph Fiennes and Jennifer Lopez",
+   "Wilson and Murphy show how funny they could have been in a more ambitious movie",
+   "a kind of nostalgic spy-movie charm",
+   "'s something of the ultimate Scorsese film",
+   "a waste of De Niro , McDormand and the other good actors",
+   "linking a halfwit plot to a series of standup routines in which Wilson and Murphy show how funny they could have been in a more ambitious movie",
+   "Lopez and male lead Ralph Fiennes",
+   "remarkably engaging despite being noticeably derivative of Goodfellas and at least a half dozen other trouble-in-the-ghetto flicks",
+   "with the Waldo Salt Screenwriting award",
+   "comic even as the film breaks your heart",
+   "made Eddie Murphy a movie star and the man",
+   "perfect actor to take us on the trip",
+   "to Martin Scorsese"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 213,
+    "avg": 0.161,
+    "items": [
+     "The comic performances",
+     "comic book",
+     "comics",
+     "the comic possibilities",
+     "a comic book",
+     "film 's comic characters",
+     "comic premise",
+     "all the comic possibilities",
+     "the comic elements",
+     "comic moments"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 160,
+    "avg": 0.016,
+    "items": [
+     "A rehash of every gangster movie",
+     "rehash of every gangster movie",
+     "above run-of-the-filth gangster flicks",
+     "A rock-solid gangster movie",
+     "of raucous gangster films",
+     "gangster movie",
+     "high above run-of-the-filth gangster flicks",
+     "film , with all the stomach-turning violence , colorful New York gang lore",
+     "of Martin Scorsese 's 168-minute Gangs of New York",
+     "two-thirds of Martin Scorsese 's 168-minute Gangs of New York"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 142,
+    "avg": 0.074,
+    "items": [
+     "Caine and Brendan Fraser",
+     "that Williams has truly inhabited a character",
+     "Mr. Caine and Mr. Fraser",
+     "both Caine and Fraser",
+     "entertaining period drama ... both Caine and Fraser",
+     "because of two marvelous performances by Michael Caine and Brendan Fraser",
+     "chemistry , and when Friel pulls the strings that make Williams",
+     "by Michael Caine and Brendan",
+     "played by Brendan Fraser",
+     "Greene 's story"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 138,
+    "avg": 0.025,
+    "items": [
+     "a kind of nostalgic spy-movie charm",
+     "With a `` Spy Kids '' sequel opening",
+     "Spy Kids",
+     "spy kids",
+     "the Spy Kids franchise",
+     "a `` Spy Kids '' sequel",
+     "this spy comedy franchise",
+     "a `` Spy Kids '' sequel opening",
+     "spy",
+     "vs. spy film"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 113,
+    "avg": 0.058,
+    "items": [
+     "film noir , Spielberg",
+     "wondrous of all Hollywood fantasies -- and the apex of Steven Spielberg",
+     "of a scene in a future Quentin Tarantino",
+     "Spielberg 's realization",
+     "Steven Spielberg",
+     "spielberg",
+     "a future Quentin Tarantino picture",
+     "scene in a future Quentin Tarantino",
+     "and daring , too , about the artistic instinct that pushes a majority-oriented director like Steven Spielberg to follow A.I. with this challenging report so liable to unnerve the majority",
+     "realizing Steven Spielberg"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 106,
+    "avg": 0.004,
+    "items": [
+     "De Niro and Murphy",
+     "Niro and Murphy",
+     "them , De Niro and Murphy",
+     "Eddie Murphy nor Robert De Niro",
+     "Chalk it up to my adoration for both De Niro and Murphy , but I had a pretty good time",
+     "for both De Niro and Murphy",
+     "Niro and Murphy make Showtime the most savory and hilarious guilty pleasure of many a recent movie season",
+     "artnering Murphy with Robert De Niro for the TV-cops comedy Showtime",
+     "Murphy with Robert De Niro for the TV-cops comedy Showtime",
+     "Murphy , but I had a pretty good time with this movie"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 94,
+    "avg": 0.104,
+    "items": [
+     "the Japanese anime",
+     "of the Japanese anime",
+     "much of the Japanese anime",
+     "Japanese film",
+     "Japanese epic",
+     "Japanese animations",
+     "Even die-hard fans of Japanese animation",
+     "for comparison : the cartoon in Japan",
+     "A jaw-droppingly beautiful work that upends nearly every clich\u00e9 of Japanese animation while delivering a more than satisfactory amount of carnage",
+     "a quirky and poignant Japanese film"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 93,
+    "avg": 0.142,
+    "items": [
+     "star",
+     "stars",
+     "The real star",
+     "star quality",
+     "the vehicle to adore the star",
+     "to adore the star",
+     "the best Star",
+     "star performances",
+     "the star power",
+     "of the stars"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 86,
+    "avg": 0.04,
+    "items": [
+     "Chan 's films",
+     "for a few laughs , as are Chan and Hewitt",
+     "chan",
+     "Chan and Hewitt",
+     "to the canon of Chan",
+     "the magnificent Jackie Chan",
+     "a Jackie Chan",
+     "between Chan and Hewitt",
+     "to add to the canon of Chan",
+     "charismatic Jackie Chan"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 85,
+    "avg": 0.029,
+    "items": [
+     "a Holocaust movie",
+     "powerful and astonishingly vivid Holocaust drama",
+     "devastatingly powerful and astonishingly vivid Holocaust drama",
+     "of Holocaust movies",
+     "to a story that needs to be heard in the sea of Holocaust movies",
+     "the sea of Holocaust movies",
+     "Holocaust drama",
+     "Holocaust movies",
+     "have the dramatic gut-wrenching impact of other Holocaust films",
+     "needs to be heard in the sea of Holocaust movies"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "n_items": 1418,
+  "avg_sentiment": -0.04,
+  "share_negative": 0.34,
+  "share_positive": 0.24,
+  "typical_items": [
+   "dexterous",
+   "odorous",
+   "bulbous",
+   "craterous",
+   "porous",
+   "rubbery",
+   "torturous",
+   "disorderly",
+   "corporeal",
+   "tortuous",
+   "gregarious",
+   "frictionless",
+   "cancerous",
+   "juicy",
+   "smooth",
+   "cupful",
+   "flavorful",
+   "painless",
+   "tasteful",
+   "creamy",
+   "tasteless",
+   "softer",
+   "flimsy",
+   "fleshy",
+   "odorless"
+  ],
+  "distinctive_items": [
+   "odorous",
+   "porous",
+   "rubbery",
+   "dexterous",
+   "bulbous",
+   "tortuous",
+   "odorless",
+   "torturous",
+   "craterous",
+   "soft",
+   "creamy",
+   "softer",
+   "cancerous",
+   "frictionless",
+   "smelly",
+   "tasteless",
+   "smooth",
+   "disorderly",
+   "foamy",
+   "weighty"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 319,
+    "avg": -0.093,
+    "items": [
+     "painless",
+     "frictionless",
+     "sexless",
+     "boneless",
+     "lineless",
+     "woundless",
+     "limbless",
+     "wordless",
+     "shoeless",
+     "hurtless"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 188,
+    "avg": -0.058,
+    "items": [
+     "cancerous",
+     "anatomic",
+     "diatomic",
+     "osmotic",
+     "biological",
+     "a particularly toxic",
+     "hydrogenous",
+     "hesitative",
+     "hermetic",
+     "pathological"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 142,
+    "avg": -0.033,
+    "items": [
+     "thin",
+     "the thin",
+     "thick and thin",
+     "thick",
+     "weighty",
+     "thicker",
+     "heavy",
+     "thinner",
+     "heavier",
+     "fat"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 120,
+    "avg": 0.002,
+    "items": [
+     "outer",
+     "internal",
+     "inner",
+     "top",
+     "the very top",
+     "the absolute top",
+     "corporeal",
+     "the top",
+     "more rigid",
+     "upper"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 106,
+    "avg": -0.07,
+    "items": [
+     "political",
+     "governmental",
+     "politic",
+     "capitalistic",
+     "democratic",
+     "libertarian",
+     "partisan",
+     "congressional",
+     "corruptive",
+     "legislative"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 94,
+    "avg": 0.007,
+    "items": [
+     "corporative",
+     "monotonous",
+     "grammatical",
+     "multitudinous",
+     "fragmentary",
+     "terminable",
+     "syntactic",
+     "grammarless",
+     "multifamily",
+     "tractable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 70,
+    "avg": 0.0,
+    "items": [
+     "embryonic",
+     "infantile",
+     "unborn",
+     "fertile",
+     "reproductive",
+     "seemed congenital",
+     "being fertile",
+     "anachronous",
+     "fetal",
+     "that is n't entirely infantile"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 60,
+    "avg": 0.071,
+    "items": [
+     "flavorful",
+     "tasteful",
+     "tasty",
+     "fustily tasteful",
+     "pretty tasty",
+     "tasty and sweet",
+     "A tasty",
+     "tasteless",
+     "smelly",
+     "flavorless"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 60,
+    "avg": -0.01,
+    "items": [
+     "hairless",
+     "hairy",
+     "baldish",
+     "waxy",
+     "bald",
+     "shaven",
+     "balding",
+     "cloudy",
+     "rainless",
+     "hairier"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 48,
+    "avg": 0.042,
+    "items": [
+     "murky",
+     "splendorous",
+     "spiffy",
+     "spongy",
+     "savory",
+     "saucy",
+     "mucky",
+     "sprightly",
+     "mutable",
+     "mushy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "n_items": 2150,
+  "avg_sentiment": -0.01,
+  "share_negative": 0.36,
+  "share_positive": 0.3,
+  "typical_items": [
+   "a film more cloyingly",
+   "has made a film so unabashedly",
+   "cliche-ridden film filled with more",
+   "think of a film more cloyingly",
+   "film with often surprising",
+   "film is visually dazzling , the depicted events dramatic , funny and poignant",
+   "the film 's occasional overindulgence forgivable",
+   "enough romance with intellectual underpinnings , the kind of movie that entertains even as it turns maddeningly",
+   "An enigmatic film that 's too clever for its own good",
+   "the film entertaining",
+   "appealing movies ever made about an otherwise appalling , and downright",
+   "film seem like something to endure instead",
+   "movie winds up accomplishing neither in full , and leaves us feeling touched and amused by several moments and ideas , but nevertheless dissatisfied with the movie as a whole",
+   "a testament to the film 's considerable charm that it succeeds in entertaining , despite playing out like a feature-length",
+   "flurries of creative belly laughs and genuinely enthusiastic performances ... keep the movie slaloming through its hackneyed elements with enjoyable",
+   "The kind of movie that comes along only occasionally , one so unconventional , gutsy and perfectly",
+   "the better film 's ability to make its subject interesting",
+   "the filmmaking , and a strong",
+   "An ambitious , serious film that manages to do virtually everything wrong",
+   "film has a kind of hard",
+   "The film is visually dazzling , the depicted events dramatic , funny and poignant",
+   "film seem irritatingly",
+   "film : boring",
+   "film that leaves you scratching your head in amazement over the fact that so many",
+   "The film sounds like the stuff of lurid melodrama , but what makes it interesting"
+  ],
+  "distinctive_items": [
+   "The film is visually dazzling , the depicted events dramatic , funny and poignant",
+   "think of a film more cloyingly",
+   "The kind of movie that comes along only occasionally , one so unconventional , gutsy and perfectly",
+   "the film 's occasional overindulgence forgivable",
+   "An enigmatic film that 's too clever for its own good",
+   "the film acquires an undeniable entertainment value as the slight",
+   "is so busy making reference to other films and trying to be other films that it fails to have a heart , mind or humor of its own",
+   "The film rehashes several old themes and is capped with pointless extremes -- it 's insanely violent and very graphic",
+   "saves this deeply affecting film from being merely",
+   "An ambitious , serious film that manages to do virtually everything wrong",
+   "a film more cloyingly",
+   "hard to know whether or not to recommend this film because for every thing it does right there 's at least one and occasionally two things it gets ever so wrong",
+   "It 's a beautiful film , full of elaborate and twisted characters - and it 's also pretty funny",
+   "of film that leaves you scratching your head in amazement over the fact that so many talented people could participate in such an ill-advised and poorly",
+   "movie that comes along only occasionally , one so unconventional , gutsy and perfectly",
+   "The entire movie has a truncated feeling , but what 's available is lovely and lovable",
+   "the movie 's fragmentary narrative style makes piecing the story together frustrating difficult",
+   "contrasting the sleekness of the film 's present with the playful paranoia of the film 's past",
+   "The acting is amateurish , the cinematography is atrocious , the direction is clumsy , the writing is insipid and the violence is at once luridly graphic and laughably unconvincing",
+   "There 's suspension of disbelief and then there 's bad screenwriting ... this film packs a wallop of the latter"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 753,
+    "avg": -0.001,
+    "items": [
+     "film suffers from its own",
+     "film has a kind of hard",
+     "film is really not so much bad",
+     "film always keeping the balance between the fantastic",
+     "cliche-ridden film filled with more",
+     "film : a calm , self-assured",
+     "film that leaves you scratching your head in amazement over the fact that so many",
+     "the film 's occasional overindulgence forgivable",
+     "film with often surprising",
+     "the better film 's ability to make its subject interesting"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 354,
+    "avg": -0.007,
+    "items": [
+     "has made a film so unabashedly",
+     "a film more cloyingly",
+     "film does n't have enough",
+     "think of a film more cloyingly",
+     "film never quite",
+     "film seem like something to endure instead",
+     "film is an odd but ultimately",
+     "film only comes to no good , but not here",
+     "film seem irritatingly",
+     "a film that takes nearly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 108,
+    "avg": -0.097,
+    "items": [
+     "the telling of a story largely untold",
+     "In the telling of a story largely untold",
+     "'s life story , which provided an engrossing",
+     "narrative is just as much",
+     "telling the story , which is paper-thin and decidedly unoriginal",
+     "piecing the story together frustrating difficult",
+     "'s absorbing narrative is a heart-wrenching",
+     "conjured up more coming-of-age stories than seem possible",
+     "the story too intriguing",
+     "a simple story , perhaps the simplest story of all , in a way that seems compelling and even original"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 76,
+    "avg": 0.072,
+    "items": [
+     "parentally",
+     "moralistically",
+     "romantically",
+     "morally",
+     "of romantic contrivances that never",
+     "juvenilely",
+     "romantic and serenely",
+     "adulterously",
+     "Intensely romantic , thought-provoking and even",
+     "sentimentality , and so blisteringly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 75,
+    "avg": 0.079,
+    "items": [
+     "the good sense to cast actors who are , generally",
+     "the talented cast generally",
+     "the cast , particularly",
+     "good sense to cast actors who are , generally",
+     "cast , but never quite",
+     "cast , but beautifully",
+     "cast generally",
+     "cast and well",
+     "actors , and that they know their roles so",
+     "Well cast and well directed - a powerful drama with enough"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 67,
+    "avg": 0.161,
+    "items": [
+     "humorously",
+     "comedically",
+     "gigglingly",
+     "laughingly",
+     "comically",
+     "is so amusingly",
+     "amusingly",
+     "hilarious , but scathingly witty nonetheless",
+     "A laughable -- or rather",
+     "'s humorously"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 65,
+    "avg": -0.255,
+    "items": [
+     "An even more predictable , cliche-ridden",
+     "more predictable , cliche-ridden",
+     "even more predictable , cliche-ridden",
+     "a clich\u00e9 left unsaid",
+     "too predictable and far too cliched",
+     "scuttled by a plot that 's just too boring and obvious",
+     "is all too predictable and far too cliched",
+     "cumbersome and cliche-ridden",
+     "cliches , painful improbability and murky",
+     "a plot that 's just too boring and obvious"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 65,
+    "avg": -0.01,
+    "items": [
+     "unusually vivid set of characters worthy",
+     "the characters are intriguing and realistic",
+     "is full of unhappy , two-dimensional characters who are anything but compelling",
+     "the characters has some serious",
+     "from a personal threshold of watching sad but endearing characters do extremely unconventional",
+     "plotted , visually striking and filled with enjoyably complex characters who are never what they first",
+     "characters are stereotypes , and their interaction is numbingly predictable",
+     "characters do extremely unconventional",
+     "characters worthy",
+     "character work , lots of obvious"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 57,
+    "avg": -0.105,
+    "items": [
+     "It 's mired in a shabby script that piles layer upon layer of Action Man clich\u00e9 atop wooden dialogue and a shifting tone that falls far",
+     "helps breathe some life into the insubstantial plot , but even",
+     "almost good enough to camouflage the dopey plot , but so much naturalistic small talk , delivered in almost",
+     "is top-notch ; the dialogue and drama often",
+     "its characters seem entirely convincing even when its script is not",
+     "its fussy script and uptight characters , this musty adaptation is all the more annoying since it 's been packaged and sold back",
+     "gets under your skin and , some plot blips aside",
+     "scuttled by a plot that 's just too",
+     "piles layer upon layer of Action Man clich\u00e9 atop wooden dialogue and a shifting tone that falls far short of the peculiarly",
+     "situations and the dialogue spin hopelessly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 56,
+    "avg": -0.001,
+    "items": [
+     "darkly",
+     "creating a more darkly",
+     "of creating a more darkly",
+     "the possibility of creating a more darkly",
+     "is darkly",
+     "more darkly",
+     "The film is darkly",
+     "night terrors , and a praiseworthy attempt to generate suspense rather",
+     "a more darkly",
+     "and comes across as darkly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "n_items": 939,
+  "avg_sentiment": -0.17,
+  "share_negative": 0.54,
+  "share_positive": 0.17,
+  "typical_items": [
+   "inalienably",
+   "impossibly",
+   "unmentionably",
+   "unavoidable",
+   "insensibly",
+   "unsociable",
+   "undrinkable",
+   "incontestably",
+   "unpardonably",
+   "inadmissibly",
+   "inseparably",
+   "inaccessibly",
+   "impenetrably",
+   "unexcitable",
+   "untenably",
+   "unforgettably",
+   "unarguable",
+   "incontestable",
+   "incalculably",
+   "impracticable",
+   "indubitably",
+   "unfashionably",
+   "undiscernibly",
+   "undependably",
+   "unshakably"
+  ],
+  "distinctive_items": [
+   "unavoidable",
+   "unmentionably",
+   "inadmissibly",
+   "impossibly",
+   "inalienably",
+   "undecipherable",
+   "inaccessibly",
+   "undrinkable",
+   "unarguable",
+   "untenably",
+   "insensibly",
+   "unadoptable",
+   "indubitably",
+   "undependably",
+   "unsociable",
+   "incontestably",
+   "inseparably",
+   "impenetrably",
+   "incalculably",
+   "unfeasibly"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 181,
+    "avg": -0.121,
+    "items": [
+     "indefinably",
+     "impenetrably",
+     "indiscernibly",
+     "inalienably",
+     "indubitably",
+     "undiscernibly",
+     "inseparably",
+     "indivisibly",
+     "incontestably",
+     "inscrutably"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 124,
+    "avg": -0.221,
+    "items": [
+     "unissued",
+     "unsound",
+     "unfailing",
+     "unrifled",
+     "unleavened",
+     "unfettered",
+     "untried",
+     "ungraceful",
+     "unmolested",
+     "unattached"
+    ]
+   },
+   {
+    "kind": "ending",
+    "size": 99,
+    "avg": -0.312,
+    "items": [
+     "untenable",
+     "unmixable",
+     "unpayable",
+     "unavoidable",
+     "unarguable",
+     "unsociable",
+     "untamable",
+     "unassailable",
+     "unpardonable",
+     "unfakable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 87,
+    "avg": -0.137,
+    "items": [
+     "indecipherable",
+     "inexplicable",
+     "indiscoverable",
+     "inexorable",
+     "indubitable",
+     "indivisible",
+     "indefatigable",
+     "issuable",
+     "indeterminable",
+     "inedible"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 71,
+    "avg": 0.059,
+    "items": [
+     "grammatically",
+     "contextually",
+     "highhandedly",
+     "fluently",
+     "monotonously",
+     "adherently",
+     "plaintively",
+     "connectedly",
+     "adjectively",
+     "verbosely"
+    ]
+   },
+   {
+    "kind": "ending",
+    "size": 68,
+    "avg": -0.164,
+    "items": [
+     "impenetrable",
+     "impracticable",
+     "incontestable",
+     "inconsolable",
+     "inconceivable",
+     "imponderable",
+     "inconsumable",
+     "impalpable",
+     "impassive",
+     "incombustible"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 57,
+    "avg": -0.114,
+    "items": [
+     "acridly",
+     "pensively",
+     "penitently",
+     "acrimoniously",
+     "etymologically",
+     "medically",
+     "penetrably",
+     "pendulously",
+     "abashedly",
+     "ordinarily"
+    ]
+   },
+   {
+    "kind": "feeling",
+    "size": 56,
+    "avg": -0.377,
+    "items": [
+     "untenably",
+     "unmentionably",
+     "unreasonably",
+     "unpardonably",
+     "unimpeachably",
+     "unpredictably",
+     "unseasonably",
+     "unfathomably",
+     "unconscionably",
+     "undependably"
+    ]
+   },
+   {
+    "kind": "ending",
+    "size": 55,
+    "avg": -0.246,
+    "items": [
+     "perniciously",
+     "irreligiously",
+     "inauspiciously",
+     "impiously",
+     "precariously",
+     "voraciously",
+     "fractiously",
+     "parsimoniously",
+     "inharmoniously",
+     "copiously"
+    ]
+   },
+   {
+    "kind": "spelling",
+    "size": 55,
+    "avg": -0.021,
+    "items": [
+     "nonnative",
+     "noncorrosive",
+     "nonautomotive",
+     "nonstrategic",
+     "noncreative",
+     "nonpoisonous",
+     "noninvasive",
+     "nonagricultural",
+     "nonferrous",
+     "nonunion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "n_items": 1478,
+  "avg_sentiment": -0.04,
+  "share_negative": 0.24,
+  "share_positive": 0.15,
+  "typical_items": [
+   "puckishly",
+   "flashily",
+   "dustily",
+   "tattered and",
+   "windily",
+   "handily",
+   "mirthlessly",
+   "airily",
+   "to sit through were it",
+   "drearily",
+   "to the ground and",
+   "testily",
+   "Clean and",
+   "doggishly",
+   "to sit through",
+   "'s body of",
+   "cutting and",
+   "direction and",
+   "'s direction and",
+   "flightily",
+   "creamily",
+   "heartily",
+   "loud and",
+   "cleanly",
+   "stuffily"
+  ],
+  "distinctive_items": [
+   "to sit through",
+   "to make than it is to sit through",
+   "airily",
+   "than it is to sit through",
+   "'s a sit down and",
+   "dustily",
+   "windily",
+   "flashily",
+   "Clean and",
+   "sitting through it",
+   "handily",
+   "drearily",
+   "mouth and",
+   "tattered and",
+   "cleanly",
+   "puckishly",
+   "testily",
+   "cutting and",
+   "direction and",
+   "just for sitting through it"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 200,
+    "avg": -0.023,
+    "items": [
+     "to sit through",
+     "to sit through were it",
+     "than it is to sit through",
+     "match the ordeal of sitting through it",
+     "sitting through it",
+     "the ordeal of sitting through",
+     "to make than it is to sit through",
+     "sit through",
+     "sit through it",
+     "sitting through"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 147,
+    "avg": -0.058,
+    "items": [
+     "fills it",
+     "for filling in during",
+     "spits out",
+     "to fill a",
+     "filling as",
+     "spit out",
+     "the toilet and",
+     "mouth and",
+     "fluid and",
+     "spits it"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 141,
+    "avg": -0.057,
+    "items": [
+     "northwardly",
+     "puckishly",
+     "southwestwardly",
+     "northeastwardly",
+     "southeastwardly",
+     "tropically",
+     "eastwardly",
+     "woodenly",
+     "bookishly",
+     "boyishly"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 117,
+    "avg": -0.009,
+    "items": [
+     "sounds and",
+     "stare and",
+     "gazing out",
+     "loud and",
+     "looking , sounding and",
+     "it 's all about the silences and",
+     "sound and",
+     "talking and it 's all about the silences and if",
+     "in sight , and the whole of",
+     "clear-eyed take on the"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 96,
+    "avg": -0.102,
+    "items": [
+     "taste that takes time to",
+     "taste and",
+     "an acquired taste that takes time to enjoy , but it 's",
+     "makes a meal of it",
+     "it 's an acquired taste that",
+     "taste it",
+     "tastelessness and",
+     "Just like the deli sandwich : lots of ham , lots of cheese , with a sickly sweet coating to disguise its excrescence until just after ( or during ) consumption of",
+     "of ham , lots of cheese , with a sickly sweet coating to disguise its excrescence until just after",
+     "an acquired taste that takes time to enjoy , but it 's worth it , even if it does take 3"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 92,
+    "avg": -0.054,
+    "items": [
+     "thick and",
+     "thin and",
+     "little thin , and the",
+     "wrapped up into one",
+     "Depressingly thin and",
+     "cross between",
+     "thick of",
+     "guts and",
+     "gut -- and it 's",
+     "thin and scattered , but the"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 79,
+    "avg": -0.03,
+    "items": [
+     "cutting and",
+     "grasps it",
+     "to the ground and",
+     "grasp and",
+     "gripping and",
+     "Cuts right through",
+     "tossing around",
+     "hand in matters of",
+     "It cuts to",
+     "rolls around"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 70,
+    "avg": -0.002,
+    "items": [
+     "of Behind the",
+     "runs to the",
+     "behind",
+     "in front of",
+     "runs around and",
+     "beneath",
+     "underneath",
+     "runs through a",
+     "run of the",
+     "journalists into"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 67,
+    "avg": -0.024,
+    "items": [
+     "um",
+     "hah",
+     "ha",
+     "haw",
+     "oh",
+     "aha",
+     "meh",
+     "hehe",
+     "ah",
+     "lo"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 65,
+    "avg": -0.061,
+    "items": [
+     "bag to wear over his head when",
+     "a paper bag to wear over his head when he",
+     "dressed up",
+     "paper bag to wear over his head when",
+     "head and",
+     "in the crotch , elbows in",
+     "belt , but",
+     "tattered and",
+     "beginning to wear a",
+     "wears you"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "n_items": 2976,
+  "avg_sentiment": -0.05,
+  "share_negative": 0.31,
+  "share_positive": 0.2,
+  "typical_items": [
+   "mushiness",
+   "sponginess",
+   "flouncy",
+   "munition",
+   "coitus",
+   "grouchy",
+   "sluice",
+   "suffragist",
+   "pokiness",
+   "supplicant",
+   "plication",
+   "lute",
+   "cloddishness",
+   "sputum",
+   "pulsation",
+   "scamp",
+   "grater",
+   "smeary",
+   "slushy",
+   "splotchy",
+   "supplanter",
+   "grouchiness",
+   "cirrus",
+   "clumpish",
+   "suppliant"
+  ],
+  "distinctive_items": [
+   "sluice",
+   "sputum",
+   "grater",
+   "supplicant",
+   "pustule",
+   "coitus",
+   "molar",
+   "crimper",
+   "cleaver",
+   "grouchy",
+   "clod",
+   "scatty",
+   "suffragist",
+   "plication",
+   "schlep",
+   "supplanter",
+   "flouncy",
+   "sponginess",
+   "groovy",
+   "splat"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 222,
+    "avg": 0.018,
+    "items": [
+     "microclimatic",
+     "bioclimatic",
+     "biographic",
+     "micronucleus",
+     "microcrystal",
+     "biodynamic",
+     "microphage",
+     "microspore",
+     "micropaleontology",
+     "microsurgery"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 191,
+    "avg": -0.044,
+    "items": [
+     "pissingmeoff",
+     "pissesmeoff",
+     "peeper",
+     "blood",
+     "peeve",
+     "urologic",
+     "bloodhound",
+     "tidiness",
+     "bloodstain",
+     "bloodsucker"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 149,
+    "avg": -0.018,
+    "items": [
+     "hydrolytic",
+     "phocion",
+     "alchemic",
+     "hematite",
+     "hydroxyl",
+     "poison",
+     "hemophilic",
+     "hem",
+     "hydrotropic",
+     "monoxide"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 136,
+    "avg": -0.026,
+    "items": [
+     "flouncy",
+     "flier",
+     "fletch",
+     "flimsier",
+     "flabby",
+     "churlishness",
+     "brimmer",
+     "flimsiness",
+     "flimflam",
+     "splat"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 125,
+    "avg": 0.057,
+    "items": [
+     "brain",
+     "brains",
+     "the brains",
+     "a brain",
+     "your brain",
+     "your brain in a way",
+     "want to use your brain",
+     "of your brain",
+     "had a brain",
+     "The period"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 112,
+    "avg": -0.272,
+    "items": [
+     "scatty",
+     "scabby",
+     "scherick",
+     "schnieder",
+     "schtick",
+     "scurvy",
+     "scolder",
+     "schlep",
+     "schaefer",
+     "scrounger"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 111,
+    "avg": -0.098,
+    "items": [
+     "cranny",
+     "creasy",
+     "crumpet",
+     "crimper",
+     "croaky",
+     "croupier",
+     "crutch",
+     "croup",
+     "cragginess",
+     "credence"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 99,
+    "avg": 0.03,
+    "items": [
+     "suspensory",
+     "supplicant",
+     "supplanter",
+     "supplication",
+     "suppliant",
+     "supplicate",
+     "suffragist",
+     "suppleness",
+     "suge",
+     "suaveness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 97,
+    "avg": -0.114,
+    "items": [
+     "whit",
+     "wimpy",
+     "wheezy",
+     "wifty",
+     "whist",
+     "oozy",
+     "quackery",
+     "q",
+     "whammy",
+     "quaky"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 92,
+    "avg": 0.058,
+    "items": [
+     "lute",
+     "luger",
+     "luge",
+     "cantet",
+     "canniness",
+     "luminal",
+     "luau",
+     "candescent",
+     "luv",
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "n_items": 1186,
+  "avg_sentiment": 0.01,
+  "share_negative": 0.22,
+  "share_positive": 0.23,
+  "typical_items": [
+   "Michael Caine 's",
+   "get past the fantastical aspects and harsh realities of `` The Isle '' you 'll get a sock-you-in-the-eye flick that is a visual tour-de-force and a story that",
+   "superb actors convey Martin 's deterioration and",
+   "If you can get past the fantastical aspects and harsh realities of `` The Isle '' you 'll get a sock-you-in-the-eye flick that is a visual tour-de-force and a story that is unlike",
+   "The Isle '' you 'll get a sock-you-in-the-eye flick that is a visual tour-de-force and a story that is unlike any",
+   "past the fantastical aspects and harsh realities of `` The Isle '' you 'll get a sock-you-in-the-eye flick that is a visual tour-de-force and a story that is unlike any you",
+   "letting his superb actors convey Martin 's",
+   "is a lame kiddie flick and that Carvey 's considerable talents are wasted in",
+   "polished and professional adaptation ... just about as chilling and unsettling as",
+   "because of two marvelous performances by Michael Caine and",
+   "Earnhart 's quizzical , charming movie allows us to see them , finally , as",
+   "some cute moments , funny scenes , and hits the target audience ( young Bow Wow",
+   "superb actors convey Martin 's deterioration and Barbara 's",
+   "A gimmick in search of a movie : how to get Carvey into as many silly costumes and",
+   "this premise may seem , Abbass 's understated , shining performance offers us the",
+   "the charm of Kevin Kline and",
+   "a sock-you-in-the-eye flick that is a visual tour-de-force and a story that",
+   "done better in Wilder 's",
+   "of Stuart Little 2 is its most immediate and most obvious pleasure , but",
+   "grace , letting his superb actors convey Martin 's",
+   "Les Vampires , and comes up with",
+   "There is a refreshing absence of cynicism in Stuart Little 2",
+   "Mel Gibson and",
+   "Writer\\/director John McKay ignites some charming chemistry between Kate and Jed but , when he veers into sodden melodrama , punctuated by violins , it 's disastrous and",
+   "and Z-Boys lapses into an insider 's"
+  ],
+  "distinctive_items": [
+   "Michael Caine 's",
+   "The Isle '' you 'll get a sock-you-in-the-eye flick that is a visual tour-de-force and a story that is unlike any",
+   "Writer\\/director John McKay ignites some charming chemistry between Kate and Jed but , when he veers into sodden melodrama , punctuated by violins , it 's disastrous and",
+   "Michael Caine and",
+   "the charm of Kevin Kline and",
+   "I highly recommend Irwin , but not in the way this film showcases him",
+   "gone into recruiting the right bands for the playlist and the costuming of the stars than into the script , which has a handful of smart jokes and",
+   "Mel Gibson and",
+   "disguise the fact that the new film is a lame kiddie flick and that Carvey 's considerable talents are wasted in it",
+   "It 's hard to like a film about a guy who is utterly unlikeable , and Shiner , starring Michael Caine as an aging British boxing promoter desperate for a taste of fame and fortune , is certainly that",
+   "There is a refreshing absence of cynicism in Stuart Little 2",
+   "by which All the Queen 's Men is allegedly `` inspired '' was a lot funnier and more deftly enacted than what 's been cobbled together onscreen",
+   "that the ` true story ' by which All the Queen 's Men is allegedly `` inspired '' was a lot funnier and more deftly enacted than what 's been cobbled together onscreen",
+   "The film becomes an overwhelming pleasure , and you find yourself rooting for Gai 's character to avoid the fate that has befallen every other Carmen before her",
+   "Caine and",
+   "done better in Wilder 's",
+   "immensely entertaining , a David and Goliath story that 's still very much playing itself out",
+   "Shiner , starring Michael Caine as an aging British boxing promoter desperate for a taste of fame and fortune , is certainly that",
+   "Rob Schneider 's",
+   "borrows from Bad Lieutenant and Les Vampires , and"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 139,
+    "avg": 0.025,
+    "items": [
+     "Lisa Rinzler 's",
+     "Robinson 's",
+     "Scott 's",
+     "Davis 's",
+     "Natalie Babbitt 's",
+     "Amy 's",
+     "Willis 's",
+     "Mitch Davis 's",
+     "Paul 's",
+     "Dawson 's"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 104,
+    "avg": 0.057,
+    "items": [
+     "the beauty of baseball and melds it",
+     "The Country Bears is to ponder how a whole segment of",
+     "sports dreams of",
+     "The best film about baseball to",
+     "film 's vision of sport as a",
+     "so perfectly the hopes and dreams of little boys on baseball fields as",
+     "the hopes and dreams of little boys on baseball fields as well as the grown men who sit in",
+     "times sublime , visuals and offer a fascinating glimpse into the subculture of extreme athletes whose",
+     "dreams of little boys on baseball fields as well as the grown men who",
+     "A welcome relief from baseball movies that try too hard to be mythic , this one"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 99,
+    "avg": 0.069,
+    "items": [
+     "a star performance that is nothing short of",
+     "the costuming of the stars than",
+     "costuming of the stars than",
+     "the stars than into the script , which has a",
+     "the costuming of the stars than into the script , which",
+     "Both stars manage to be funny , but , like the recent I Spy , the star chemistry begs the question of",
+     "Both stars manage to be funny , but , like the recent I Spy , the",
+     "the star and",
+     "is a lame kiddie flick and that Carvey 's considerable talents are wasted in",
+     "stars manage to be funny , but , like the recent I Spy , the star chemistry begs the question of whether"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 90,
+    "avg": 0.01,
+    "items": [
+     "movie 's sharp dialogue and delightful performance by Jolie and Burns , you have to gloss over",
+     "and entertaining as Grant 's two best films -- Four Weddings and a Funeral and Bridget Jones 's",
+     "that 's every bit as enlightening , insightful and entertaining as Grant 's two best films -- Four Weddings and a Funeral and Bridget Jones 's",
+     "chemistry between Jolie and Burns ... this otherwise appealing picture loses its soul to Screenwriting For",
+     "wonder why Paul Thomas Anderson ever had the inclination to make the most sincere and artful movie in",
+     "how you slice it , Mark Wahlberg and Thandie Newton are not Hepburn and",
+     "delightful performance by Jolie and Burns , you have to gloss over",
+     "'s all too suspiciously smooth , you gotta give director Roger Michell , best known for",
+     "rigor to Jimmy 's relentless anger , and to the script 's refusal of a happy ending , but as those monologues stretch on and on",
+     "bumpy , with a final lap that 's all too suspiciously smooth , you gotta give director Roger Michell , best known for the superfluous Notting Hill , credit for"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 83,
+    "avg": -0.052,
+    "items": [
+     "treading desperately in a nasty sea , shed an",
+     "drowns out",
+     "seas of sand to the",
+     "sub-aquatic mess : It 's so bad it",
+     "Fish out",
+     "a fish-out-of-water gag and lets the",
+     "casts its spooky net out into the Atlantic Ocean and spits it back , grizzled and",
+     "drown out",
+     "hold a lot of water as a submarine epic , but it",
+     "the great submarine stories , but it is an"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 81,
+    "avg": 0.122,
+    "items": [
+     "letting his superb actors convey Martin 's",
+     "superb actors convey Martin 's deterioration and",
+     "with economical grace , letting his superb actors convey Martin 's",
+     "superbly controlled , passionate adaptation of Graham Greene 's",
+     "grace , letting his superb actors convey Martin 's",
+     "Greene delivers a typically solid performance in a role that is a bit of a departure from the noble characters he has played in the past , and",
+     "superb actors convey Martin 's deterioration and Barbara 's",
+     "Christopher Doyle -- understand the delicate forcefulness of Greene 's prose , and it 's there on the screen in their",
+     "and when Friel pulls the strings that make Williams sink into melancholia , the reaction in Williams is as visceral as",
+     "because of two marvelous performances by Michael Caine and"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 71,
+    "avg": -0.059,
+    "items": [
+     "There is a refreshing absence of cynicism in Stuart Little 2",
+     "of Stuart Little 2 is its most immediate and most obvious pleasure , but",
+     "of cynicism in Stuart Little 2",
+     "I ca n't say it 's on par with the first one , Stuart Little 2",
+     "of Stuart Little 2",
+     "Stuart Little 2",
+     "The color sense of Stuart Little 2",
+     "the first one , Stuart Little 2",
+     "The color sense of Stuart Little 2 is its most immediate and most obvious pleasure , but",
+     "As improbable as this premise may seem , Abbass 's understated , shining performance offers us the sense that on"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 66,
+    "avg": -0.037,
+    "items": [
+     "Imagine if you will a Tony Hawk skating video interspliced with",
+     "some cute moments , funny scenes , and hits the target audience ( young Bow Wow",
+     "a movie as a joint promotion for the National Basketball Association and teenaged rap and adolescent poster-boy Lil ' Bow Wow",
+     "'s not so much a movie as a joint promotion for the National Basketball Association and teenaged rap and adolescent poster-boy Lil ' Bow Wow",
+     "All the amped-up Tony Hawk-style stunts and",
+     "Tony Hawk skating video interspliced with",
+     "a skateboard film as",
+     "movie of 2002 , I ca n't say for sure : Memories of Rollerball have faded , and",
+     "Bow Wow , who can now add movies to the",
+     "skating video interspliced with"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 61,
+    "avg": -0.038,
+    "items": [
+     "in The Pool is new , but if you grew up on the stalker flicks of the 1980 's this one should appease you",
+     "Pool is new , but if you grew up on the stalker flicks of the 1980 's this one should appease you for",
+     "Pool is new , but if you grew up on the stalker flicks of the 1980 's this one should appease you",
+     "Pool is new , but if you grew up on the stalker flicks of the 1980 's this one",
+     "Pool is new , but if you grew up on the stalker flicks of the 1980 's this one should",
+     "but if you grew up on the stalker flicks of the 1980 's this one should",
+     "imagination by Hong Kong master John Woo , Windtalkers airs just about every cliche in the",
+     "grew up on the stalker flicks of the 1980 's this one should appease you",
+     "but if you grew up on the stalker flicks of",
+     "Kong master John Woo , Windtalkers airs just about every cliche in"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 58,
+    "avg": -0.1,
+    "items": [
+     "of Queen of the Damned",
+     "that are damned in Queen of the Damned",
+     "The Queen of the Damned",
+     "Queen of the Damned",
+     "duking it out with The Queen of the Damned",
+     "the `` Queen '' and less of the `` Damned",
+     "wish there had been more of the `` Queen '' and less of the `` Damned",
+     "of the `` Queen '' and less of the `` Damned",
+     "had been more of the `` Queen '' and less of the `` Damned",
+     "more of the `` Queen '' and less of the `` Damned"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "n_items": 1494,
+  "avg_sentiment": 0.01,
+  "share_negative": 0.32,
+  "share_positive": 0.33,
+  "typical_items": [
+   "unabashedly sentimental",
+   "artistic",
+   "poetic",
+   "thrilling",
+   "deeply unsettling",
+   "mysterious , sensual , emotionally intense",
+   "an unsettling",
+   "clumsily sentimental",
+   "Hypnotically dull",
+   "straightforward and deadly",
+   "the emotional",
+   "a poetic",
+   "to be sensational",
+   "an emotional",
+   "grimly purposeful",
+   "an unsettled",
+   "unsettling",
+   "deliberately unsettling",
+   "psychosocial",
+   "A wildly inconsistent emotional",
+   "paranoid and unlikable",
+   "absurdly sentimental",
+   "disgustful",
+   "increasingly unsettling",
+   "ominous"
+  ],
+  "distinctive_items": [
+   "unabashedly sentimental",
+   "mysterious , sensual , emotionally intense",
+   "deeply unsettling",
+   "Hypnotically dull",
+   "clumsily sentimental",
+   "an unsettling",
+   "stylish psychological",
+   "an emotional",
+   "poetic",
+   "straightforward and deadly",
+   "A wildly inconsistent emotional",
+   "emotional",
+   "artistic",
+   "disgustful",
+   "deliberately unsettling",
+   "paranoid and unlikable",
+   "calm and thoughtful",
+   "thrilling",
+   "the emotional",
+   "psychosocial"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 190,
+    "avg": -0.017,
+    "items": [
+     "of effectively creepy-scary",
+     "A smart , provocative drama that does the nearly impossible : It gets under the skin of a man we only know as an evil , monstrous lunatic",
+     "darkly comic",
+     "More intellectually scary",
+     "about an otherwise appalling , and downright creepy",
+     "Toward the end Sum of All Fears morphs into a mundane",
+     "too goodly , wise and knowing or downright comically evil",
+     "appalling , and downright creepy",
+     "An effectively creepy",
+     "All Fears is remarkably fuddled about motives and context , which drains it of the dramatic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 156,
+    "avg": 0.001,
+    "items": [
+     "disgustful",
+     "attractive",
+     "thoughtful",
+     "ugly",
+     "gentle",
+     "unpleasant",
+     "unattractive",
+     "calm and thoughtful",
+     "ugliest",
+     "gentlest"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 100,
+    "avg": 0.132,
+    "items": [
+     "artistic",
+     "an artistic",
+     "incredibly layered and stylistic",
+     "artistically inept",
+     "one of the best examples of artful",
+     "felt and masterfully stylized",
+     "to immerse us in a world of artistic",
+     "injustices of the artistic",
+     "the artsy",
+     "genuine artistic befuddlement , and at the same time presents a scathing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 93,
+    "avg": -0.058,
+    "items": [
+     "deep",
+     "stressful",
+     "deeper",
+     "painful",
+     "uncomfortable",
+     "discomfortable",
+     "deeper and more",
+     "to be sensational",
+     "utterly painful",
+     "full of deep"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 91,
+    "avg": -0.072,
+    "items": [
+     "insanely violent and very graphic",
+     "violent and very graphic",
+     "Very psychoanalytical -- provocatively so -- and also refreshingly literary",
+     "psychosocial",
+     "paranoid and unlikable",
+     "grimly purposeful",
+     "as speculative history , as much an exploration of the paranoid impulse as a creative",
+     "metaphors are provocative",
+     "being forceful , sad without being shrill",
+     "a visual style that is willfully overwrought"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 85,
+    "avg": 0.13,
+    "items": [
+     "rich",
+     "wealthy",
+     "wealthier",
+     "richer",
+     "prosperous",
+     "wealthiest",
+     "emotionally rich",
+     "affluent",
+     "far richer",
+     "something far richer"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 80,
+    "avg": -0.075,
+    "items": [
+     "intense , claustrophobic",
+     "claustrophobic",
+     "ghostly",
+     "of the most haunting , viciously honest",
+     "the ghosts ' haunting is routine",
+     "A hypnotic",
+     "atypically hypnotic",
+     "Hypnotically dull",
+     "ghostlike",
+     "properly spooky"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 76,
+    "avg": -0.043,
+    "items": [
+     "loud",
+     "quiet",
+     "quieter",
+     "loudest",
+     "of quiet",
+     "loud and goofy",
+     "silent",
+     "loud and offensive",
+     "loud and boring",
+     "respectably muted"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 64,
+    "avg": 0.118,
+    "items": [
+     "cultural",
+     "cultureless",
+     "a subculture hell-bent",
+     "concerned with cultural",
+     "cultured",
+     "a slice of counterculture",
+     "counterculture",
+     "transcultural",
+     "of counterculture",
+     "picture of a subculture that is at once exhilarating , silly , perverse"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 63,
+    "avg": 0.093,
+    "items": [
+     "bold",
+     "chilling",
+     "bolder",
+     "in chilling",
+     "boldness and quiet",
+     "style and bold",
+     "apostolic",
+     "boldest",
+     "Looking aristocratic",
+     "altogether darker"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "n_items": 1349,
+  "avg_sentiment": 0.01,
+  "share_negative": 0.2,
+  "share_positive": 0.22,
+  "typical_items": [
+   "a long soap opera",
+   "a great film and turns it into a mundane soap opera",
+   "into a dreary , humorless soap opera",
+   "a mundane soap opera",
+   "takes a great film and turns it into a mundane soap opera",
+   "to a less-compelling soap opera",
+   "a less-compelling soap opera",
+   "of soap opera",
+   "of a good vampire tale",
+   "on the island , the movie",
+   "A soap-opera quality twist",
+   "Passion , lip-synching , tragedy",
+   "twilight",
+   "cross-cultural soap opera",
+   "island , the movie",
+   "the tawdry soap opera antics",
+   "with movies about angels",
+   "plays like a bad soap opera",
+   "of soap-opera emotion",
+   "disintegrates into a dreary , humorless soap opera",
+   "plodding soap opera",
+   "juicy soap opera",
+   "the awkwardly paced soap opera-ish story",
+   "to stodgy , soap opera-ish dialogue",
+   "less-compelling soap opera"
+  ],
+  "distinctive_items": [
+   "a long soap opera",
+   "of soap opera",
+   "into a dreary , humorless soap opera",
+   "a mundane soap opera",
+   "takes a great film and turns it into a mundane soap opera",
+   "to a less-compelling soap opera",
+   "of a good vampire tale",
+   "cross-cultural soap opera",
+   "a less-compelling soap opera",
+   "juicy soap opera",
+   "plays like a bad soap opera",
+   "A soap-opera quality twist",
+   "the tawdry soap opera antics",
+   "of old soap opera",
+   "vampire tale",
+   "with movies about angels",
+   "long soap opera",
+   "plodding soap opera",
+   "of The Sopranos",
+   "watching a soap opera"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 127,
+    "avg": 0.041,
+    "items": [
+     "rollerskate",
+     "rollerblade",
+     "roller",
+     "skater",
+     "rollerball",
+     "skateboard",
+     "skateboard revolution",
+     "on rollerblades",
+     "rollers",
+     "of Rollerball"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 98,
+    "avg": -0.233,
+    "items": [
+     "of soap opera",
+     "a long soap opera",
+     "A soap-opera quality twist",
+     "a mundane soap opera",
+     "a less-compelling soap opera",
+     "long soap opera",
+     "bad soap opera",
+     "plodding soap opera",
+     "to a less-compelling soap opera",
+     "of old soap opera"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 90,
+    "avg": -0.12,
+    "items": [
+     "vampire",
+     "vampire tale",
+     "of a good vampire tale",
+     "vampires",
+     "a vampire",
+     "about a vampire",
+     "the vampires",
+     "vampire novel",
+     "a vampire pic than a few shrieky special effects",
+     "Vampire epic"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 80,
+    "avg": -0.058,
+    "items": [
+     "angels",
+     "Angel Of Death",
+     "with movies about angels",
+     "about angels",
+     "Angel simplicity",
+     "angel",
+     "archangelic",
+     "archangel",
+     "by an Angel",
+     "an extended episode of Touched by an Angel"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 79,
+    "avg": 0.059,
+    "items": [
+     "of the IMAX cinema",
+     "a wonderful film to bring to IMAX",
+     "imax",
+     "Imax movie",
+     "the immense IMAX screen",
+     "Imax 3-D , the clich\u00e9s",
+     "IMAX screen",
+     "on Imax",
+     "after seeing this movie in IMAX form",
+     "for a movie that should have been the ultimate IMAX trip"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 77,
+    "avg": 0.008,
+    "items": [
+     "of Castro",
+     "castro",
+     "anti- Castro",
+     "is cloyingly hagiographic in its portrait of Cuban leader Fidel Castro",
+     "in its portrait of Cuban leader Fidel Castro",
+     "of John F. Kennedy",
+     "will construct a portrait of Castro",
+     "played in the rise of Castro",
+     "in its portrait of Cuban leader",
+     "interview subjects who will construct a portrait of Castro so predominantly charitable it can only be seen as propaganda"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 74,
+    "avg": -0.023,
+    "items": [
+     "on hip-hop culture",
+     "The Komediant",
+     "a hip-hop documentary",
+     "shoddy male hip hop",
+     "komediant",
+     "hip-hop culture",
+     "kraut",
+     "hip-hop Tootsie",
+     "a hip-hop Tootsie",
+     "hip-hop arcana"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 66,
+    "avg": -0.033,
+    "items": [
+     "rap",
+     "rappers",
+     "rapper",
+     "rap music",
+     "in rap",
+     "into rap",
+     "whose rap",
+     "rapping",
+     "rap and R&B names",
+     "the rappers"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 65,
+    "avg": 0.008,
+    "items": [
+     "ticket",
+     "a ticket",
+     "tickets",
+     "the full ticket price",
+     "free ticket ( second prize , of course",
+     "free tickets",
+     "at the station looking for a return ticket to realism",
+     "on a ticket",
+     "offer a free ticket",
+     "Reign of Fire"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 61,
+    "avg": 0.036,
+    "items": [
+     "the new adaptation",
+     "a true adaptation",
+     "adaptation",
+     "this adaptation",
+     "Dumas adaptation",
+     "in the new adaptation",
+     "true adaptation",
+     "sometimes beautiful adaptation",
+     "clever adaptation",
+     "creator of Adaptation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "n_items": 1785,
+  "avg_sentiment": 0.06,
+  "share_negative": 0.22,
+  "share_positive": 0.34,
+  "typical_items": [
+   "continues",
+   "contributing",
+   "to finish",
+   "explain",
+   "continuing",
+   "satisfying",
+   "having",
+   "concerning",
+   "accomplished",
+   "explains",
+   "continued",
+   "entertained",
+   "clarify",
+   "argued",
+   "lasts",
+   "succeeds",
+   "showing",
+   "undertaken",
+   "to be",
+   "watching",
+   "attempted",
+   "proceeding",
+   "convincing",
+   "tells",
+   "challenging"
+  ],
+  "distinctive_items": [
+   "continuing",
+   "accomplished",
+   "succeeds",
+   "showing",
+   "to finish",
+   "continued",
+   "attempted",
+   "to be",
+   "explain",
+   "argued",
+   "failing",
+   "are",
+   "to Have",
+   "changing",
+   "exist",
+   "clarify",
+   "tells",
+   "being said",
+   "helps",
+   "been made"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 302,
+    "avg": 0.008,
+    "items": [
+     "has been",
+     "it to be",
+     "Has something to say",
+     "has",
+     "says",
+     "it will be",
+     "that has something to say",
+     "has given",
+     "knows",
+     "was"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 120,
+    "avg": 0.271,
+    "items": [
+     "smart and satisfying",
+     "clever and very satisfying",
+     "exciting and satisfying",
+     "how exciting and satisfying",
+     "satisfying",
+     "highly satisfying",
+     "ultimately very satisfying",
+     "dramatically satisfying",
+     "very satisfying",
+     "well-made and satisfying"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 117,
+    "avg": 0.168,
+    "items": [
+     "winning",
+     "participated",
+     "contributing",
+     "ensuring",
+     "investigated",
+     "achieves",
+     "studied",
+     "strived",
+     "strive",
+     "strives"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 106,
+    "avg": 0.138,
+    "items": [
+     "undertaken",
+     "proceeding",
+     "formed",
+     "generated",
+     "turn",
+     "turns",
+     "to finish",
+     "initiated",
+     "emerges",
+     "turning"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 103,
+    "avg": 0.081,
+    "items": [
+     "living",
+     "well and living",
+     "exist",
+     "exists",
+     "admired",
+     "lived",
+     "A living",
+     "relate",
+     "those living",
+     "despised"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 97,
+    "avg": 0.07,
+    "items": [
+     "continues",
+     "stays",
+     "remain",
+     "leaving",
+     "continuing",
+     "continued",
+     "quitted",
+     "quits",
+     "depart",
+     "departs"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 91,
+    "avg": -0.08,
+    "items": [
+     "remembering",
+     "forgetting",
+     "forgotten",
+     "be fully forgotten",
+     "often forgotten",
+     "be completely forgotten",
+     "something to be fully forgotten",
+     "to Forget",
+     "recalling",
+     "forgets"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 80,
+    "avg": 0.103,
+    "items": [
+     "begin",
+     "beginning",
+     "struggling",
+     "began",
+     "involved",
+     "toughing",
+     "hard to establish",
+     "starting",
+     "playing",
+     "struggled"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 79,
+    "avg": -0.031,
+    "items": [
+     "attempt at making",
+     "failing",
+     "attempted",
+     "attempt is made",
+     "fail",
+     "fails",
+     "make",
+     "failed",
+     "to fail",
+     "needing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 77,
+    "avg": 0.067,
+    "items": [
+     "watching",
+     "to watch",
+     "viewing",
+     "prefer to keep on watching",
+     "watch",
+     "keep you watching",
+     "the effort to watch",
+     "hard to stop watching",
+     "you watching",
+     "is rather like viewing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "n_items": 748,
+  "avg_sentiment": 0.01,
+  "share_negative": 0.23,
+  "share_positive": 0.26,
+  "typical_items": [
+   "admirably mature work from a gifted director who definitely has something on his",
+   "and admirably mature work from a gifted director who definitely has something on his",
+   "There is little question that this is a serious work by an important director who has something new to",
+   "film is a good one , and you 've got to hand it to director George Clooney for biting off such a big job the first time out",
+   "richly imagined and admirably mature work from a gifted director who definitely has something on his",
+   "important director who has something new to say about how",
+   "of Steven Spielberg 's",
+   "by a director who needed a touch of",
+   "a serious work by an important director who has something new to say about how , in the flip-flop of courtship , we often reel in when we should be playing out",
+   "from a director who understands how",
+   "a serious work by an important director who has something new to say about how , in the flip-flop of courtship , we often reel in when",
+   "a serious work by an important director who has something new to say about how , in the flip-flop of",
+   "mature , deeply felt fantasy of a director 's",
+   "director to watch , and it 's a",
+   "as a film director , one would hope for the",
+   "directorial debut is an incredibly layered and",
+   "a film director , one would hope for the",
+   "Spielberg presents a fascinating but",
+   "kind of nostalgic spy-movie charm and , at the same time , is so fresh and free of the usual thriller nonsense that it all",
+   "feature by a talented director to watch , and it",
+   "of nostalgic spy-movie charm and , at the same time , is so fresh and free of the usual thriller nonsense that",
+   "the screenwriter and",
+   "an imaginative filmmaker who can",
+   "little question that this is a serious work by an important director who has something new to say about how , in",
+   "n't always succeed in integrating the characters in the foreground into the extraordinarily rich landscape , it must be said that he is an imaginative filmmaker who can see the forest for"
+  ],
+  "distinctive_items": [
+   "a serious work by an important director who has something new to say about how , in the flip-flop of courtship , we often reel in when we should be playing out",
+   "the filmmakers who have directed him",
+   "that this is a serious work by an important director who has something new to say about how , in the flip-flop of courtship , we often reel in when we should be playing out",
+   "'ve got to hand it to director George Clooney for biting off such a big job the first time out",
+   "the screenwriter and",
+   "does an established filmmaker so ardently waste viewers ' time with a gobbler like this",
+   "of a filmmaker who has secrets buried at the heart of his story and knows how to take time revealing them",
+   "he 's quite a talented director and",
+   "a filmmaker who has secrets buried at the heart of his story and knows how to take time revealing them",
+   "the actors ' perfect comic timing and",
+   "this is a serious work by an important director who has something new to say about how , in the flip-flop of courtship , we often reel in when we should be playing out",
+   "hand it to director George Clooney for biting off such a big job the first time out",
+   "is overlong and not well-acted , but credit writer-producer-director Adam Watstein with finishing it at all",
+   "writer-director himself",
+   "exudes a kind of nostalgic spy-movie charm and",
+   "is a filmmaker with a bright future ahead of him",
+   "The director 's",
+   "the director 's",
+   "starting with Spielberg and",
+   "Mr. Spielberg 's"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 170,
+    "avg": 0.08,
+    "items": [
+     "important director who has something new to say about how",
+     "from a director who understands how",
+     "as a film director , one would hope for the",
+     "director came up",
+     "by a director who needed a touch of",
+     "There is little question that this is a serious work by an important director who has something new to",
+     "director is emerging in",
+     "the director 's",
+     "The director 's",
+     "admirably mature work from a gifted director who definitely has something on his"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 59,
+    "avg": -0.072,
+    "items": [
+     "of the ultimate Scorsese film , with all the stomach-turning violence , colorful New York gang lore and other hallmarks of",
+     "'s something of the ultimate Scorsese film , with all the stomach-turning violence , colorful New York gang lore and other hallmarks of",
+     "a gangster flick or",
+     "from a genre -- the gangster\\/crime comedy -- that wore out its",
+     "raucous gangster films and branched out into their",
+     "images and generally smart casting ensure that `` Gangs '' is never lethargic , the movie is hindered by a central plot that 's",
+     "another genre exercise , Gangster No. 1",
+     "film high above run-of-the-filth gangster flicks is its refusal to recognise any of the signposts , as if discovering a way through to the bitter end without",
+     "genre -- the gangster\\/crime comedy -- that wore out its welcome with audiences several years ago , and its",
+     "What lifts the film high above run-of-the-filth gangster flicks is its refusal to recognise any of the signposts , as if discovering a way through to the bitter end without a"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 59,
+    "avg": 0.046,
+    "items": [
+     "precisely what to make of Steven Soderbergh 's Full Frontal , though that did n't stop me from enjoying much of it",
+     "to make of Steven Soderbergh 's Full Frontal , though that did n't stop me from enjoying much of it",
+     "Soderbergh , like Kubrick before him",
+     "make of Steven Soderbergh 's Full Frontal , though that did n't stop me from enjoying much of it",
+     "n't know precisely what to make of Steven Soderbergh 's Full Frontal , though that did n't stop me from enjoying much of it",
+     "of Steven Soderbergh 's Full Frontal , though that did n't stop me from enjoying much of it",
+     "as a nifty plot line in Steven Soderbergh 's",
+     "film is a good one , and you 've got to hand it to director George Clooney for biting off such a big job the first time out",
+     "Soderbergh , like Kubrick before him , may",
+     "'ve got to hand it to director George Clooney for biting off such a big job the first time out"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 59,
+    "avg": 0.093,
+    "items": [
+     "of Steven Spielberg 's",
+     "Mr. Spielberg 's",
+     "Spielberg presents a fascinating but",
+     "the gifts of all involved , starting with Spielberg and going right through",
+     "starting with Spielberg and",
+     "first attempt at film noir , Spielberg presents a fascinating but",
+     "Mr. Spielberg and",
+     "of all involved , starting with Spielberg and going right through the ranks of",
+     "beyond all the hype and recent digital glitz , Spielberg knows how to tell us",
+     "the artistic instinct that pushes a majority-oriented director like Steven Spielberg to"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 55,
+    "avg": -0.299,
+    "items": [
+     "the only thing wrong with the clumsy comedy Stealing Harvard , but he 's the",
+     "comedy Stealing Harvard , but he",
+     "only thing wrong with the clumsy comedy Stealing Harvard , but he 's",
+     "inane ramblings , Stealing Harvard is a smorgasbord of soliloquies about nothing delivered by",
+     "unschooled comedy like Stealing Harvard , which fails to",
+     "This self-infatuated goofball is far from the only thing wrong with the clumsy comedy Stealing Harvard , but",
+     "The nicest thing that can be said about Stealing Harvard ( which",
+     "self-infatuated goofball is far from the only thing wrong with the clumsy comedy Stealing Harvard , but",
+     "an unschooled comedy like Stealing Harvard , which fails to keep 80 minutes from seeming like 800",
+     "unschooled comedy like Stealing Harvard , which"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 53,
+    "avg": 0.046,
+    "items": [
+     "kind of nostalgic spy-movie charm and , at the same time , is so fresh and free of the usual thriller nonsense that it all",
+     "of nostalgic spy-movie charm and , at the same time , is so fresh and free of the usual thriller nonsense that",
+     "fun watching Spy than I had with most of",
+     "exudes a kind of nostalgic spy-movie charm and",
+     "so tedious it makes the silly spy vs. spy film The Sum of All",
+     "While it 's nothing we have n't seen before from Murphy , I Spy is still fun and enjoyable and so aggressively silly that it 's more than",
+     "of nostalgic spy-movie charm and , at the same time , is so fresh and free of the usual thriller nonsense that it all seems to be happening for",
+     "'s not a classic spy-action or buddy movie , but it",
+     "spy-movie territory like a novel you",
+     "have a cute partnership in I Spy , but the movie around"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 46,
+    "avg": -0.001,
+    "items": [
+     "remotely incisive enough to qualify as drama , Monsoon Wedding serves mostly to whet one 's",
+     "remotely incisive enough to qualify as drama , Monsoon Wedding serves mostly to",
+     "as shallow entertainment , not remotely incisive enough to qualify as drama , Monsoon Wedding serves mostly to whet one 's appetite for",
+     "as drama , Monsoon Wedding serves mostly to whet one 's appetite for the",
+     "to qualify as drama , Monsoon Wedding serves mostly to whet one 's",
+     "Two Weddings and a Funeral , it 's a far more thoughtful film than",
+     "would be easy to give Crush the new title of Two Weddings and a Funeral , it 's a far more thoughtful film than any",
+     "use ( Monsoon Wedding ) to lament the loss of",
+     "a joyful effusion of disco Bollywood that , by the end of Monsoon Wedding , sent my spirit soaring out",
+     "joyful effusion of disco Bollywood that , by the end of Monsoon Wedding , sent my spirit soaring out of the"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 45,
+    "avg": 0.096,
+    "items": [
+     "'s worth watching in Birthday Girl , a film by the stage-trained Jez Butterworth ( Mojo ) that serves as yet another example of the sad decline of",
+     "worth watching in Birthday Girl , a film by the stage-trained Jez Butterworth ( Mojo ) that serves as yet another example of the sad decline of",
+     "really the only thing that 's worth watching in Birthday Girl , a film by the stage-trained Jez Butterworth ( Mojo ) that serves as",
+     "that Birthday Girl is the kind of quirkily appealing minor movie she might not make for",
+     "that Birthday Girl is the kind of quirkily appealing minor movie she might not make for a while",
+     "that 's worth watching in Birthday Girl , a film by the stage-trained Jez Butterworth ( Mojo ) that serves as yet another",
+     "'s worth watching in Birthday Girl , a film by the",
+     "some time over the past year , which means that Birthday Girl is the kind of quirkily appealing minor movie she might not make for a",
+     "means that Birthday Girl is the kind of quirkily appealing minor movie she might not make for a while",
+     "evolved from star to superstar some time over the past year , which means that Birthday Girl is the kind of quirkily appealing minor movie she might not make for a"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 44,
+    "avg": 0.079,
+    "items": [
+     "contemporary Chinese life that many outsiders will",
+     "side of contemporary Chinese life that many outsiders will",
+     "kind of hands-on storytelling is ultimately what makes Shanghai Ghetto move beyond a good , dry , reliable textbook and what allows it to rank with its",
+     "of Shanghai Ghetto , a documentary by Dana Janklowicz-Mann and",
+     "contemporary Chinese life that many outsiders will be surprised to know exists , and does so with",
+     "of modern Beijing culture in a journey of",
+     "going on for too long , trying to mirror every subsequent event in Chinese history : war , revolution , Communism , etc.",
+     "what makes Shanghai Ghetto move beyond a good , dry , reliable textbook and what allows it to",
+     "much a snapshot of modern China in",
+     "fate of hundreds of thousands of Chinese , one"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 41,
+    "avg": 0.095,
+    "items": [
+     "the visual panache , the comic touch , and",
+     "A potentially good comic premise and",
+     "comic antics , but through the perverse pleasure of",
+     "storytelling , an insane comic undertaking that",
+     "an insane comic undertaking that ultimately coheres into a sane and",
+     "the actors ' perfect comic timing and",
+     "comic book films you",
+     "an insane comic undertaking that",
+     "good comic premise and",
+     "facetious comic parody and"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "n_items": 1667,
+  "avg_sentiment": -0.12,
+  "share_negative": 0.45,
+  "share_positive": 0.18,
+  "typical_items": [
+   "unsoiled",
+   "untuned",
+   "untraded",
+   "unremunerated",
+   "uncompounded",
+   "uncompelled",
+   "unrevised",
+   "unenclosed",
+   "untying",
+   "uncommented",
+   "unmerited",
+   "unregimented",
+   "unfermented",
+   "unreflecting",
+   "undiscerning",
+   "unleashes",
+   "unremitted",
+   "uncondensed",
+   "untraveled",
+   "unstuffed",
+   "untiring",
+   "unpunctuated",
+   "uncongested",
+   "unpleased",
+   "unfeigned"
+  ],
+  "distinctive_items": [
+   "uncommented",
+   "unremitted",
+   "unenclosed",
+   "unremunerated",
+   "uncompounded",
+   "untraded",
+   "unsoiled",
+   "unregimented",
+   "uncompelled",
+   "unfermented",
+   "untallied",
+   "unfeigned",
+   "unrevised",
+   "unpunctuated",
+   "uncondensed",
+   "untraveled",
+   "untiring",
+   "unaccredited",
+   "uncongested",
+   "untying"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 492,
+    "avg": -0.142,
+    "items": [
+     "unsoiled",
+     "uncompounded",
+     "untuned",
+     "untraded",
+     "unfermented",
+     "unornamented",
+     "uncompelled",
+     "uncommented",
+     "unenclosed",
+     "unrevised"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 141,
+    "avg": 0.056,
+    "items": [
+     "retrace",
+     "retying",
+     "retract",
+     "retold",
+     "retook",
+     "recreating",
+     "resurrecting",
+     "reconstitute",
+     "reorient",
+     "recur"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 127,
+    "avg": -0.13,
+    "items": [
+     "exculpate",
+     "exorcize",
+     "deferring",
+     "extinguish",
+     "exasperating",
+     "expel",
+     "extricated",
+     "exasperate",
+     "extricate",
+     "dejects"
+    ]
+   },
+   {
+    "kind": "spelling",
+    "size": 126,
+    "avg": -0.37,
+    "items": [
+     "overtired",
+     "overeaten",
+     "overleap",
+     "overrule",
+     "overact",
+     "overindulge",
+     "overdraw",
+     "overruled",
+     "overdoing",
+     "oversold"
+    ]
+   },
+   {
+    "kind": "spelling",
+    "size": 98,
+    "avg": -0.421,
+    "items": [
+     "disinherit",
+     "dislodge",
+     "dissuade",
+     "disinvest",
+     "dispirit",
+     "dissociate",
+     "disinclined",
+     "disparaged",
+     "disrobed",
+     "disengage"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 94,
+    "avg": -0.081,
+    "items": [
+     "conned",
+     "concoct",
+     "conniving",
+     "connive",
+     "conciliate",
+     "concocted",
+     "contriving",
+     "conflated",
+     "conflate",
+     "conciliated"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 90,
+    "avg": -0.093,
+    "items": [
+     "telegraphed",
+     "cross",
+     "crossing",
+     "traumatised",
+     "wrapped",
+     "leaned",
+     "relayed",
+     "traumatized",
+     "slanted",
+     "shaped"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 81,
+    "avg": -0.062,
+    "items": [
+     "emanate",
+     "sever",
+     "espoused",
+     "espouse",
+     "empties",
+     "besought",
+     "embellish",
+     "evokes",
+     "eviscerate",
+     "embellishing"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 70,
+    "avg": -0.056,
+    "items": [
+     "destroying",
+     "destroyed",
+     "destroys",
+     "ruinating",
+     "mimicking",
+     "ruinated",
+     "foreshadow",
+     "imitate",
+     "imitating",
+     "ruin"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 56,
+    "avg": 0.148,
+    "items": [
+     "ensue",
+     "energise",
+     "ensues",
+     "energised",
+     "enliven",
+     "entrench",
+     "energises",
+     "enfeebled",
+     "enthral",
+     "enjoin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "n_items": 844,
+  "avg_sentiment": 0.06,
+  "share_negative": 0.19,
+  "share_positive": 0.33,
+  "typical_items": [
+   "several moments and ideas",
+   "moments and ideas",
+   "the intriguing premise",
+   "introducing an intriguing and alluring premise",
+   "for a warmed-over James Bond adventure",
+   "several moments",
+   "make the most out of the intriguing premise",
+   "An achingly enthralling premise",
+   "the small , human moments",
+   "moments",
+   "a premise",
+   "famous moments",
+   "all the moments",
+   "this premise",
+   "few moments",
+   "stunningly unoriginal premise",
+   "all the wrong moments",
+   "the premise",
+   "the obligatory moments",
+   "each moment",
+   "one 's interest",
+   "of the premise",
+   "to see the last James Bond movie",
+   "moments that it 's left a few crucial things",
+   "intriguing premise"
+  ],
+  "distinctive_items": [
+   "several moments and ideas",
+   "moments and ideas",
+   "the intriguing premise",
+   "make the most out of the intriguing premise",
+   "for a warmed-over James Bond adventure",
+   "introducing an intriguing and alluring premise",
+   "the importance of those moments",
+   "An achingly enthralling premise",
+   "the small , human moments",
+   "to Bond 's tired formula of guns , girls and gadgets",
+   "few moments",
+   "to see the last James Bond movie",
+   "all the moments",
+   "one 's interest",
+   "famous moments",
+   "the many , many moments",
+   "each moment",
+   "intriguing premise",
+   "their moments",
+   "this premise"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 121,
+    "avg": 0.101,
+    "items": [
+     "the Kurdish refugees of Iran 's borderlands",
+     "Iranian drama",
+     "Iran 's borderlands",
+     "follows a resolutely realistic path in this uncompromising insight into the harsh existence of the Kurdish refugees of Iran 's borderlands",
+     "offers an unexpected window into the complexities of the Middle East struggle and into the humanity of its people",
+     "a startling film that gives you a fascinating , albeit depressing view of Iranian rural life close to the Iraqi border",
+     "extended by Iran to the Afghani refugees who streamed across its borders , desperate for work and food",
+     "Iranian people",
+     "gives you a fascinating , albeit depressing view of Iranian rural life close to the Iraqi border",
+     "Completely awful Iranian drama"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 109,
+    "avg": -0.163,
+    "items": [
+     "blandness",
+     "overall blandness",
+     "lamentableness",
+     "predictable in the reassuring manner",
+     "lameness",
+     "a bland , surfacey way",
+     "of emotional blandness",
+     "predictability",
+     "overshadowed by its predictability",
+     "in its lackluster gear of emotional blandness"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 85,
+    "avg": 0.032,
+    "items": [
+     "Bond movie",
+     "bond",
+     "a good Bond movie",
+     "not a great Bond movie",
+     "The first Bond movie",
+     "great Bond movie",
+     "James Bond films",
+     "Bond thriller",
+     "The first Bond movie in ages",
+     "the Bond franchise"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 78,
+    "avg": 0.163,
+    "items": [
+     "the promise",
+     "promisees",
+     "crafted and brutally honest , Promises offers an unexpected window into the complexities",
+     "promise unfulfilled , despite many charming moments",
+     "Promises offers an unexpected window into the complexities of the Middle",
+     "its make-believe promise",
+     "abiding impression",
+     "perplexing example of promise unfulfilled , despite many charming moments",
+     "The abiding impression",
+     "a promise nor a threat"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 77,
+    "avg": 0.068,
+    "items": [
+     "moments",
+     "several moments",
+     "all the moments",
+     "few moments",
+     "moments and ideas",
+     "the many , many moments",
+     "each moment",
+     "moment",
+     "several moments and ideas",
+     "the importance of those moments"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 74,
+    "avg": 0.01,
+    "items": [
+     "interest",
+     "an interest",
+     "one 's interest",
+     "create enough interest",
+     "to create interest",
+     "Those with an interest",
+     "your interest until the end",
+     "hold one 's interest",
+     "keep our interest",
+     "holds interest"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 72,
+    "avg": 0.317,
+    "items": [
+     "fun",
+     "is lots of fun",
+     "is as much fun",
+     "the fun",
+     "as fun",
+     "having so much fun",
+     "is a whole lot of fun",
+     "the most fun",
+     "is anything but fun",
+     "are having so much fun"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 69,
+    "avg": -0.002,
+    "items": [
+     "premise",
+     "a premise",
+     "a simple premise",
+     "an inauspicious premise",
+     "stunningly unoriginal premise",
+     "a peculiar premise",
+     "The basic premise",
+     "the intriguing premise",
+     "a hard-to-swallow premise",
+     "simple premise"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 57,
+    "avg": -0.015,
+    "items": [
+     "wiseness",
+     "wiseguys",
+     "wises",
+     "wised",
+     "wisents",
+     "wisegirls",
+     "wiseman",
+     "wisecrackers",
+     "wiseguy",
+     "wiselier"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 51,
+    "avg": 0.043,
+    "items": [
+     "a Vietnam picture",
+     "Vietnam picture",
+     "back to Vietnam and the city",
+     "trip back to Vietnam and the city where her mother",
+     "valiant attempt to tell a story about the Vietnam",
+     "to the idea of a Vietnam picture",
+     "to tell a story about the Vietnam War",
+     "about the Vietnam War",
+     "An honest , sensitive story from a Vietnamese point of view",
+     "of a Vietnamese-born youngster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "n_items": 2068,
+  "avg_sentiment": 0.08,
+  "share_negative": 0.19,
+  "share_positive": 0.37,
+  "typical_items": [
+   "something promising from a mediocre screenplay",
+   "in a thriller , and the performances",
+   "a mediocre screenplay",
+   "the performances and the cinematography to the outstanding soundtrack and unconventional narrative",
+   "from a mediocre screenplay",
+   "with ambitious , eager first-time filmmakers",
+   "of a movie saddled with an amateurish screenplay",
+   "screenplay",
+   "fresh by an intelligent screenplay and gripping performances",
+   "couple of good performances , but the movie",
+   "its exquisite acting , inventive screenplay",
+   "pieces of the famous director 's life",
+   "numerous , world-renowned filmmakers",
+   "The acting by the over-25s",
+   "a dazzlingly self-assured directorial debut",
+   "acclaimed actors",
+   "an unfocused screenplay",
+   "and stylistic film that , despite a fairly slow paced , almost humdrum approach to character development",
+   "cinematography to the outstanding soundtrack and unconventional narrative",
+   "director 's talent",
+   "thriller so much as a movie",
+   "of the actors",
+   "a talented director",
+   "an engrossing thriller",
+   "performances , stylish cinematography"
+  ],
+  "distinctive_items": [
+   "numerous , world-renowned filmmakers",
+   "in a thriller , and the performances",
+   "pieces of the famous director 's life",
+   "something promising from a mediocre screenplay",
+   "the performances and the cinematography to the outstanding soundtrack and unconventional narrative",
+   "with ambitious , eager first-time filmmakers",
+   "fresh by an intelligent screenplay and gripping performances",
+   "its exquisite acting , inventive screenplay",
+   "a mediocre screenplay",
+   "actors and cameos",
+   "The acting by the over-25s",
+   "a dazzlingly self-assured directorial debut",
+   "superbly acted offbeat thriller",
+   "the screenplay , but rather the mediocre performances",
+   "the case with ambitious , eager first-time filmmakers",
+   "cinematography to the outstanding soundtrack and unconventional narrative",
+   "the lead actors",
+   "of a movie saddled with an amateurish screenplay",
+   "replete with acclaimed actors and actresses",
+   "the director of such Hollywood"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 190,
+    "avg": 0.095,
+    "items": [
+     "an engrossing thriller",
+     "a thriller",
+     "A thriller",
+     "a conventional thriller",
+     "highly intriguing thriller",
+     "delectable and intriguing thriller",
+     "A delectable and intriguing thriller",
+     "entertaining thriller",
+     "thriller",
+     "a solid sci-fi thriller"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 176,
+    "avg": 0.023,
+    "items": [
+     "on in favor of sentimental war movies",
+     "of thoughtful war films",
+     "of sentimental war movies",
+     "cinematic violence",
+     "violent battlefield action picture , but the film has a lot more on its mind",
+     "war\\/adventure film",
+     "one of those war movies that focuses on human interaction rather than battle and action sequences",
+     "typical Hollywood war-movie stuff",
+     "of those war movies",
+     "Hollywood war-movie stuff"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 176,
+    "avg": 0.186,
+    "items": [
+     "The cast",
+     "cast",
+     "the rest of the cast",
+     "the capable cast",
+     "performances by the cast members",
+     "a good cast",
+     "of a good cast",
+     "in this cast",
+     "much of the cast",
+     "strong , credible performances from the whole cast"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 158,
+    "avg": 0.072,
+    "items": [
+     "other actors",
+     "actor and role",
+     "actors",
+     "many of the actors",
+     "the lead actors",
+     "name actors",
+     "actors and cameos",
+     "best actors",
+     "the other good actors",
+     "the other actors"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 150,
+    "avg": 0.007,
+    "items": [
+     "the action and special effects",
+     "the special effects",
+     "and a focus on character drama over crime-film complications",
+     "Very special effects",
+     "a tight plot with an easy pace and a focus on character drama over crime-film complications",
+     "to a satisfying crime drama",
+     "special effects",
+     "crime dramas",
+     "than a few shrieky special effects",
+     "brilliant crime dramas"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 146,
+    "avg": 0.002,
+    "items": [
+     "discern flimsy screenplays",
+     "an unfocused screenplay",
+     "a mediocre screenplay",
+     "screenplay",
+     "something promising from a mediocre screenplay",
+     "of a movie saddled with an amateurish screenplay",
+     "The movie 's heavy-handed screenplay",
+     "its exquisite acting , inventive screenplay",
+     "unsalvageability of a movie saddled with an amateurish screenplay",
+     "flimsy screenplays"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 134,
+    "avg": 0.098,
+    "items": [
+     "a talented director",
+     "film director",
+     "talented director",
+     "a major director",
+     "director 's talent",
+     "a brilliant director",
+     "director",
+     "writers , director",
+     "a great director at the helm",
+     "of the famous director 's life"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 89,
+    "avg": 0.064,
+    "items": [
+     "genre",
+     "genres",
+     "a genre",
+     "the true genre enthusiast",
+     "this genre",
+     "a fresh and dramatically substantial spin on the genre",
+     "all the excesses of the genre",
+     "well-established genre",
+     "the confines of a well-established genre",
+     "of the true genre enthusiast"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 88,
+    "avg": 0.183,
+    "items": [
+     "making his directorial feature debut",
+     "a dazzlingly self-assured directorial debut",
+     "directorial feature debut",
+     "dazzlingly self-assured directorial debut",
+     "feature directing debut",
+     "film debut",
+     "his feature film debut",
+     "is such a dazzlingly self-assured directorial debut",
+     "directing debut",
+     "is going to make his debut as a film"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 81,
+    "avg": 0.013,
+    "items": [
+     "the novel",
+     "novel",
+     "to a more mythic level",
+     "from novel",
+     "A literary detective story",
+     "source novel",
+     "of a much better book",
+     "the books",
+     "The second chapter",
+     "literary detective story"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "n_items": 1456,
+  "avg_sentiment": 0.03,
+  "share_negative": 0.27,
+  "share_positive": 0.34,
+  "typical_items": [
+   "a powerful drama with enough sardonic wit to keep it from being",
+   "the clich\u00e9 and foreshadowing",
+   "powerful drama with enough sardonic wit to keep it from being",
+   "uproarious humor with an underlying seriousness that sneaks up on the viewer , providing an experience that is richer than anticipated",
+   "A sweet-tempered comedy that forgoes",
+   "An old-fashioned but emotionally stirring adventure tale of the kind they rarely make",
+   "There 's a persistent theatrical sentiment and a woozy quality to the manner of the storytelling , which undercuts",
+   "the humor dwindles",
+   "the tale to make it far more satisfying",
+   "a comedy with more laughs",
+   "a bizarre curiosity memorable mainly for the way it fritters away its potentially interesting subject matter via a banal script , unimpressive acting",
+   "find a compelling dramatic means",
+   "effort , an interesting topic , some intriguing characters and a sad ending",
+   "The metaphors are provocative , but too often , the viewer is left puzzled",
+   "intriguing characters and a sad ending",
+   "increasingly amused",
+   "for taking the sometimes improbable story and making it feel",
+   "a raw and disturbing tale that took",
+   "stripped-down dramatic constructs",
+   "say , the dramatics that follow are",
+   "The problems and characters it reveals",
+   "of a rousing good story set",
+   "the level of classic romantic comedy to which it aspires",
+   "comedy with its wry observations about long-lived friendships and the ways in which we all lose track of ourselves by trying",
+   "a comedy that ca n't really be"
+  ],
+  "distinctive_items": [
+   "uproarious humor with an underlying seriousness that sneaks up on the viewer , providing an experience that is richer than anticipated",
+   "the clich\u00e9 and foreshadowing",
+   "the humor dwindles",
+   "humor to cover up the yawning chasm where the plot should be",
+   "the level of classic romantic comedy to which it aspires",
+   "A sweet-tempered comedy that forgoes",
+   "intriguing characters and a sad ending",
+   "stripped-down dramatic constructs",
+   "to elevate it beyond its formula to the level of classic romantic comedy to which it aspires",
+   "the same old formula of teen sex , outrageous pranks and scenes designed to push the envelope of bad taste for laughs",
+   "outrageous pranks and scenes designed to push the envelope of bad taste for laughs",
+   "drama and comedy makes",
+   "to create an engaging story that keeps you guessing at almost every turn",
+   "a comedy with more laughs",
+   "the real talent and wit to elevate it beyond its formula to the level of classic romantic comedy to which it aspires",
+   "teen sex , outrageous pranks and scenes designed to push the envelope of bad taste for laughs",
+   "A winning comedy with its wry observations about long-lived friendships and the ways in which we all lose track of ourselves by trying",
+   "'s a well-written and occasionally challenging social drama that actually has something interesting to say",
+   "The problems and characters it reveals",
+   "human comedy at its most amusing , interesting and confirming"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 185,
+    "avg": 0.165,
+    "items": [
+     "the laughs are",
+     "laughs are lacking",
+     "few laughs",
+     "deliberate laughs",
+     "many bona fide groaners among too few laughs",
+     "plenty of laughs",
+     "the laughs come from fairly basic comedic constructs",
+     "very few laughs",
+     "laughs",
+     "get laughs"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 146,
+    "avg": 0.031,
+    "items": [
+     "depicting",
+     "as art is concerned",
+     "far as art is concerned",
+     "depicts",
+     "depict",
+     "tries to immerse us in a world of artistic abandon",
+     "illustrating",
+     "pictures whose promising , if rather precious , premise is",
+     "the art combined",
+     "a predictably efficient piece of business notable largely for its overwhelming creepiness , for an eagerness to create images you wish you had n't seen"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 139,
+    "avg": 0.131,
+    "items": [
+     "'s willingness to wander into the dark areas of parent-child relationships without flinching",
+     "involve precocious kids getting",
+     "a deceptively casual ode to children and managed",
+     "youngsters enough stimulating",
+     "richly imagined and admirably mature",
+     "A richly imagined and admirably mature",
+     "in watching a child suffer",
+     "parents in those turbulent times : to save their children and yet to lose",
+     "willingness to wander into the dark areas of parent-child relationships without flinching",
+     "intriguing look at youth fizzles into a dull , ridiculous attempt at heart-tugging"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 122,
+    "avg": 0.068,
+    "items": [
+     "sensuality and a conniving",
+     "Captures all the longing , anguish and ache , the confusing sexual messages and the wish",
+     "anguish and ache , the confusing sexual messages and the wish",
+     "A well-made but emotionally scattered",
+     "of a deep-seated , emotional need",
+     "deep-seated , emotional need",
+     "an emotional tug of the heart , one which it fails to get",
+     "exists to try to eke out an emotional tug of the heart , one which it fails to get",
+     "taking them to surprising highs , sorrowful lows and hidden impulsive niches ... gorgeous , passionate , and at times uncommonly moving",
+     "of emotional comfort feel"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 116,
+    "avg": 0.037,
+    "items": [
+     "the tale to make it far more satisfying",
+     "of a rousing good story set",
+     "the story it sets out to tell",
+     "the narratives and helps",
+     "story writing",
+     "ending an extraordinary poignancy , and the story itself could be",
+     "poignancy , and the story itself could be",
+     "for taking the sometimes improbable story and making it feel",
+     "its story unfolds",
+     "a raw and disturbing tale that took"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 107,
+    "avg": -0.011,
+    "items": [
+     "At a time when half the so-called real movies are little more than live-action cartoons , it 's refreshing to see a cartoon that knows what it is , and knows",
+     "Hollywood , a funny premise until the kids start pulling off stunts not even Steven Spielberg would know how to do",
+     "the big screen and induces",
+     "of cartoons derived from TV shows",
+     "goes Hollywood , a funny premise until the kids start pulling off stunts not even Steven Spielberg would know how to do",
+     "Hollywood , a funny premise until the kids start pulling off stunts not even Steven Spielberg would know",
+     "movie designed strictly for children 's home video , a market so insatiable it absorbs all manner of lame entertainment , as long as 3-year-olds find it diverting",
+     "first computer-generated feature cartoon to feel like other movies , and that makes",
+     "the cartoons look",
+     "a quickie TV special than a feature film ... It 's not even a TV special you 'd bother"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 106,
+    "avg": 0.0,
+    "items": [
+     "The problems and characters it reveals",
+     "with enjoyably complex characters who are never what they first appear",
+     "the visuals and eccentricities of many of the characters , I found myself confused when it came",
+     "its true-to-life characters , its sensitive acting",
+     "enjoyably complex characters who are never what they first appear",
+     "The problems and characters it reveals are universal and involving",
+     "you have an interest in the characters you see",
+     "when it comes to the characters and writing",
+     "intriguing characters and a sad ending",
+     "mystery unravels , the characters respond"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 102,
+    "avg": 0.069,
+    "items": [
+     "comedy with a variety of quirky characters and an engaging",
+     "genuinely funny ensemble comedy that also asks its audience -- in a heartwarming , nonjudgmental kind of way -- to consider",
+     "a comedy that ca n't really be",
+     "A sweet-tempered comedy that forgoes",
+     "comedy with its wry observations about long-lived friendships and the ways in which we all lose track of ourselves by trying to please",
+     "a comedy with more laughs",
+     "the level of classic romantic comedy to which it aspires",
+     "fashioned a comedy with more laughs",
+     "comedy with its wry observations about long-lived friendships and the ways in which we all lose track of ourselves by trying",
+     "thoughtful comedies with interesting conflicted"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 98,
+    "avg": -0.08,
+    "items": [
+     "but a lively script , sharp acting",
+     "old story , but a lively script , sharp acting and partially animated interludes make",
+     "script and uptight characters , this musty adaptation is all the more annoying since it 's been",
+     "that concentrates on people , a project in which the script and characters hold sway",
+     "a bizarre curiosity memorable mainly for the way it fritters away its potentially interesting subject matter via a banal script , unimpressive acting",
+     "script is a tired one , with few moments of joy rising",
+     "a script of even the most elemental literacy , an inkling of genuine wit , and anything resembling acting",
+     "a strong script and energetic acting",
+     "the rich promise of the script will be",
+     "concentrates on people , a project in which the script and characters hold sway"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 73,
+    "avg": -0.157,
+    "items": [
+     "seem as cleverly plotted as The Usual Suspects",
+     "cleverly plotted as The Usual Suspects",
+     "the plot are",
+     "the plot should be",
+     "the plotting",
+     "plot seemed like a decent endeavor",
+     "unfolding crisis , but the lazy plotting",
+     "that the plot feels",
+     "'s forgivable that the plot feels",
+     "victim to sloppy plotting"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "n_items": 1698,
+  "avg_sentiment": 0.04,
+  "share_negative": 0.25,
+  "share_positive": 0.31,
+  "typical_items": [
+   "comedy to evoke surprising poignance",
+   "comedy full of gentle humor",
+   "an otherwise delightful comedy",
+   "A surprisingly sweet and gentle comedy",
+   "an adorably whimsical comedy",
+   "A dramatic comedy",
+   "a lighthearted comedy",
+   "high comedy to evoke surprising poignance",
+   "comedy with a lot",
+   "A bittersweet contemporary comedy",
+   "gentle comedy",
+   "comedy spectacle",
+   "comedies",
+   "the comedy",
+   "The comedy",
+   "deliciously nonsensical comedy",
+   "A deliciously nonsensical comedy",
+   "A sloppy , amusing comedy that proceeds from a stunningly unoriginal premise",
+   "with sprinklings of intentional and unintentional comedy",
+   "an ambling , broad comedy",
+   "unusual comedy",
+   "a concept comedy",
+   "light-hearted comedy",
+   "odd , haphazard , and inconsequential romantic comedy",
+   "topical comedy"
+  ],
+  "distinctive_items": [
+   "comedy to evoke surprising poignance",
+   "A bittersweet contemporary comedy",
+   "high comedy to evoke surprising poignance",
+   "A sloppy , amusing comedy that proceeds from a stunningly unoriginal premise",
+   "humor in so many teenage comedies",
+   "odd , haphazard , and inconsequential romantic comedy",
+   "contemporary comedies",
+   "movie comedies -- offbeat humor , amusing characters",
+   "lurches between not-very-funny comedy , unconvincing dramatics",
+   "A surprisingly sweet and gentle comedy",
+   "comedies",
+   "an otherwise delightful comedy",
+   "An odd , haphazard , and inconsequential romantic comedy",
+   "a lighthearted comedy",
+   "the best of comedies",
+   "unusual comedy",
+   "an adorably whimsical comedy",
+   "the culture clash comedies",
+   "deliciously nonsensical comedy",
+   "topical comedy"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 469,
+    "avg": 0.075,
+    "items": [
+     "comedy full of gentle humor",
+     "a lighthearted comedy",
+     "light-hearted comedy",
+     "unusual comedy",
+     "comedy spectacle",
+     "comedies",
+     "A dramatic comedy",
+     "comedy to evoke surprising poignance",
+     "an otherwise delightful comedy",
+     "the comedy"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 150,
+    "avg": 0.146,
+    "items": [
+     "a romantic comedy",
+     "endearingly offbeat romantic comedy",
+     "A charming romantic comedy",
+     "a clever and captivating romantic comedy",
+     "delightful romantic comedy",
+     "a delightful romantic comedy",
+     "satisfying well-made romantic comedy",
+     "this romantic comedy",
+     "romantic comedies",
+     "a delightful , witty , improbable romantic comedy"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 129,
+    "avg": 0.088,
+    "items": [
+     "christmassy",
+     "the holiday season",
+     "holiday movie",
+     "christmastime",
+     "christmasbreak",
+     "christmasspirit",
+     "christmas",
+     "fishy about a seasonal holiday kids ' movie ... that derives its moment of most convincing emotional gravity from a scene where Santa gives gifts",
+     "holiday carol",
+     "holiday"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 123,
+    "avg": -0.129,
+    "items": [
+     "flatulence gags",
+     "the fart jokes",
+     "on how well flatulence gags fit into your holiday concept",
+     "farts",
+     "of stale gags",
+     "dumb fart jokes",
+     "raunchy sex gags",
+     "sight gags",
+     "breast and flatulence gags",
+     "fart jokes , masturbation jokes"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 96,
+    "avg": 0.032,
+    "items": [
+     "the best Star Trek movie in a long time",
+     "Star Trek",
+     "the best Star Trek movie",
+     "seen certain Trek films",
+     "has seen certain Trek films",
+     "above the previous runner-up , Nicholas Meyer 's Star Trek VI",
+     "certain Trek films",
+     "at least the third-best , and maybe even a notch above the previous runner-up , Nicholas Meyer 's Star Trek VI : The Undiscovered Country",
+     "trek",
+     "trekkie"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 80,
+    "avg": -0.178,
+    "items": [
+     "the slapstick antics",
+     "The slapstick",
+     "slapstick comedy",
+     "of this slapstick comedy",
+     "slapstick",
+     "a slapstick comedy",
+     "slapstick and unfunny tricks",
+     "pure slapstick",
+     "the sloppy slapstick",
+     "about a slapstick comedy"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 78,
+    "avg": 0.007,
+    "items": [
+     "be an outrageous dark satire on fraternity life",
+     "means to be an outrageous dark satire on fraternity life",
+     "Hollywood satire",
+     "a cutting Hollywood satire",
+     "the first half of Sorority Boys is as appalling as any ` comedy ' to ever spill from a projector 's lens",
+     "fraternity",
+     "movie-industry satire",
+     "to be a Hollywood satire",
+     "of Sorority Boys",
+     "None of this sounds promising and , indeed , the first half of Sorority Boys is as appalling as any ` comedy ' to ever spill from a projector 's lens"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 75,
+    "avg": -0.057,
+    "items": [
+     "the phrase ` comedy gag",
+     "phrase ` comedy gag",
+     "just slapping extreme humor and gross-out gags",
+     "far more interested in gross-out humor",
+     "instead of just slapping extreme humor and gross-out gags",
+     "rely on dumb gags , anatomical humor , or character cliches",
+     "seems far more interested in gross-out humor",
+     "more interested in gross-out humor",
+     "gross-out humor",
+     "a more original story instead of just slapping extreme humor and gross-out gags"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 74,
+    "avg": 0.112,
+    "items": [
+     "as dramatic as Roman Polanski 's The Pianist",
+     "may not be as dramatic as Roman Polanski 's The Pianist",
+     "quite the career peak that The Pianist is for Roman Polanski , it demonstrates that Werner Herzog can still leave us with a sense of wonder at the diverse , marvelously twisted shapes history",
+     "The Pianist is a fine valedictory work for Polanski",
+     "Roman Polanski 's The Pianist , but its compassionate spirit",
+     "presses familiar Herzog tropes into the service of a limpid and conventional historical fiction",
+     "is not quite the career peak that The Pianist is for Roman Polanski",
+     "presses familiar Herzog tropes into the service of a limpid and conventional historical fiction , when really what we demand of the director",
+     "which presses familiar Herzog tropes into the service of a limpid and conventional historical fiction , when really what we demand of the director",
+     "Ghetto may not be as dramatic as Roman Polanski 's The Pianist , but its compassionate spirit soars"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 67,
+    "avg": -0.03,
+    "items": [
+     "insightful about Kissinger 's background and history",
+     "Kissinger 's background and history",
+     "about Kissinger 's background and history",
+     "the Kissinger",
+     "of a perhaps surreal campaign to bring Kissinger",
+     "part of a perhaps surreal campaign to bring Kissinger to trial for crimes against humanity",
+     "kissinger",
+     "is left with the inescapable conclusion that Hitchens ' obsession with Kissinger",
+     "whether you think Kissinger was a calculating fiend or just a slippery self-promoter",
+     "to bring Kissinger to trial for crimes against humanity"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "n_items": 1486,
+  "avg_sentiment": 0.16,
+  "share_negative": 0.22,
+  "share_positive": 0.54,
+  "typical_items": [
+   "compelling , amusing",
+   "entertaining",
+   "somewhat entertaining",
+   "lively , funny and ultimately sobering",
+   "fleetingly interesting",
+   "surprisingly entertaining",
+   "entertaining , sometimes indulgent",
+   "quite entertaining",
+   "Thoughtful , provocative and entertaining",
+   "is quite entertaining",
+   "outright enjoyable",
+   "excessively quirky",
+   "rare and lightly entertaining",
+   "humourless and dull",
+   "is fascinating",
+   "hugely entertaining",
+   "intriguing , provocative",
+   "a quirky",
+   "intrinsically funny",
+   "quirky and leisurely",
+   "enjoyable",
+   "Richly entertaining",
+   "turns out to be neither funny nor provocative - only dull",
+   "most ingenious and entertaining",
+   "as funny or entertaining"
+  ],
+  "distinctive_items": [
+   "somewhat entertaining",
+   "is quite entertaining",
+   "surprisingly entertaining",
+   "quite entertaining",
+   "entertaining",
+   "as funny or entertaining",
+   "is fascinating",
+   "amusing",
+   "amusing and cute",
+   "is no more than mildly amusing",
+   "fleetingly interesting",
+   "actually amusing",
+   "turns out to be neither funny nor provocative - only dull",
+   "surprisingly charming and even witty",
+   "Thoughtful , provocative and entertaining",
+   "naturally funny",
+   "rare and lightly entertaining",
+   "exciting , clever",
+   "Just entertaining",
+   "is an undeniably fascinating and playful fellow"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 275,
+    "avg": 0.219,
+    "items": [
+     "at least funny",
+     "is really funny",
+     "amusing , let alone funny",
+     "naturally funny",
+     "are funny",
+     "is pretty funny",
+     "humorous",
+     "is generally quite funny",
+     "often funny",
+     "intrinsically funny"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 158,
+    "avg": 0.118,
+    "items": [
+     "charming and quirky",
+     "quirky , charming",
+     "charming , quirky and leisurely",
+     "surprisingly charming and even witty",
+     "Charming and witty",
+     "naturally charming",
+     "utterly charming",
+     "as endearing and easy",
+     "smart and entirely charming",
+     "is funny , charming and quirky"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 145,
+    "avg": 0.304,
+    "items": [
+     "intriguing , provocative",
+     "creative , energetic",
+     "Thoughtful , provocative and entertaining",
+     "daring and original",
+     "daring , inventive and impressive",
+     "daring , inventive",
+     "daring",
+     "compelling , provocative and prescient",
+     "joyful or at least fascinating subject",
+     "more daring and surprising"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 134,
+    "avg": 0.145,
+    "items": [
+     "is fascinating",
+     "weirdly fascinating",
+     "how interesting",
+     "is so fascinating",
+     "as fascinating",
+     "particularly interesting",
+     "are actually fascinating",
+     "while undeniably interesting",
+     "fascinating",
+     "fleetingly interesting"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 109,
+    "avg": 0.053,
+    "items": [
+     "youthful",
+     "young",
+     "young or old",
+     "a youthful and good-looking",
+     "younger",
+     "adolescent",
+     "young and old",
+     "youngish",
+     "juvenile",
+     "old ` juvenile"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 102,
+    "avg": 0.207,
+    "items": [
+     "entertaining",
+     "is quite entertaining",
+     "is actually quite entertaining",
+     "I say , entertaining",
+     "somewhat entertaining",
+     "entertaining and informative",
+     "surprisingly entertaining",
+     "make it entertaining",
+     "than entertaining",
+     "say , entertaining"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 94,
+    "avg": 0.303,
+    "items": [
+     "extraordinary",
+     "An extraordinary",
+     "exceptional",
+     "exquisite",
+     "spectacular",
+     "is wonderful",
+     "fabulous",
+     "phenomenal",
+     "terrific",
+     "special"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 71,
+    "avg": 0.01,
+    "items": [
+     "entirely fresh",
+     "fresh",
+     "fresh and unselfconscious",
+     "so fresh",
+     "fresh or particularly interesting",
+     "nearly as fresh or enjoyable",
+     "something quite fresh",
+     "something quite fresh and delightful",
+     "Fresh and raw",
+     "is instead about as fresh"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 69,
+    "avg": 0.002,
+    "items": [
+     "subject",
+     "a great subject",
+     "a subject",
+     "A subject",
+     "serious subject",
+     "The subject",
+     "difficult subject",
+     "wonderful subject",
+     "the difficult subject",
+     "relatively serious subject"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 56,
+    "avg": 0.342,
+    "items": [
+     "surprisingly sincere",
+     "sincere",
+     "but sincere",
+     "While surprisingly sincere",
+     "a very sincere",
+     "very sincere",
+     "A sincere",
+     "is sincere",
+     "sincerest",
+     "straightforward , emotionally honest"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "n_items": 1389,
+  "avg_sentiment": 0.01,
+  "share_negative": 0.25,
+  "share_positive": 0.26,
+  "typical_items": [
+   "a difficult",
+   "difficult",
+   "the harder",
+   "comparable",
+   "short",
+   "least",
+   "stronger",
+   "harder",
+   "not least",
+   "immense",
+   "better",
+   "as possible",
+   "than a little",
+   "so little",
+   "as several",
+   "no less",
+   "a clearer",
+   "shorter",
+   "apparent",
+   "hard",
+   "much shorter",
+   "a good , straightforward",
+   "endless",
+   "most",
+   "than bad"
+  ],
+  "distinctive_items": [
+   "least",
+   "than a little",
+   "so little",
+   "harder",
+   "comparable",
+   "difficult",
+   "better",
+   "less",
+   "the harder",
+   "much less",
+   "and less",
+   "hard",
+   "not least",
+   "a difficult",
+   "'s very little",
+   "than a few",
+   "stronger",
+   "short",
+   "smaller",
+   "a lot better"
+  ],
+  "micro_clumps": [
+   {
+    "kind": "meaning",
+    "size": 238,
+    "avg": 0.044,
+    "items": [
+     "Far more",
+     "far more",
+     "more",
+     "way more",
+     "is much more",
+     "but far more",
+     "are more",
+     "perhaps more",
+     "many more",
+     "much less"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 127,
+    "avg": -0.152,
+    "items": [
+     "bad",
+     "than bad",
+     "plain bad",
+     "as bad",
+     "a bad , bad",
+     "terrible",
+     "so much bad",
+     "the bad",
+     "is really bad",
+     "quite bad"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 122,
+    "avg": 0.001,
+    "items": [
+     "difficult",
+     "hard",
+     "a difficult",
+     "is hard",
+     "harder",
+     "awfully hard",
+     "the harder",
+     "difficult but worthy",
+     "hardest",
+     "easier"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 99,
+    "avg": 0.079,
+    "items": [
+     "serviceable",
+     "lowly",
+     "low",
+     "workable",
+     "lowdown",
+     "formable",
+     "surprisingly serviceable",
+     "supportable",
+     "higher",
+     "perfectly serviceable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 94,
+    "avg": 0.057,
+    "items": [
+     "larger",
+     "large",
+     "bigger",
+     "enormous",
+     "big",
+     "huge",
+     "the larger",
+     "smaller",
+     "small",
+     "much larger"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 89,
+    "avg": -0.027,
+    "items": [
+     "to the Future",
+     "the Future",
+     "into the future",
+     "future",
+     "a near-future",
+     "the near future",
+     "The far future",
+     "far future",
+     "into my future",
+     "in the future"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 87,
+    "avg": 0.055,
+    "items": [
+     "evident",
+     "abundantly clear",
+     "incomplete",
+     "clearer",
+     "even more clear",
+     "a clearer",
+     "being a complete",
+     "complete and utter",
+     "feels incomplete",
+     "makes one thing perfectly clear"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 62,
+    "avg": 0.064,
+    "items": [
+     "unique",
+     "accomplishable",
+     "worthy",
+     "truly unique",
+     "distinct",
+     "Being unique",
+     "but worthy",
+     "instant",
+     "many pointless",
+     "deserving"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 60,
+    "avg": 0.067,
+    "items": [
+     "sellable",
+     "marketable",
+     "exchangeable",
+     "payable",
+     "investable",
+     "buyable",
+     "'s a marketable",
+     "borrowable",
+     "investible",
+     "unmarketable"
+    ]
+   },
+   {
+    "kind": "meaning",
+    "size": 59,
+    "avg": 0.011,
+    "items": [
+     "costly",
+     "cheap",
+     "expensive",
+     "the cheap",
+     "inexpensive",
+     "cheaper",
+     "affordable",
+     "voluptuous cheap",
+     "on the cheap",
+     "cheapest"
+    ]
+   }
+  ]
+ }
+]

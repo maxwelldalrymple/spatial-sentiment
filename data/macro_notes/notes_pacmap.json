@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Co-, tranquil-, sull- word pieces",
+  "theme": "A small region held together almost entirely by shared word pieces: the co- words (coexist, coeducation), the tranquil- family, sul- words and absorb- words.",
+  "why_related": "The coextensive/coexist group and the tranquilize/tranquillity group are tied by spelling, not meaning: the model reads the same sub-word pieces. The sulphur/sullen/sultry pocket shares the sul- start, which is why a chemical, a mood and a climate word sit side by side. The absorb- family is another pure word-family pocket. Only the British/American spelling variants (tranquilize/tranquillize) are a true meaning link.",
+  "message": "Small regions like this are driven by letters, not ideas: a word family with many spelling variants is enough to form its own island."
+ },
+ {
+  "id": 1,
+  "name": "Everyday things and compounds",
+  "theme": "A huge, mixed region of concrete everyday words: boats and yards, sports with -ball, seasons, feet, guns, and -man job or role words.",
+  "why_related": "Most clumps here are compound-word families. The -ball group (fireball, fastball, pinball), foot- words (footwork, footbath), the -man words (showman, doorman), and -way/-car words (railcar, doorway) share a word piece. The winter/seasonal and gun/pistol/rifle clumps are real meaning links, and the be- group (bedevil, bedraggle) is spelling. The boat and yard words in the typical list tie the physical, outdoor feel together.",
+  "message": "Everyday compound words cluster by their building blocks: the model treats boat-, ball-, foot- and -man words as families, so concrete vocabulary forms a broad, loose neighbourhood."
+ },
+ {
+  "id": 2,
+  "name": "Negating and intensifying prefixes",
+  "theme": "A very large, mostly negative-leaning region of words built with prefixes: non-, pre-, dis-, con-, im-/in- and un-/-able forms.",
+  "why_related": "The biggest clumps are prefix families the model reads directly: non- (nonacademic, nonnative), pre- (preclude, pretrial), dis- (disinherit, displease), con- (contrite, concoct) and im- (implosive, impassive). The un-...-able group (untenable, unsinkable) adds the negating un- plus an -able ending. The -iously adverbs (perniciously, precariously) are a shared ending. Many words in the im-/in-/dis- groups also mean something negative or missing, which fits the negative average (-0.19), but the grouping is mainly spelling.",
+  "message": "Negation lives in word pieces: the model gathers non-, dis-, im-, in- and un- words together, and sentiment drifts negative because these prefixes mark absence or opposition."
+ },
+ {
+  "id": 3,
+  "name": "Descriptive words: taste, dress, -less",
+  "theme": "A broad region of sensory and descriptive words: food and flavour, clothing, smells, stones, fish names, and many -less adjectives.",
+  "why_related": "The -less group (jobless, nameless, wordless) is the biggest, held together by a shared ending that means lacking. The creamy/smooth/crusty and pepper/cereal groups are food texture and flavour, the fashion/outfit/attire group is clothing, and smelly/stench is smell: real meaning links around the body's senses. The -fish names (redfish, bluefish) are an ending family, and the grave-/stone words are partly spelling.",
+  "message": "Words about how things taste, feel, smell and are worn sit together, and -less words show how a single ending can pull a whole mood of lacking into the same neighbourhood."
+ },
+ {
+  "id": 4,
+  "name": "Idealism, harmony and systems",
+  "theme": "A small, positive region around -ize/-ism abstractions: idealize, synchronize, conform, feudalize, and book-love words.",
+  "why_related": "The idealize/idealism family and the synchronic/synchronize family are tied by the shared -ize and -ism word pieces. Conform- words and feudal- words are further -ize/-ity word families. The bibliomania/bibliophile group is a shared bibli- piece with a meaning of love of books, which may explain the positive tone. The link across all of them is the abstract-noun and verb-making ending, not a single idea.",
+  "message": "Abstract -ism and -ize words attract each other: the model recognises the pattern of word-building more strongly than any shared topic."
+ },
+ {
+  "id": 5,
+  "name": "Harmony, tenderness and transcendence",
+  "theme": "A small positive region of gentle, uplifting words: harmony, tenderness, reflection, transcendence.",
+  "why_related": "The harmonize/harmony family and the tender/tenderize family are spelling clumps that also carry warm meaning. Reflect- and tuneful words are linked by meaning (thought, music), and the transcend/ascendancy group is a shared -scend piece with an uplifting sense. The slip/slippery group is the odd one: it fits mainly through spelling and soft sounds.",
+  "message": "Soft, positive words (harmony, tender, transcend) end up together, partly because their meanings agree and partly because the same word pieces repeat."
+ },
+ {
+  "id": 6,
+  "name": "Interrupting, trivialising, contradicting",
+  "theme": "A small, mostly negative region of verbs and nouns about undermining something: interrupt, contradict, trivialize, depreciate, intellectualize.",
+  "why_related": "Four word-family clumps sit together: interrupt-, contradict-, trivialize- and depreciate/deprecate-. Each is a family of -ize or -ion forms, so spelling pulls them in. They also share a meaning of cutting down, overriding or belittling, which is why 81 percent of the words are negative. Intellectualize is the least obvious fit; it shares the -ize pattern and a dismissive tone.",
+  "message": "Words for belittling and opposing form a tight negative pocket, showing the model links shared word endings and shared tone."
+ },
+ {
+  "id": 7,
+  "name": "Ex-, en-, out-, semi- word starts",
+  "theme": "A large mixed region held together by prefixes and by loosely related dramatic or literary words: enthral, exalt, outgrow, semi-, auto-.",
+  "why_related": "The biggest clump is en-/ex- words (enthral, energise, ensue), a spelling cluster. Out- words (outworn, outgrow), semi- words (semiformal, semitrailer) and auto- words (automated, autocorrect) are prefix families. The insolent/insipid/insidious group is feeling-based, sharing an in-s start and a negative tone. The tortur-/hesitat- group and su- words (suave, suppliant) are weaker links, partly spelling.",
+  "message": "Prefix is the main organiser here: en-, ex-, out-, semi- and auto- each gather their own family, so the region is better read as a list of word beginnings than a topic."
+ },
+ {
+  "id": 8,
+  "name": "Work, politics and society",
+  "theme": "A large positive region about institutions: government, business, money, law, universities, elections and age.",
+  "why_related": "These are real meaning clumps. Politics (political, democratic), money and markets (financial, advertising), universities (college, faculty), elections and parliament, work (employment, employer) and courts (laws, judicial) all describe how organised society runs. The youthful/aged/old group is the odd one, tied by age and life stage. With 58 percent of words positive, terms like prosperity, philanthropy and governance lean upbeat.",
+  "message": "Public life is a coherent neighbourhood: the model puts work, money, law and politics together because they co-occur in the same kinds of text."
+ },
+ {
+  "id": 9,
+  "name": "Hearts, ruin and lament",
+  "theme": "A small, negative region of -hearted words and words of loss and trickery: hardhearted, ruinous, lament, doom, beg, trick.",
+  "why_related": "The -hearted family (goodhearted, wholeheartedly) is the biggest clump and is a shared word piece, though it covers both warm and cold characters. Ruin-, lament-, doom- and bastardize words are small word families that share a downbeat meaning of loss and decline. The trick- and beg- families are spelling groups that are also about deceit and pleading.",
+  "message": "A shared word piece (-hearted) can bring both kind and cruel words together, while the surrounding families pull the region toward ruin and sorrow."
+ },
+ {
+  "id": 10,
+  "name": "Re-, over-, inter- and counter- words",
+  "theme": "A large, balanced region of prefix words about repeating, exceeding, between and against: re-, over-, inter-, counter-, de-, com-/re-pressible.",
+  "why_related": "The re- family (reattempt, reorient, reconstitute) is the biggest clump, with a meaning of doing again. The over- family (overtired, overexert) is about too much, inter- (intermingle) about between, and counter- (countermeasure) about against. De- words (detest, detach) and the -press words (compressible, repressive) are smaller prefix families. The link across all of them is mostly spelling: the model sees these as sub-word pieces that each mean a direction or a degree.",
+  "message": "Degree and direction share a neighbourhood: the model groups re-, over-, inter- and counter- words as variations on repeating, exceeding and opposing."
+ },
+ {
+  "id": 11,
+  "name": "Odd sounds, food names and mixed words",
+  "theme": "A scattered region of unusual words tied by sounds and starts: flouncy, pustule, quesadilla, doggy, pompous.",
+  "why_related": "This region has no single theme. The fl- words (flouncy, flabby, fletch) and pu-/po- words (pulsate, pustule, pompous) are linked by shared starting letters. The foreign food and phrase group (grazie, quesadilla, tiramisu) is a loose meaning link of borrowed words. The dog/monkey/ape group is animal names, and the palpitate/gangrenous group is bodily and unpleasant. Honest reading: much of it is sound and spelling, with some real animals and food.",
+  "message": "When words are rare or odd, the model groups them by how they look and sound, which makes this region a catch-all rather than a theme."
+ },
+ {
+  "id": 12,
+  "name": "Crime, killing and honour",
+  "theme": "A mixed region of crime and punishment alongside achievement, honour and respect.",
+  "why_related": "Murder, killing and prison clumps (murderous, imprisonment, jail) are linked by the same violent subject. Achieve/accomplish, honour/honourer and respect words are the positive half, linked by meaning and by repeated word families. Inspire and stealth words fit as loose neighbours. The region holds opposites: the shared link is moral weight, the idea of doing something serious that society judges as right or wrong.",
+  "message": "The model keeps crime and honour close because both belong to talk about moral judgment, even though their sentiment is opposite."
+ },
+ {
+  "id": 13,
+  "name": "Medicine, biology and the body",
+  "theme": "A negative region of medical and scientific words: psychiatry, disease, anatomy, drugs, nerves and sugars.",
+  "why_related": "Psycho- words (psychiatric, psychopath) and neuro- words (neuroscience, neurophysiology) are spelling families that match meaning. Myopathy/osteopath and histology/cytology/anatomy are medical terms linked by topic. The diabetic/glycogen/glycemic group is about sugar chemistry. The virtuoso and ignite/ignoramus groups are the odd ones, kept near by shared letter patterns, not meaning.",
+  "message": "Medical vocabulary is a strong neighbourhood in the model, and its mildly negative tone reflects words about illness and disorder."
+ },
+ {
+  "id": 14,
+  "name": "Fear, distrust and weakness",
+  "theme": "The most negative region on the map: threat, fear, distrust, contempt, weakness and foolishness.",
+  "why_related": "Menacing/ominous, despise/loathe and complain/apologise clumps are feeling-based and share a hostile or anxious tone. Trust/distrust is a spelling family whose opposite forms sit together. Weak- words and foolish/foolhardy words are linked by describing a lack of strength or sense. Wise words are the surprise: they sit here as the contrast to foolishness.",
+  "message": "Fear, threat and weakness cluster by tone: the model groups words that make a reader uneasy, with 75 percent negative."
+ },
+ {
+  "id": 15,
+  "name": "Maths, language and counting",
+  "theme": "A positive region about abstraction and formal systems: arithmetic, number words, dictionary words, sub- and trans- words.",
+  "why_related": "Arithmetic and numbers (math, nine, fourteen, multiplied) and lexicography (lexicographic, lexicology) are real meaning clumps about formal systems. The trans- (transversal, transience) and sub- (sublease, substitutive) groups are prefix families. Satiate/commutative and typeset/generic are looser links of structure and form. The shared thread is rule-governed structure, with spelling pulling in the prefix groups.",
+  "message": "Numbers, grammar and mathematics are one neighbourhood: the model sees formal rule-based systems as related, and prefix words get pulled in alongside."
+ },
+ {
+  "id": 16,
+  "name": "Amor-, chaper-, vital- words",
+  "theme": "A small, mixed region of word families built on shared letters: amoral/amorous, amortize, chaperon, trauma, dump, vitalize.",
+  "why_related": "The amor- clump merges amoral, amorous and amortize, which look alike but mean different things, so the link is spelling. Chaise/chaperon/chafe share a cha- start. Vital- words are a family, and trauma and dump words are meaning clumps about harm and discard. Par- words (pare, parity) are a short letter group.",
+  "message": "The model sometimes treats look-alike words as neighbours even when their meanings differ, as with amoral, amorous and amortize."
+ },
+ {
+  "id": 17,
+  "name": "Aversion, sentiment and snobbery",
+  "theme": "A small negative region about disliking, distraction and affected feeling: aversion, sentimentalize, distract, snob, deviate.",
+  "why_related": "The distract- family and the sentimentalize family are spelling groups. Aversive/avert words share an av- start and a meaning of turning away. Snob words (snobbish, snobbery) add a tone of disdain. Deviant/deviate share a start with devitalized. The link is a mix of turning away and affectation.",
+  "message": "Words about pulling away or putting on airs sit together, partly by spelling and partly by their critical tone."
+ },
+ {
+  "id": 18,
+  "name": "Weeds, balm and bitter",
+  "theme": "A small, loosely themed region of plant, wash and taste words: -weed names, balsam, bitter, launder, bore, tickle.",
+  "why_related": "The -weed group (seaweed, ragweed) is an ending family. Bal- words (balm, balsam) and bitter words are families that sit near each other as plant and taste words. Launder/-wash words are cleaning terms, and tick/tickle and bore/boreal are letter-based groups. The link is nature and everyday plants plus similar-looking starts.",
+  "message": "Plant names and taste words share space, and many other small word families fill the gaps by spelling."
+ },
+ {
+  "id": 19,
+  "name": "Victims, rationality and flirting",
+  "theme": "A very small region with three word families: victimize, rational/irrational and flirt.",
+  "why_related": "The victimize group is the biggest and shares both spelling and a negative feeling. The rational/irrationalism group shares the same word ending patterns, so the model sits them together. Flirt words are a family of their own with a playful tone. Honest reading: these are three neighbouring families more than a unified idea.",
+  "message": "With few words in a region, neighbouring families can share little beyond shared word pieces and a tone of social behaviour."
+ },
+ {
+  "id": 20,
+  "name": "Light, heat, physics and space",
+  "theme": "A mildly positive science region: radiation, light, heat, electricity, atoms, stars and planets.",
+  "why_related": "Vapour/luminescent, radiate/magnify, bioelectric, radioactive/atomic and astrology/astrophysics are meaning clumps about energy and the physical world. The alien/planet group and warm/warmth words sit close as space and temperature terms. The distinctive words (spectroscopy, ionosphere, thermograph) confirm a physical-science focus.",
+  "message": "Physical science forms a clean neighbourhood: light, heat, atoms and stars are linked by how they appear together in scientific text."
+ },
+ {
+  "id": 21,
+  "name": "Reasoning, decisions and degree",
+  "theme": "A large positive region of reasoning words: effectively, largely, decision, assume, begin, plausibly.",
+  "why_related": "The largely/partly/mainly clump is degree adverbs. Decision/choose/decide and begin/commence are real meaning groups. Effectively/implied/assumed is about argument and inference. The -able group (bookable, findable) is a shared ending, and amiableness/likableness is a spelling family of -ness words. The lawsuit/popularise group is the least related.",
+  "message": "Logical hedging and deciding words sit together: the model gathers words people use when they weigh evidence and explain."
+ },
+ {
+  "id": 22,
+  "name": "Feeling words and moods",
+  "theme": "A balanced region of emotion and manner words: joyful, beauty, sarcasm, shaky, sensuous, -iness nouns.",
+  "why_related": "The stunningly/gorgeously/magnificently group and the beauty/gorgeousness group are positive feeling clumps. Cruelness/compassionately, sarcastic/rude and shaking/trembles are about character and unease. The -iness group (showiness, wariness, neediness) is a shared ending. Sensuous words fit through tone. The mix of joy and unease explains why average sentiment is near zero.",
+  "message": "Emotion vocabulary spans both positive and negative, and the model keeps beauty, cruelty and nervousness together because they describe how people feel and act."
+ },
+ {
+  "id": 23,
+  "name": "Religion, love and family",
+  "theme": "A positive region of faith, marriage and intimacy: church, clergy, godliness, wife, erotic, grandfather.",
+  "why_related": "Church/clergy and religious/christian are meaning clumps about faith. The godliness/heavenliness group is a shared -liness ending with a holy sense. Marriage/spouse and sensuality/erotic are about intimate bonds. Granddaddy/grandpa words are family terms, and teen/teenager words are life-stage terms. The link is human relationships and what people hold sacred.",
+  "message": "Faith, marriage, sex and family are one neighbourhood, and 66 percent positive words reflect how warm these topics are in text."
+ },
+ {
+  "id": 24,
+  "name": "Places, battles and names",
+  "theme": "A positive region of geography, the military and personal names: city, north, combat, orchestra, Russian, Murray.",
+  "why_related": "City/state/Boston and the compass-direction words (northeastward, southward) are place meaning clumps. Battle/combat/troops is about war. Orchestra/symphony is music. First-name and surname words (graham, murray, tucker) are names, and Russian/Turkish are nationalities. The champ- group (champertous, champers) is spelling only.",
+  "message": "Place, nationality and names sit together as labels for where and who, and war and music are loose neighbours."
+ },
+ {
+  "id": 25,
+  "name": "Gossip",
+  "theme": "A tiny region made of one word family: gossip, gossipy, gossipers, gossiping.",
+  "why_related": "There is only one micro clump, and it is all spelling: every word shares the gossip root. Its negative sentiment comes from the single concept of idle talk about others. Nothing else is close enough to join it.",
+  "message": "A single word family can form its own region when no other words are close in the model's space."
+ },
+ {
+  "id": 26,
+  "name": "Prickly, tart and bold",
+  "theme": "A small negative region of sharp-feeling words: prickly, tart, tardy, tar, chum, bold.",
+  "why_related": "The prickle group and the tar/tart/tardy group are spelling families, linked by sound and sharp or sticky feel. Chute/chummy/chub/churlishness share a ch- start, mixing friendly and rude words. Bold words (boldness, boldface) sit here because of a shared bo- start and a forceful tone. Mostly letter patterns here.",
+  "message": "Short, sharp-sounding words are grouped by how they look and sound, with sharpness as the loose shared feel."
+ },
+ {
+  "id": 27,
+  "name": "Solemn, rote and dull",
+  "theme": "A small region of heavy, repetitive and slow words: solemnize, rotund, rote, dull, ruminate.",
+  "why_related": "The solemnize family and the rot- group (rotund, rote, rotatable, rotfl) are linked by spelling. Dull words are a family of their own, and the ruminant/rummy group shares a rum- start with a sense of chewing things over. The shared feel is slow, heavy, repeated.",
+  "message": "Slow, repetitive words are neighbours by sound and sense, and even internet slang like rotflmao joins because it starts with rot-."
+ },
+ {
+  "id": 28,
+  "name": "Images, design and the web",
+  "theme": "A positive region about visual media and digital space: graphics, art, web pages, geometry, direction.",
+  "why_related": "Depict/image/graphic, artwork/artist, web/webpage/download and polygon/geometry are meaning clumps about pictures, design and computers. Sharp/crisp/plug and forward/clock words are about look and direction. Lateral/horizontal words are about geometry and orientation. The link is how things are drawn, shown and laid out.",
+  "message": "Visual and digital vocabulary forms a tidy, upbeat neighbourhood where art, geometry and the web overlap."
+ },
+ {
+  "id": 29,
+  "name": "Rough, messy and grumpy words",
+  "theme": "A large negative region of rough, noisy and unpleasant-sounding words: scold, scorch, mucky, grouchy, creaky, squirm.",
+  "why_related": "The sc- words (scold, scorch, scurry, scabby), mu- words (mucky, musky), gr- words (grumbly, grouchy), sl- words (slog, slur), cr- words (creaky, cranny) and squ- words (squirmy, squish) are clumps of sound-alike starts. The meaning is also unpleasant: dirty, grumpy, slow or noisy. The plod/placid group is a pl- family with a slow sense.",
+  "message": "The model links harsh-sounding word starts to unpleasant meanings, so sound and tone reinforce each other here and 61 percent of the words are negative."
+ }
+]

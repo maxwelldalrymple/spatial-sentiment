@@ -1,0 +1,15 @@
+.venv/
+# raw data, embeddings, models (several GB): rebuilt by src/; only the written clump notes are kept
+data/*
+!data/macro_notes/
+!data/sets/
+data/sets/*
+!data/sets/phrases/
+!data/sets/both/
+data/sets/phrases/*
+data/sets/both/*
+!data/sets/phrases/macro_notes/
+!data/sets/both/macro_notes/
+viz/old/
+__pycache__/
+.DS_Store

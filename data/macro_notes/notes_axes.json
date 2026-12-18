@@ -1,0 +1,212 @@
+[
+ {
+  "id": 0,
+  "name": "Dis- and un- negatives",
+  "theme": "Long negative words built on prefixes like dis-, un-, in-: inaction, disownment, powerlessness, victimise.",
+  "why_related": "The feeling clumps (hesitating, surrendering; criticize and its forms; victimise, harass, mutilate; spite, aggressions, resentments) are all strongly negative, so tone links them. The dis-/in- family (dispute, disobedience, disallowance) adds a shared word piece the model reads. The meaning clump around ambiguous, unilateral, unsparing is milder but still about conflict and uncertainty.",
+  "message": "Negative sentiment and negating prefixes overlap heavily: the model groups words about conflict and lack because they both sound negative and begin with the same pieces."
+ },
+ {
+  "id": 1,
+  "name": "Names, places and brands",
+  "theme": "A grab bag of concrete nouns: brands, countries, nationalities, first names, numbers and everyday things.",
+  "why_related": "The clumps are all 'meaning' type with mild positive tone and no single word piece. Food and drink with nationalities (beer, italian, cola), people's names (carlos, roberts), number words (eighteen, twelve) and things like color, photograph and order each form a small topic pocket. They sit together because they are plain, concrete, neutral-to-pleasant words, not because they share a theme.",
+  "message": "Proper names and everyday nouns form a large neutral-positive background; the model sorts them by topic but the whole region has no single message."
+ },
+ {
+  "id": 2,
+  "name": "Abstract ideas and reasoning",
+  "theme": "Abstract thinking words: philosophy, science, understanding, education, imagination.",
+  "why_related": "Clumps include the -al/-ist abstract family (formalist, formational, principled), science and adaptation words, adverbs of reasoning (increasingly, conclude, findings), and warm feeling clumps around understanding, imagination and educate. Mostly shared meaning (thinking and knowledge) plus shared abstract-noun endings like -ness, -ity, -ive.",
+  "message": "Thought and learning words are almost all positive in this model, and abstract suffixes (-ness, -ity, -ation) pull long Latinate words into one area."
+ },
+ {
+  "id": 3,
+  "name": "Positive -ness and -able words",
+  "theme": "Long positive words made by adding endings: -ness, -able, -ly, -ively (virtuousness, amiableness, reachable).",
+  "why_related": "The feeling clumps (trustiness, perfectness, genuineness; reachable, touchable, fiercely) are positive and share the -ness/-able endings. Meaning clumps like reparable, definable and ceremoniously are weaker in tone and linked mainly by the same suffix shapes. So the link here is largely spelling plus a mild positive tone.",
+  "message": "The model treats suffixes as strong clues: -ness and -able words cluster even when their meanings differ."
+ },
+ {
+  "id": 4,
+  "name": "Praise adverbs and -ly words",
+  "theme": "Warm adverbs and adjectives of admiration: skillfully, divinely, gorgeously, charmingly.",
+  "why_related": "The strongest clumps (skillfully, powerfully, respectfully; skillful, enjoyable, worshipful; trustily, wisely, generously) are positive -ly or -ful words. Smaller meaning clumps (birdlike, lawyerly, humoured, cheekily) share the -ly/-like endings. Tone and word type (manner adverbs) both link them.",
+  "message": "Positive manner adverbs form a clear, almost entirely positive pocket: the model ties 'how something is done' words to praise."
+ },
+ {
+  "id": 5,
+  "name": "Family, affection and joy",
+  "theme": "Warm, personal words: baby, mom, wife, darling, sweetest, glad, giggled.",
+  "why_related": "Feeling clumps cover laughter and delight (giggled, hilarious, generous), family terms (mommy, mama, daughter, sister) and endearments (baby, darlings, babe). Meaning clumps are looser: quiet, cosy, homeward. Real shared meaning (family, love, happiness) links most of this.",
+  "message": "Intimacy and affection are among the most positive and tightly grouped ideas on the map."
+ },
+ {
+  "id": 6,
+  "name": "Rough, gloomy and gross",
+  "theme": "Mildly negative texture and mood: sticky, spooky, nosy, grimy, aching.",
+  "why_related": "Feeling clumps (muffle, aching, shiver; eerie, cackle, spooky, gristly) share unpleasant bodily or eerie moods. Meaning clumps (gripe, groaners, slunk, sodding) are slang and informal words that are rude or unpleasant. Many end in -y (drippy, yucky, grimy), so the ending also helps. Link is tone plus informal register.",
+  "message": "Slang and unpleasant sensations cluster together: informal, 'yucky' language has its own negative corner."
+ },
+ {
+  "id": 7,
+  "name": "Explaining and process words",
+  "theme": "Neutral words for discussing, specifying and processing: repartee, specify, scenario, equivalent, investigate.",
+  "why_related": "These are nearly all meaning clumps with sentiment near zero. The big clump (repartee, specify, description, discuss) is about describing and stating; others cover change and effect (concocted, indicates, effects), measuring and resolving (revolve, rectify, measured, resolve). Many share Latin prefixes and -tion endings (consignation, inoculation).",
+  "message": "Formal, academic vocabulary is emotionally flat, and the model keeps it together mainly by register and Latinate word shape."
+ },
+ {
+  "id": 8,
+  "name": "Un- and -ly mixed words",
+  "theme": "Words with un-/in- starts and -ly/-ness ends that lean neutral: unmerited, pensively, effortlessly, intenseness.",
+  "why_related": "Clumps are meaning-type with near-zero tone. The un- family (unoffending, unspent, unvaried, unearned, unexpanded) is held together by the prefix; the adverb clumps (pensively, capriciously, concertedly, diligently) by the -ly ending. Some un- words are good and some bad, so tone averages out.",
+  "message": "Prefixes pull words together whatever their sentiment, which is why this un-/-ly region ends up near neutral."
+ },
+ {
+  "id": 9,
+  "name": "Science, measure and school",
+  "theme": "Technical and academic words: homework, exam, geometry, anatomy, microscope, grammar.",
+  "why_related": "Clumps cover measuring instruments (-metry/-meter family: radiometry, spectrometer), anatomy and structure (anatomy, typographic), language study (grammar, syntactic, lexicon), and school or work (exam, overview, workforce). Shared field of study, plus shared word pieces like -metry.",
+  "message": "Technical vocabulary is neutral to slightly positive, and the model groups it by discipline and by shared Greek-style word pieces."
+ },
+ {
+  "id": 10,
+  "name": "Agent nouns and odd names",
+  "theme": "Odd nouns and nicknames, many ending in -er: boss, puzzler, babbler, haggler, jigger.",
+  "why_related": "Meaning clumps are mixed: -er and -ker agent words (puzzler, pitier, dabbler, stickler), animals and creatures (rook, crane, dragonfly, grasshopper), rough or insulting words (slime, ragamuffin, streetwalker). Link is mostly the -er ending and a slightly negative, slangy tone.",
+  "message": "The model clusters 'person who does X' words by their ending, and many are mildly pejorative."
+ },
+ {
+  "id": 11,
+  "name": "Negation and obstruction",
+  "theme": "Negative words about blocking, deceit and refusal: imprecise, nonunion, condescend, inhibited, reprisal.",
+  "why_related": "The feeling clump (condescend, deceptions, undermine) is clearly negative. Meaning clumps share non-/in-/dis- starts (noncompliant, nonsupport, nonsuccess, disqualify) and ideas of holding back or opposing (inhibitory, conniving, vindictively). Both prefix and tone bind them.",
+  "message": "Words that deny, block or deceive form a recognisable negative group, helped by the model reading negating prefixes."
+ },
+ {
+  "id": 12,
+  "name": "Concrete objects and -board words",
+  "theme": "Everyday physical things and compounds: pen, floor, plate, cloth, panel, seaboard, airborne.",
+  "why_related": "Meaning clumps are broad: -board and -borne compounds (outboard, seaboard, airborne, floorboard), contest and speaker words, household and window items (pieces, pen, valve, window), clothes and finishing (clothe, finish). Shared word pieces (-board) explain part; the rest is loose everyday-object meaning.",
+  "message": "Compound words that share a final piece cluster together even when their meanings differ; this is partly a spelling map."
+ },
+ {
+  "id": 13,
+  "name": "Trades, tools and materials",
+  "theme": "Words for work, equipment and materials: advertiser, mechanic, kitchen, surveyor, blender, liquid.",
+  "why_related": "Clumps include -board objects (blackboard, whiteboard, stockroom), jobs and contracts (advertiser, quiz, contract), liquids and glass (fluid, aerator, replica), and mobile or rental services (cellphone, megacity). Many job words end in -or/-er and instrument words in -meter, so endings help the meaning link.",
+  "message": "Occupations and the stuff they use group together, mostly neutral, with endings reinforcing the pull."
+ },
+ {
+  "id": 14,
+  "name": "Odd letters and body words",
+  "theme": "A mixed, slightly negative group: single letters, medical and body terms, rare nouns (anthrax, septum, nerve, vaccinator).",
+  "why_related": "Clumps are meaning-type: letters and short fragments (f, q, tu, nul), body and medicine (spinal, nerve, ligament, septum, abdominal), and rare -er nouns (panderer, wielder, compeller). Little shared theme beyond being rare or odd; the body and medical words are the clearest real link.",
+  "message": "Rare, odd tokens that the model cannot place firmly end up together; this region is partly a leftover bin."
+ },
+ {
+  "id": 15,
+  "name": "Re- words, language and desire",
+  "theme": "Re- verbs and language words with a warm, slightly sensual tone: reinitiate, rebirth, vocabulary, seduction, climax.",
+  "why_related": "Clumps include re- prefix words (reassume, rebirth, remembering), vocal and described words (vocalize, vocabulary, described, translation), and acts and arts (acted, portrays, peruse, climax). Prefix spelling is a large part of the link, with a mildly positive tone.",
+  "message": "The re- prefix gives the model a strong grouping signal, drawing in words with only loose shared meaning."
+ },
+ {
+  "id": 16,
+  "name": "Work, media and services",
+  "theme": "Institutional and professional words: service, project, class, films, executives, courses, architecture.",
+  "why_related": "The feeling clump (lessons, promote, elevate, opportunity) is positive; meaning clumps cover organisations and duties (environment, maintain, responsibilities), media (films, footage, editor, internet) and school terms (semester, techno, scifi). Shared theme: working life, media and training.",
+  "message": "Corporate and educational language reads positive in this model, so work-and-media words sit together on the happy side."
+ },
+ {
+  "id": 17,
+  "name": "Cold, dismissive and heartless",
+  "theme": "Negative character words: disdainful, ungracious, heartlessly, remorselessly, unkindly.",
+  "why_related": "Every clump is feeling-type and negative. Many are -ly adverbs or un-/dis- words (heartlessly, bloodlessly, unkindly, unenthused, ungracious) describing coldness, anger or harshness. Tone and word type (manner adverbs, negating prefixes) both link them.",
+  "message": "This is the harsh mirror of the positive -ly adverb region: negative manner adverbs cluster tightly."
+ },
+ {
+  "id": 18,
+  "name": "Un- and back- plain words",
+  "theme": "Neutral-negative words with un-, back- and ending ideas: unkempt, unexpected, ridding, backwards, penultimate.",
+  "why_related": "Clumps are meaning-type: un- words (unregulated, unexpected, untold, untaken), back- and undo words (backless, undress, backwards, expelling), ending and thickness words (ending, penultimate, thick, thicken). The links are mostly shared prefixes and a loose idea of removal, absence or end.",
+  "message": "Prefix families like un- and back- hold this region together far more than any shared topic."
+ },
+ {
+  "id": 19,
+  "name": "Descriptive adjectives",
+  "theme": "Neutral descriptive words: cartoonish, glassily, icily, touchy, jellylike, powdery.",
+  "why_related": "Clumps are meaning-type and almost neutral: -ish and -like descriptors (cartoonish, jellylike, knifelike, frostlike), -ly manner words (busily, owlishly, glassily), and un-/ -ed words (untrimmed, unclouded). Shared endings (-ish, -like, -ly) link them; meaning varies.",
+  "message": "Words that describe by resemblance ('like a...') are tied together by their endings and sit at neutral tone."
+ },
+ {
+  "id": 20,
+  "name": "Screams, threats and nuisances",
+  "theme": "Violent or nasty words, many agent nouns: scream, horror, screechy, weeper, snitcher, creeper.",
+  "why_related": "Feeling clumps (screechy, aches, pounced; doomsayer, weeper, ruckus, cheater; roguery, shocker) are negative, and many are -er agent nouns (screamer, squealer, scolder, haunter, poacher). Link is a mix of harsh sounds, bad people and the -er ending.",
+  "message": "Noise, menace and unpleasant people group together, with a shared -er ending joining many of them."
+ },
+ {
+  "id": 21,
+  "name": "Un- words of lack",
+  "theme": "Negative adjectives of lack and opposition: unpersuasive, unfeasibly, undesirably, combative, obsessive.",
+  "why_related": "The biggest clump (combative, unaffecting, confrontational, abrasive, unnecessary) mixes un- words and conflict words. Other clumps are un- and -less words (unaltered, namelessness, sightlessly, uncomforting) and obsession (obsessive, overreach). Shared prefix and a negative tone link them.",
+  "message": "The model reads 'un-' as a strong negative cue and clusters un- words even when only some are really bad."
+ },
+ {
+  "id": 22,
+  "name": "Animals, nature and men-words",
+  "theme": "Concrete country and nature nouns: chicken, fox, leaf, brook, horseman, meadowlark, plus first names.",
+  "why_related": "Clumps are meaning-type: water and places (waters, riverboat, amber), -man trades (ranchman, boatman, iceman, musketeer), plants and animals (leaf, grass, squid, soybean), and personal names. Mixed topics tied by outdoor or old-fashioned concrete nouns and the -man ending.",
+  "message": "Plain nature and old trade words stay mildly positive and group by object type and a shared -man ending."
+ },
+ {
+  "id": 23,
+  "name": "Pre- and con- Latin words",
+  "theme": "Neutral formal words with Latin starts: incommensurate, predication, pretrial, transact, conditions.",
+  "why_related": "Meaning clumps share pre-, in-, con-, counter- and trans- beginnings (pretrial, precondition, counterplead, interspecies, transact). Other clumps are legal and formal terms (conditions, clauses, prevailing) and imitation or inertness words (atomize, inert, imitation). Mostly a prefix map, with a formal legal flavour.",
+  "message": "Latin prefixes give the model a shape signal that groups bureaucratic and legal words with little emotional charge."
+ },
+ {
+  "id": 24,
+  "name": "Celebration, sport and giving",
+  "theme": "Positive social words: movie, victory, friendship, festivities, gifts, carnival, prizes.",
+  "why_related": "Feeling clumps cover sports and athletes, family and childhood, victory and cake, healing and success, fashion and health. Shared idea is celebration, achievement and good things given or won.",
+  "message": "Events, achievements and gifts are strongly positive in this model, and they cluster by shared happy context."
+ },
+ {
+  "id": 25,
+  "name": "Admiration and uplift",
+  "theme": "Warm words of praise and devotion: admire, cheerful, enthusiasm, devotion, valorous, enchanted.",
+  "why_related": "Feeling clumps are positive: praise and cheer (praises, calmed, valorous), perfection and comfort (perfected, comfortable, silkily), uplift and devotion (admire, uplifting, worshipped). Smaller clumps share -able endings (bankable, addressable). Mostly shared meaning plus tone.",
+  "message": "The most reverent and admiring words form a small, tight, strongly positive core."
+ },
+ {
+  "id": 26,
+  "name": "Loss, blame and trouble",
+  "theme": "Strongly negative events and fallout: aftermath, tragedy, loss, outburst, blamed, accident.",
+  "why_related": "Feeling clumps cover consequence and absence (aftermath, caused, disuse, absent), outbursts and damage (deformed, lashing, severed), blame (blamed, hiss, faulty, accusing, accident) and ghostly fear (possessed, spooks). Shared meaning of harm and fault, with some mis-/dis- prefixes.",
+  "message": "Bad events, blame and fear sit together on the negative side, linked by shared meaning rather than spelling."
+ },
+ {
+  "id": 27,
+  "name": "Gloom, anxiety and mis- words",
+  "theme": "Deeply negative moods and mis-/dis- words: misrule, gloomy, anxieties, displeasure, mistrust.",
+  "why_related": "Feeling clumps are strongly negative: gloom (gloomy, grimaces, doomful), anxiety (irritated, anxieties, burdened), dread (grimness, mistrust, bastardized), displeasure (thwarted, pained, victimised) and harm (misrule, sabotaged, belittle). Tone dominates, with mis- and dis- helping.",
+  "message": "Despair and worry words form the most negative pole of the map, with a shared mood stronger than any shared spelling."
+ },
+ {
+  "id": 28,
+  "name": "Obstruction and suppression",
+  "theme": "Negative words about blocking, void and control: obliteration, suppression, inhibit, confusion, constrain.",
+  "why_related": "Meaning clumps share a Latin feel: ob-/in- starts (obsolesce, obstruction, incapacitate, inhibiter), gut and body terms (colonic, intestines, intubate), restraint (constrain, restrain, subjugate), and confusion (confronted, separated). Small region, joined by ideas of stopping and removing plus Latin word shape.",
+  "message": "Words about suppressing or blocking things are mildly negative, and Latin prefixes strengthen the grouping."
+ },
+ {
+  "id": 29,
+  "name": "Rare words and animal names",
+  "theme": "Neutral leftovers: rare words, animals, names, foods and odd compounds: creature, hair, feather, lizard, bucksaw.",
+  "why_related": "Meaning clumps are loose: hair and counting words, lizards and tumbleweed, creature and sever, whiskey and ladles, names and foods. Compounds with animal parts (duckbill, hornbill, ducktail, henpeck) are distinctive. Little shared meaning; mostly rare, odd words with no tone.",
+  "message": "This is a leftover region of rare and unusual words with no emotional charge, showing that the model places unfamiliar words by approximate form."
+ }
+]
